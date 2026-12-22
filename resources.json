@@ -7709,6 +7709,27 @@
   "updated": ""
  },
  {
+  "id": "fu-exchange",
+  "name": "The Resource Exchange, St. Vincent de Paul Parish",
+  "cats": [
+   "furniture"
+  ],
+  "addr": "Call for the address",
+  "phone": "410-657-5874",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "Beds, sofas and other items to furnish a new home.",
+  "who": "People who were homeless and are moving into a home",
+  "bring": "",
+  "near": false,
+  "note": "Works with Health Care for the Homeless. Call to ask if your agency can refer.",
+  "confirm": true,
+  "source": "https://catholicreview.org/the-resource-exchange-furnishes-a-need-at-st-vincent-de-paul-parish/",
+  "asof": "Catholic Review, Mar 2025",
+  "added": "2026-12-22",
+  "updated": ""
+ },
+ {
   "id": "fu-bank",
   "name": "Baltimore Furniture Bank",
   "cats": [
