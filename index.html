@@ -47,7 +47,7 @@ h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:800;margin:0 0 6p
 @media(max-width:640px){.win{display:none}.house b{font-size:14px;padding-inline:2px}.street{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:12px}.house{min-height:0}.win{margin-bottom:0}.win i{height:26px}.door{height:30px;width:24px}.house:last-child:nth-child(3n+1){grid-column:1/-1}}
 </style>
 <header><div class="w">
-<div class="top"><div><a href="https://www.mindfulrecoverymd.com" style="display:inline-block"><span class="logo" role="img" aria-label="Mindful Recovery LLC website"></span></a><h1>Mindful Recovery LLC Resource Database</h1><p id="stamp">Loading listings…</p><p>Questions? Call <a style="color:inherit;white-space:nowrap" href="tel:4432039774">443-203-9774</a> or visit <a style="color:inherit" href="https://www.mindfulrecoverymd.com">mindfulrecoverymd.com</a>. <a style="color:inherit;white-space:nowrap" href="#fixes">Report a gap or correction</a></p></div>
+<div class="top"><div><span class="logo" role="img" aria-label="Mindful Recovery LLC"></span><h1>Mindful Recovery LLC Resource Database</h1><p id="stamp">Loading listings…</p><p>Questions or corrections? Email <a style="color:inherit;overflow-wrap:anywhere" href="mailto:Mindfulrecoverymd@gmail.com?subject=Resource%20Database">Mindfulrecoverymd@gmail.com</a></p></div>
 <div class="find" id="find"><label for="q">Search</label><input id="q" type="search" placeholder="Name, ZIP, or need, such as dental or 21206" autocomplete="off"></div></div>
 <div class="tabs" role="group" aria-label="Area"><button class="tab" id="v-in" data-v="in" aria-pressed="true">Baltimore area</button><button class="tab" id="v-out" data-v="out" aria-pressed="false">MD, DC, DE, VA, NJ, PA and national</button></div>
 <div id="street"></div></div></header>
@@ -196,7 +196,8 @@ addEventListener('claude:export',v=>v.detail.setRows('#list',[...R,...O].map(r=>
 const LIVE='https://mindfulrecoverymd-byte.github.io/Resource-Database/',load=async f=>{const get=async u=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw r.status;return r.json()};try{return await get(f)}catch{return get(LIVE+f)}};
 async function start(d){const far=load('outside.json').catch(()=>[]);Object.assign(S,d);$('q').value=S.q;
  try{[R,D,L]=await Promise.all(['resources.json','drives.json','updates.json'].map(load));
-  O=await far;fillC();$('ok').innerHTML='<option value="">Any need</option>'+Object.entries(label).filter(([k])=>outs().some(r=>r.cats.includes(k))).sort((x,y)=>x[1].localeCompare(y[1])).map(([k,v])=>`<option value="${k}"${k===S.ok?' selected':''}>${e(v)}</option>`).join('');$('oq').value=S.oq;
+  O=await far;{const m=R.find(r=>r.id==='mindful-recovery');/* Lindsey asked for email only as the contact here */if(m)Object.assign(m,{phone:'',addr:'Online. Based in Catonsville, 21228',source:'',more:[]})}
+  fillC();$('ok').innerHTML='<option value="">Any need</option>'+Object.entries(label).filter(([k])=>outs().some(r=>r.cats.includes(k))).sort((x,y)=>x[1].localeCompare(y[1])).map(([k,v])=>`<option value="${k}"${k===S.ok?' selected':''}>${e(v)}</option>`).join('');$('oq').value=S.oq;
   S.picked=S.picked.filter(i=>[...R,...D,...O].some(r=>r.id===i));L.sort((a,b)=>b.date.localeCompare(a.date));
   $('stamp').textContent=`${R.length} Baltimore listings, ${O.length} in other places, and ${live().length} upcoming events. Last checked ${fd(L[0].date)}.`;
   $('log').innerHTML=L.slice(0,40).map(x=>`<li><b>${e(fd(x.date))}</b> ${e(x.text)}</li>`).join('');draw()}
