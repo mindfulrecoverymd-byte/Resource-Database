@@ -196,8 +196,7 @@ addEventListener('claude:export',v=>v.detail.setRows('#list',[...R,...O].map(r=>
 const LIVE='https://mindfulrecoverymd-byte.github.io/Resource-Database/',load=async f=>{const get=async u=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw r.status;return r.json()};try{return await get(f)}catch{return get(LIVE+f)}};
 async function start(d){const far=load('outside.json').catch(()=>[]);Object.assign(S,d);$('q').value=S.q;
  try{[R,D,L]=await Promise.all(['resources.json','drives.json','updates.json'].map(load));
-  O=await far;{const m=R.find(r=>r.id==='mindful-recovery');/* Lindsey asked for email only as the contact here */if(m)Object.assign(m,{phone:'',addr:'Online. Based in Catonsville, 21228',source:'',more:[]})}
-  fillC();$('ok').innerHTML='<option value="">Any need</option>'+Object.entries(label).filter(([k])=>outs().some(r=>r.cats.includes(k))).sort((x,y)=>x[1].localeCompare(y[1])).map(([k,v])=>`<option value="${k}"${k===S.ok?' selected':''}>${e(v)}</option>`).join('');$('oq').value=S.oq;
+  O=await far;fillC();$('ok').innerHTML='<option value="">Any need</option>'+Object.entries(label).filter(([k])=>outs().some(r=>r.cats.includes(k))).sort((x,y)=>x[1].localeCompare(y[1])).map(([k,v])=>`<option value="${k}"${k===S.ok?' selected':''}>${e(v)}</option>`).join('');$('oq').value=S.oq;
   S.picked=S.picked.filter(i=>[...R,...D,...O].some(r=>r.id===i));L.sort((a,b)=>b.date.localeCompare(a.date));
   $('stamp').textContent=`${R.length} Baltimore listings, ${O.length} in other places, and ${live().length} upcoming events. Last checked ${fd(L[0].date)}.`;
   $('log').innerHTML=L.slice(0,40).map(x=>`<li><b>${e(fd(x.date))}</b> ${e(x.text)}</li>`).join('');draw()}
