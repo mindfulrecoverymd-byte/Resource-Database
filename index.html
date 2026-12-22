@@ -122,6 +122,7 @@ header.out{padding-bottom:24px}#outside{padding-block:26px 110px}#outside[hidden
 #ans{scroll-margin-top:10px;text-align:left;border-top:4px solid var(--road);margin-top:20px;padding-top:18px}#ans[hidden]{display:none}#ans>p{margin:6px 0 0}.ansh{display:flex;gap:12px;align-items:start;justify-content:space-between}.ansh h2{margin:0;font-size:clamp(22px,2.8vw,28px);line-height:1.15;outline:none}
 .ah{font-size:20px;margin:24px 0 0}#ans .evs{margin-top:10px}#ans .evs .ev{border-top-color:var(--line)}#ans [data-all]{margin-top:4px}
 .now{background:#8f1d2c;color:#fff;border-radius:6px;padding:16px 18px;margin-top:14px}.now h3{margin:0 0 4px;font-size:21px;line-height:1.2}.now h3~h3{margin-top:20px}.now p{margin:0 0 10px;max-width:68ch}.now p:last-child{margin:0}.now a{color:#fff;font-weight:700}.now .cbs{display:flex;flex-wrap:wrap;gap:10px}.now .cb{display:flex;align-items:center;min-height:48px;padding:0 20px;background:#fff;color:#7a1522;border-radius:4px;font-weight:800;font-size:18px;text-decoration:none}
+.miss{margin-top:26px;border-top:2px solid var(--line);padding-top:18px}.miss h3{margin:0;font-size:20px}.miss p{margin:4px 0 12px;max-width:62ch}.miss .m{font-size:14px;margin:12px 0 0}.mb{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:4px;background:var(--go);color:var(--onGo);font-weight:700;text-decoration:none}
 .filters .find{max-width:520px;margin:0 auto 14px;text-align:center}
 @media(max-width:560px){.askr{flex-direction:column}#aq{flex:none;width:100%}}
 </style>
@@ -340,8 +341,12 @@ function urgent(u){const b=[],cp=R.find(r=>r.id==='carepoint')?.phone,hr=R.find(
  if(u.needs.some(n=>n.k==='dv'))b.push(`<h3>If you're in danger now, call 911</h3><p>${bal&&hr?`House Ruth's hotline is open 24/7: <a href="tel:${hr.replace(/\D/g,'')}">${e(hr)}</a>. `:''}If someone may check your phone or computer, call from a phone they can't see, press Clear here when you finish, and clear this page from your history.</p>${u.now911?'':`<p class="cbs">${callBtn('911','Call 911')}</p>`}`);
  return b.length?`<div class="now" role="alert">${b.join('')}</div>`:''}
 const placeName=w=>w.far?'the Baltimore area':w.name||(w.cs?short(w.cs[0])+(w.cs[0]==='Washington, DC'?'':', '+SN(ofS(w.cs[0]))):w.st?SN(w.st):w.zip?w.zip:w.bc?'Baltimore County':'the Baltimore area');
+// opens the visitor's own email app with the kind of help and the area only, never the words they typed
+function missing(kinds,u){const w=u.where,area=w.far?w.zip:(w.zip&&w.cs?w.zip+', ':'')+(w.cs||w.st||w.zip||w.bc||w.name?placeName(w):'Baltimore area'),k=kinds.join(', ');
+ const sub='Missing resource: '+(k?k+', ':'')+area,body=`Type of help: ${k}\nArea: ${area}\n\nAnything to add (optional):\n\n\nPlease leave out names and private health details. This inbox is not monitored for emergencies. In an emergency, call 911 or 988.`;
+ return`<div class="miss"><h3>${k?'Not finding what you need?':"Can't find it?"}</h3><p>Let us know what's missing so it can be added.</p><a class="mb" href="mailto:Mindfulrecoverymd@gmail.com?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(body)}">Tell us what's missing</a><p class="m">This opens an email to Lindsey Weller, LCSW-C, with ${k?'the type of help and the area':'the area'} filled in, not the words you typed. You choose whether to send it, and she will see your email address. For help right now, call 211.</p></div>`}
 let asked=null;
-function answer(q){const u=understand(q),w=u.where;asked=u;S.askOut=!!(w.cs||w.st);let h=urgent(u),n=u.needs,shown=new Set(),found=0;
+function answer(q){const u=understand(q),w=u.where;asked=u;S.askOut=!!(w.cs||w.st);let h=urgent(u),n=u.needs,shown=new Set(),found=0;const lack=[],calm=!u.crisis&&!u.harm&&!u.now911&&!u.kid&&!u.needs.some(x=>x.k==='dv');
  if((u.crisis||u.harm)&&!n.length){u.walk=true;n=[{k:'mental',l:'Mental health'}]}
  const per=n.length>2?3:n.length>1?4:6,day=u.day>=0?DAYS[u.day][0].toUpperCase()+DAYS[u.day].slice(1):'';
  if(w.far)h+=`<p class="warn">ZIP code ${e(w.zip)} is outside the area covered here (Maryland, DC, Delaware, Virginia, New Jersey and Pennsylvania). Call 211 for help where you are. These are Baltimore listings.</p>`;
@@ -351,7 +356,7 @@ function answer(q){const u=understand(q),w=u.where;asked=u;S.askOut=!!(w.cs||w.s
  const events=()=>{if(!S.askOut&&!u.crisis&&!u.harm){const ks=n.map(x=>x.k),es=live().filter(d=>!d.state&&(u.give?d.kind==='give'||/volunteer/.test(dtext(d)):d.kind==='get')&&(u.give?!ks.length||d.cats.some(c=>ks.includes(c)):u.event?(!ks.length&&!u.words.some(x=>/^(toy|coat|turkey)/.test(x))||u.words.some(x=>/^(toy|coat|turkey|christma)/.test(x)&&dtext(d).includes(x))):u.day>=0&&d.next?.getDay()===u.day&&d.next-day0(new Date())<7*864e5&&d.cats.some(c=>ks.includes(c)))).slice(0,4);
   if(es.length){h+=`<h3 class="ah">${u.give?'Donate or volunteer':'Giveaways and events'}</h3><div class="evs">${es.map(ev).join('')}</div>`;found+=es.length}}};
  if(u.event||u.give){events();if(found&&(u.give||!n.some(d=>rank(u,d.k)[0]?.hit)))n=[]}
- for(const d of n){let a=rank(u,d.k).filter(x=>!shown.has(x.r.id)),note='',total=a.length;
+ for(const d of n){let a=rank(u,d.k).filter(x=>!shown.has(x.r.id)),note='',total=a.length;if(a.filter(x=>S.askOut?reg(x.r)==='county'&&!/^o-(c|de|dc|va|nj|pa)-/.test(x.r.id):!x.r.region).length<(S.askOut?3:6))lack.push(d.l);
   if(u.walk){const b=a.filter(x=>x.r.access==='walk'||/walk ?in/.test(u.raw)===false&&x.r.access==='same');if(b.length)a=b;else if(a.length)note='None of these are confirmed for walk-ins, so call first.'}
   if(u.day>=0&&!['homeless','dv','crisis','aps'].includes(d.k)){const b=a.filter(x=>x.r.days.includes(u.day));if(b.length)a=b;else if(a.length)note+=(note?' ':'')+`No set ${day} hours are listed for these, so call first.`;if(/\b(tonight|right now|now)\b/.test(u.raw)&&b.length)note+=(note?' ':'')+'Check the hours. Some close early in the day.'}
   if(!a.length){if(!total&&!named.length)h+=`<h3 class="ah">${e(d.l)}</h3><p>Nothing is listed for this in ${e(placeName(w))} yet. Call 211 and ask for ${e(d.l.toLowerCase())}.</p>`;continue}
@@ -360,6 +365,7 @@ function answer(q){const u=understand(q),w=u.where;asked=u;S.askOut=!!(w.cs||w.s
  if(!(u.event||u.give))events();
  if(!n.length&&!found&&!u.kid&&!u.now911){const a=rank(u,'').filter(x=>x.hit&&x.hit>=Math.ceil(u.words.length/2)).slice(0,6);if(a.length&&u.words.length){h+=`<h3 class="ah">Listings that mention those words</h3><div class="cards">${a.map(x=>askCard(x.r)).join('')}</div>`;found=a.length}
   else h+=`<p>${S.askOut||w.zip||w.bc?`Got the place: ${e(placeName(w))}. Now add what you need, such as food, shelter, therapy or a ride.`:'No listings matched that. Try a simpler word, such as food, rent, shelter, therapy, detox, dentist or lawyer. You can also call 211, any time, and tell them what you need.'}</p>`}
+ if(calm&&!u.give&&(lack.length||!found&&u.words.length))h+=missing(lack,u);
  const what=u.give&&found?'Donate or volunteer':n.length&&!u.crisis&&!u.harm?n.map(x=>x.l).join(', '):'',head=found?`${u.crisis||u.harm?'Help for right now':what||(u.event&&!named.length?'Giveaways and events':'Here is what matched')}${what&&day&&!n.every(x=>['homeless','dv','crisis','aps'].includes(x.k))?' open '+day+(what?',':''):''}${what||named.length?' in or near '.replace('in or near ',w.zip&&!w.far&&!S.askOut?'near ':'in ')+placeName(w):''}`:u.crisis||u.now911||u.kid||u.harm?'Help for right now':'Add a little more';
  $('ans').innerHTML=`<div class="ansh"><h2 id="ah" tabindex="-1">${e(head)}</h2><button class="chip" id="aclear">Clear</button></div>${found&&!u.crisis&&!u.harm&&!u.now911?'<p class="m">Call before you go. Hours and rules change.</p>':''}${h}`;
  $('ans').hidden=false;$('aclear').onclick=wipe;tray();
