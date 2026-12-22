@@ -8229,6 +8229,28 @@
   "reach": "md"
  },
  {
+  "id": "rx-goodpill",
+  "name": "Good Pill mail-order pharmacy",
+  "cats": [
+   "rx"
+  ],
+  "addr": "By mail. goodpill.org",
+  "phone": "888-987-5187",
+  "services": "Nonprofit pharmacy that fills prescriptions and mails the medicine to you.",
+  "who": "Marylanders with no insurance, or whose insurance does not cover enough",
+  "bring": "Proof of residence",
+  "note": "",
+  "source": "https://search.211md.org/search/bae63af9-2a19-54f4-bcc0-e5be9ca0d829",
+  "asof": "211 Maryland, date not shown",
+  "reach": "md",
+  "near": false,
+  "confirm": true,
+  "added": "2026-12-22",
+  "updated": "",
+  "days": [],
+  "hours": "Call for hours"
+ },
+ {
   "id": "su-nami",
   "name": "NAMI Metro Baltimore HelpLine and support groups",
   "cats": [
