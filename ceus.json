@@ -462,25 +462,6 @@
    "free": true
   },
   {
-   "title": "Supervision, ethics and clinical workshops",
-   "sponsor": "University of Maryland School of Social Work, Continuing Professional Education",
-   "cats": [
-    "c1",
-    "sup",
-    "eth"
-   ],
-   "hours": "Varies",
-   "cost": "Varies",
-   "url": "https://ssw.umaryland.edu/cpe/catalog",
-   "date": "",
-   "end": "",
-   "time": "",
-   "format": "Check each class",
-   "note": "No 2027 dates were posted on Dec 23, 2026. Call 410-706-7790.",
-   "basis": "On the board's sponsor list, Dec 18, 2026",
-   "free": false
-  },
-  {
    "title": "Virtual seminars for professionals",
    "sponsor": "Gilchrist Training Institute",
    "cats": [
@@ -550,6 +531,115 @@
    "note": "",
    "basis": "On the board's sponsor list, Dec 18, 2026",
    "free": false
+  },
+  {
+   "title": "Spring 2027 live workshops: supervision, ethics, anti-oppressive practice and more",
+   "sponsor": "University of Maryland School of Social Work, Continuing Professional Education",
+   "cats": [
+    "c1",
+    "sup",
+    "anti",
+    "eth"
+   ],
+   "hours": "Usually 3 each",
+   "cost": "Set for each class",
+   "url": "https://umbsswcpe.ce21.com/",
+   "date": "",
+   "end": "",
+   "time": "January to July 2027. See the catalog for dates.",
+   "format": "Live online, or in person",
+   "note": "The spring catalog comes out in December. Look for \"Live Interactive Webinar\" or in person, which are Category I. UM lists its plain \"Live Webinars\" as Category II. Questions: 410-706-1839 or cpe@ssw.umaryland.edu.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false,
+   "um": true
+  },
+  {
+   "title": "Certificate programs",
+   "sponsor": "University of Maryland School of Social Work, Continuing Professional Education",
+   "cats": [],
+   "hours": "Ask",
+   "cost": "Ask",
+   "url": "https://www.ssw.umaryland.edu/cpe/certificates--immersive-learning/",
+   "date": "",
+   "end": "",
+   "time": "",
+   "format": "Check each program",
+   "note": "Longer programs in motivational interviewing, trauma treatment with children, case management, substance use, forensic social work and more. The pages do not show dates or CEU categories, so ask first: 410-706-1839.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false,
+   "um": true
+  },
+  {
+   "title": "The Future of Social Work and Artificial Intelligence",
+   "sponsor": "University of Maryland School of Social Work, Continuing Professional Education",
+   "cats": [
+    "c2"
+   ],
+   "hours": "1.5",
+   "cost": "$15",
+   "url": "https://umbsswcpe.ce21.com/item/gcai",
+   "date": "",
+   "end": "",
+   "time": "",
+   "format": "Recorded. Watch any time",
+   "note": "You have 30 days to watch it. There is a short quiz. No refunds.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false,
+   "um": true
+  },
+  {
+   "title": "Implicit Bias in Behavioral Health",
+   "sponsor": "University of Maryland School of Social Work, Continuing Professional Education",
+   "cats": [
+    "c2"
+   ],
+   "hours": "1",
+   "cost": "Price on the class page",
+   "url": "https://umbsswcpe.ce21.com/item/ibandsr",
+   "date": "",
+   "end": "",
+   "time": "",
+   "format": "Recorded. Watch any time",
+   "note": "UM says it meets the one-time implicit bias training. The page does not mention structural racism, so you may need that separately. Because it is Category II, it does not count for the 3 anti-oppressive hours.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false,
+   "um": true
+  },
+  {
+   "title": "Trauma-Informed Assessments for Teen Dating Violence",
+   "sponsor": "University of Maryland School of Social Work, Continuing Professional Education",
+   "cats": [
+    "c2"
+   ],
+   "hours": "1",
+   "cost": "$15",
+   "url": "https://umbsswcpe.ce21.com/item/vaw-223-redefining-traumainformed-assessments-teen-dating-violence-introduction-vip-study-demand-107790",
+   "date": "",
+   "end": "",
+   "time": "",
+   "format": "Recorded. Watch any time",
+   "note": "You have 30 days to watch it. No refunds.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false,
+   "um": true
+  },
+  {
+   "title": "Clozapine Bootcamp",
+   "sponsor": "University of Maryland School of Social Work, Continuing Professional Education",
+   "cats": [
+    "c2"
+   ],
+   "hours": "30.25",
+   "cost": "Price on the class page",
+   "url": "https://umbsswcpe.ce21.com/item/clozapine",
+   "date": "",
+   "end": "",
+   "time": "",
+   "format": "Recorded. Watch any time",
+   "note": "Nine recorded parts, with 8 months to finish. Only 20 Category II hours count per renewal, or 15 for an LBSW. Ask UM to confirm the hours are for social workers.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false,
+   "um": true
   }
  ]
 }
