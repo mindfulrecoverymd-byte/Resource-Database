@@ -46,6 +46,15 @@ h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:800;margin:0 0 6p
 @media(max-width:1000px){.street{grid-template-columns:repeat(5,minmax(0,1fr));row-gap:14px}.house{min-height:0}.house b{font-size:14px;padding-inline:2px}}
 @media(max-width:640px){.win{display:none}.house b{font-size:14px;padding-inline:2px}.street{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:12px}.house{min-height:0}.win{margin-bottom:0}.win i{height:26px}.door{height:30px;width:24px}.house:last-child:nth-child(3n+1){grid-column:1/-1}}
 </style>
+<style>
+html{scroll-padding-top:72px}
+#loc{position:sticky;top:0;z-index:4;background:var(--ink);color:var(--bg)}#loc .w{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;padding-block:8px;min-height:56px;justify-content:center}
+#loch{margin:0;font-size:clamp(17px,2vw,21px);line-height:1.25;font-weight:800}#loch span{font-weight:600}
+#locb{min-height:40px;padding:0 14px;border:2px solid var(--bg);border-radius:4px;background:none;font-weight:600}#loc :focus-visible{outline-color:var(--bg)}
+@media(max-width:640px){#loc .w{flex-wrap:nowrap;justify-content:space-between;padding-block:7px}#loch{font-size:16px;flex:1}#locb i{display:none}}
+#locb i{font-style:normal}#locb[hidden]{display:none}@media print{#loc{position:static}}
+</style>
+<div id="loc"><div class="w"><h2 id="loch" role="status"><span>Searching in:</span> Baltimore City and nearby Baltimore County</h2><button id="locb" aria-label="Change location">Change<i> location</i></button></div></div>
 <header><div class="w">
 <div class="top"><div><span class="logo" role="img" aria-label="Mindful Recovery LLC"></span><h1>Mindful Recovery LLC Resource Database</h1><p id="stamp">Loading listings…</p><p>Comments, quality control remarks, or corrections? Email <a style="color:inherit;overflow-wrap:anywhere" href="mailto:Mindfulrecoverymd@gmail.com?subject=Resource%20Database">Mindfulrecoverymd@gmail.com</a></p></div>
 </div>
@@ -187,7 +196,7 @@ const drawOev=()=>{const la=live().filter(d=>d.state&&(!S.os||d.state===S.os)&&(
 const drawTypes=a=>{const n={};for(const r of a)for(const c of r.cats)n[c]=(n[c]||0)+1;const pl=S.oc?short(S.oc):S.os?SN(S.os):'';
  $('ostreet').innerHTML=GROUPS.map(([t,ks],i)=>[t,ks.filter(k=>n[k]||S.ok===k),i]).filter(g=>g[1].length).map(([t,ks,i])=>`<h3 class="gh" id="og${i}">${t}</h3><div class="street" role="group" aria-labelledby="og${i}">${ks.map(k=>{const[,l,c,h]=CATS.find(c=>c[0]===k),x=n[k]||0;return`<button class="house" id="ocat-${k}" data-ocat="${k}" aria-pressed="${S.ok===k}" style="--c:${c};--h:${h}px"><b>${l}</b><small>${x} ${x===1?'listing':'listings'}</small><span class="win"><i></i><i></i></span><span class="door"></span><span class="stoop"></span></button>`}).join('')}</div>`).join('');
  $('olh').textContent=(S.ok?label[S.ok]:'All listings')+(pl?(S.ok?', ':' for ')+pl:'');$('oback').hidden=!S.ok;$('osafe').hidden=S.ok!=='dv'};
-const drawOut=()=>{drawOev();const rk={county:0,md:1,us:2};let a=outs().filter(r=>(!S.reg||reg(r)===S.reg)&&(!S.os||reg(r)==='us'||sts(r).includes(S.os))&&(!S.oc||(reg(r)==='county'?r.counties.includes(S.oc):reg(r)==='us'||sts(r).includes(ofS(S.oc))))&&S.oq.toLowerCase().split(/\s+/).every(w=>(text(r)+' '+tag(r).toLowerCase()+' '+(r.counties||[]).join(' ').toLowerCase()+' '+(r.lines||[]).flat().join(' ').toLowerCase()).includes(w)));drawTypes(a);if(S.ok)a=a.filter(r=>r.cats.includes(S.ok));
+const drawOut=()=>{drawLoc();drawOev();const rk={county:0,md:1,us:2};let a=outs().filter(r=>(!S.reg||reg(r)===S.reg)&&(!S.os||reg(r)==='us'||sts(r).includes(S.os))&&(!S.oc||(reg(r)==='county'?r.counties.includes(S.oc):reg(r)==='us'||sts(r).includes(ofS(S.oc))))&&S.oq.toLowerCase().split(/\s+/).every(w=>(text(r)+' '+tag(r).toLowerCase()+' '+(r.counties||[]).join(' ').toLowerCase()+' '+(r.lines||[]).flat().join(' ').toLowerCase()).includes(w)));drawTypes(a);if(S.ok)a=a.filter(r=>r.cats.includes(S.ok));
  const main=r=>/^o-(c|de|dc|va|nj|pa)-/.test(r.id)?0:1;a.sort((x,y)=>rk[reg(x)]-rk[reg(y)]||main(x)-main(y)||x.name.localeCompare(y.name));$('ocount').textContent=`${a.length} of ${outs().length} listings`;$('ojump').textContent=a.length===1?'See 1 listing':`See ${a.length.toLocaleString('en-US')} listings`;$('omore').hidden=a.length<=S.on;$('omore').textContent=`Show more (${a.length-S.on} left)`;
  $('olist').innerHTML=a.slice(0,S.on).map(r=>card(r).replace('<p class="tags">',`<p class="tags"><b>${e(tag(r))}</b> · `)).join('')||'<p>No listings match. Try another word, or call 211 from anywhere in these states.</p>';
  for(const k of['all','county','md','us'])$('r-'+k).setAttribute('aria-pressed',S.reg===(k==='all'?'':k));tray()};
@@ -203,6 +212,10 @@ const getCeu=()=>{drawCeu();if(!C)load('ceus.json').then(x=>{C=x;drawCeu()}).cat
 const show=()=>{const ce=S.view==='ceu',o=S.view!=='in';$('ceu').hidden=!ce;$('v-ceu').setAttribute('aria-pressed',ce);if(ce)getCeu();$('outside').hidden=S.view!=='out';$('street').hidden=$('find').hidden=$('listings').hidden=o;document.querySelector('.filters').hidden=o;document.querySelector('header').classList.toggle('out',o);$('v-in').setAttribute('aria-pressed',!o);$('v-out').setAttribute('aria-pressed',S.view==='out');if(o)$('drives-section').hidden=true};
 const HL=['shelter-hotline','hl-county','hl-outreach','hl-freeze','hl-vets','weinberg','beans-bread','sisters','pauls','hch','hch-county','hl-plase','hl-mcvet','hl-hearts','yes','hl-id'],hlr=r=>{const i=HL.indexOf(r.id);return i<0?50:i};
 const DV=['house-ruth','dv-turnaround','dv-fcc','dv-hotline','dv-order','dv-commissioner','dv-hope','dv-adelante'],dvr=r=>{const i=DV.indexOf(r.id);return i<0?(/^dv-(gateway|harbel)$/.test(r.id)?99:50):i};
+// the bar at the top that says which place the listings are for
+const place=()=>{if(S.view==='ceu')return['Showing:','Social work CEUs for Maryland'];if(S.view==='in')return['Searching in:',S.near?'Close to 21206 in Baltimore':'Baltimore City and nearby Baltimore County'];if(S.reg==='us')return['Searching in:','National lines'];
+ const st=S.oc?ofS(S.oc):S.os,n=S.oc?(st==='DC'?'Washington, DC':short(S.oc)+', '+st):st?SN(st):'';return['Searching in:',n?n+(S.reg==='md'?' (statewide only)':''):'All 5 states and DC, plus national lines']};
+const drawLoc=()=>{const[a,b]=place(),h=`<span>${a}</span> ${e(b)}`;if($('loch').innerHTML!==h)$('loch').innerHTML=h;$('locb').hidden=S.view==='ceu'};
 function draw(){
  const rk=r=>['carepoint','mla','carepoint-cru'].includes(r.id)?-2:r.id==='mindful-recovery'?-1:r.access==='walk'?0:r.access==='same'?1:2,out=R.filter(r=>pass(r));if(['mental','substance','legal','crisis'].includes(S.cat))out.sort((a,b)=>rk(a)-rk(b)||(rk(a)===1?b.near-a.near:0));
  const hs=([k,n,c,h])=>`<button class="house" id="cat-${k}" data-cat="${k}" aria-pressed="${S.cat===k}" style="--c:${c};--h:${h}px"><b>${n}</b><small>${(c=>c+(c===1?' listing':' listings'))(R.filter(r=>pass(r,k)).length)}</small><span class="win"><i></i><i></i></span><span class="door"></span><span class="stoop"></span></button>`;
@@ -226,6 +239,7 @@ for(const k of['all','county','md','us'])$('r-'+k).onclick=()=>{S.reg=k==='all'?
 $('ostreet').onclick=v=>{const b=v.target.closest('[data-ocat]');if(!b)return;keep(()=>{S.ok=S.ok===b.dataset.ocat?'':b.dataset.ocat;$('ok').value=S.ok;again()});if(S.ok)go('olh','olh')};
 $('ojump').onclick=()=>go('olh','olh');
 $('oback').onclick=()=>{S.ok='';$('ok').value='';again();go('obrowse','obh')};
+$('locb').onclick=()=>{if(S.view==='out')go('oh','os');else{document.querySelector('.tabs').scrollIntoView({block:'center'});$('v-'+S.view).focus({preventScroll:true})}};
 $('todrives').onclick=()=>go('drives-section');
 $('top').onclick=()=>{document.body.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});$(S.view!=='in'?'v-'+S.view:'cat-'+(S.cat||'food')).focus({preventScroll:true})};
 addEventListener('scroll',()=>{$('top').hidden=scrollY<500},{passive:true});
