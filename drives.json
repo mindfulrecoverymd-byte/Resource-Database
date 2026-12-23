@@ -2864,5 +2864,560 @@
   "counties": [
    "Richmond area (Virginia)"
   ]
+ },
+ {
+  "id": "s-34th",
+  "name": "Miracle on 34th Street holiday lights",
+  "kind": "social",
+  "cats": [],
+  "when": "Evenings through Fri, Jan 1, from 6pm",
+  "rule": {
+   "dates": [
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01"
+   ]
+  },
+  "start": "",
+  "skip": [],
+  "until": "22:00",
+  "addr": "700 block of W. 34th St",
+  "phone": "",
+  "services": "Free neighborhood holiday lights to walk through.",
+  "note": "",
+  "confirm": false,
+  "source": "https://www.baltimoremagazine.com/section/events/baltimore-events-calendar-december-2026-holiday-traditions-markets-festivals-concerts-exhibits/",
+  "asof": "Baltimore magazine, Dec 2026",
+  "added": "2026-12-23",
+  "updated": ""
+ },
+ {
+  "id": "s-carol",
+  "name": "Christmas caroling in Fells Point",
+  "kind": "social",
+  "cats": [],
+  "when": "Wed, Dec 23, 7–9:30pm",
+  "rule": {
+   "date": "2026-12-23"
+  },
+  "start": "",
+  "skip": [],
+  "until": "21:30",
+  "addr": "Polish Home Club, Fells Point",
+  "phone": "",
+  "services": "Neighborhood caroling.",
+  "note": "The cost is not posted.",
+  "confirm": true,
+  "source": "https://baltimorefishbowl.com/stories/mark-your-calendars-december-2026-events/",
+  "asof": "Baltimore Fishbowl, Dec 2026",
+  "added": "2026-12-23",
+  "updated": ""
+ },
+ {
+  "id": "d-give-moveable",
+  "name": "Christmas Eve meal delivery drivers, Moveable Feast",
+  "kind": "give",
+  "cats": [
+   "food"
+  ],
+  "when": "Thu, Dec 24, 9am–noon",
+  "rule": {
+   "date": "2026-12-24"
+  },
+  "start": "",
+  "skip": [],
+  "until": "12:00",
+  "addr": "2525 Loch Raven Rd",
+  "phone": "",
+  "services": "Drivers bring meals to people who are sick.",
+  "note": "Email volunteer@mfeast.org first to see if they still need drivers. You need a license, car and insurance.",
+  "confirm": true,
+  "source": "https://baltimorechronicle.com/society/where-to-volunteer-on-christmas-day-2026-in-baltimore-meal-services-and-holiday-opportunities/",
+  "asof": "Baltimore Chronicle, Dec 13, 2026",
+  "added": "2026-12-23",
+  "updated": "",
+  "end": "2026-12-24"
+ },
+ {
+  "id": "s-kwanzaa-wax",
+  "name": "Great Blacks in Wax Kwanzaa celebration",
+  "kind": "social",
+  "cats": [
+   "family"
+  ],
+  "when": "Sat, Dec 26, 6–8pm",
+  "rule": {
+   "date": "2026-12-26"
+  },
+  "start": "",
+  "skip": [],
+  "until": "20:00",
+  "addr": "Henderson-Hopkins School, 2100 Ashland Ave",
+  "phone": "",
+  "services": "Free Kwanzaa celebration with a focus on children.",
+  "note": "",
+  "confirm": false,
+  "source": "https://www.baltimoremagazine.com/section/events/baltimore-events-calendar-december-2026-holiday-traditions-markets-festivals-concerts-exhibits/",
+  "asof": "Baltimore magazine, Dec 2026",
+  "added": "2026-12-23",
+  "updated": ""
+ },
+ {
+  "id": "s-tendea",
+  "name": "Tendea Family Kwanzaa celebration",
+  "kind": "social",
+  "cats": [],
+  "when": "Wed, Dec 30, 5:30–9pm. Doors open at 4:30pm.",
+  "rule": {
+   "date": "2026-12-30"
+  },
+  "start": "",
+  "skip": [],
+  "until": "21:00",
+  "addr": "Eubie Blake Center, 847 N. Howard St",
+  "phone": "",
+  "services": "Community Kwanzaa program.",
+  "note": "Sign up on Eventbrite first. The cost is not posted.",
+  "confirm": true,
+  "source": "https://baltimorechronicle.com/society/kwanzaa-baltimore-dates-events/",
+  "asof": "Baltimore Chronicle, Dec 2026",
+  "added": "2026-12-23",
+  "updated": ""
+ },
+ {
+  "id": "s-nye",
+  "name": "New Year's Eve Spectacular, Inner Harbor",
+  "kind": "social",
+  "cats": [],
+  "when": "Thu, Dec 31, 7pm. Fireworks at midnight.",
+  "rule": {
+   "date": "2026-12-31"
+  },
+  "start": "",
+  "skip": [],
+  "until": "23:59",
+  "addr": "Inner Harbor",
+  "phone": "",
+  "services": "Free live music, food vendors, family activities and fireworks.",
+  "note": "",
+  "confirm": false,
+  "source": "https://www.baltimorecity.gov/mayor/news-media/press-releases/2026-12-01-mayor-brandon-m-scott-and-the-mayors-office-of-arts-culture-entertainment-to-present-baltimores-second-annual-new-years-eve-spectacular",
+  "asof": "City press release, Dec 1, 2026",
+  "added": "2026-12-23",
+  "updated": ""
+ },
+ {
+  "id": "s-hike-np",
+  "name": "First Day Hike, North Point State Park",
+  "kind": "social",
+  "cats": [],
+  "when": "Fri, Jan 1, 9am",
+  "rule": {
+   "date": "2027-01-01"
+  },
+  "start": "",
+  "skip": [],
+  "until": "11:30",
+  "addr": "North Point State Park, Baltimore County",
+  "phone": "",
+  "services": "Ranger-led hike of about 2 miles. No sign-up.",
+  "note": "$3 per car. Wear bright orange, because the hike goes through a hunting area.",
+  "confirm": false,
+  "source": "https://dnr.maryland.gov/publiclands/Pages/firstdayhikes.aspx",
+  "asof": "Maryland Park Service, read Dec 23, 2026",
+  "added": "2026-12-23",
+  "updated": ""
+ },
+ {
+  "id": "s-hike-av",
+  "name": "Adaptive First Day Hike, Patapsco Valley State Park",
+  "kind": "social",
+  "cats": [
+   "dd"
+  ],
+  "when": "Fri, Jan 1, noon–3pm",
+  "rule": {
+   "date": "2027-01-01"
+  },
+  "start": "",
+  "skip": [],
+  "until": "15:00",
+  "addr": "Avalon Area, Shelter 106",
+  "phone": "",
+  "services": "Ranger-led 2-mile hike on a flat, paved trail.",
+  "note": "$5. Sign up first.",
+  "confirm": false,
+  "source": "https://dnr.maryland.gov/publiclands/Pages/firstdayhikes.aspx",
+  "asof": "Maryland Park Service, read Dec 23, 2026",
+  "added": "2026-12-23",
+  "updated": ""
+ },
+ {
+  "id": "d-bms",
+  "name": "Black Male Summit Series",
+  "kind": "get",
+  "cats": [],
+  "when": "Fri, Jan 8, noon–4pm",
+  "rule": {
+   "date": "2027-01-08"
+  },
+  "start": "",
+  "skip": [],
+  "until": "16:00",
+  "addr": "Lexington Market Community Room",
+  "phone": "",
+  "services": "Community summit. Lunch is provided.",
+  "note": "Check whether you need to sign up.",
+  "confirm": true,
+  "source": "https://www.bmoreconnect.org/upcomingbaltimoreevents",
+  "asof": "Baltimore CONNECT, read Dec 23, 2026",
+  "added": "2026-12-23",
+  "updated": ""
+ },
+ {
+  "id": "e-md-xmaspark",
+  "name": "Christmas at the Park",
+  "kind": "social",
+  "cats": [],
+  "when": "Wed, Dec 23, 6–8pm",
+  "rule": {
+   "date": "2026-12-23"
+  },
+  "start": "",
+  "skip": [],
+  "until": "20:00",
+  "addr": "Millard Tydings Memorial Park, 908 S. Washington St, Havre de Grace",
+  "phone": "",
+  "services": "Free community event with coffee.",
+  "note": "",
+  "confirm": false,
+  "source": "https://harfordtv.org/events-calendar/",
+  "asof": "Harford TV calendar, read Dec 23, 2026",
+  "added": "2026-12-23",
+  "updated": "",
+  "state": "Maryland",
+  "counties": [
+   "Harford County"
+  ]
+ },
+ {
+  "id": "e-md-hdgkwanzaa",
+  "name": "Kwanzaa celebration, Havre de Grace",
+  "kind": "social",
+  "cats": [],
+  "when": "Sat, Dec 26, 11am–3pm",
+  "rule": {
+   "date": "2026-12-26"
+  },
+  "start": "",
+  "skip": [],
+  "until": "15:00",
+  "addr": "Havre de Grace Colored School Museum, 555 Alliance St",
+  "phone": "",
+  "services": "Candle lighting, performances and crafts.",
+  "note": "The cost is not posted.",
+  "confirm": true,
+  "source": "https://harfordtv.org/events-calendar/",
+  "asof": "Harford TV calendar, read Dec 23, 2026",
+  "added": "2026-12-23",
+  "updated": "",
+  "state": "Maryland",
+  "counties": [
+   "Harford County"
+  ]
+ },
+ {
+  "id": "e-md-duck",
+  "name": "New Year's Duck Drop",
+  "kind": "social",
+  "cats": [],
+  "when": "Thu, Dec 31, 8pm–midnight",
+  "rule": {
+   "date": "2026-12-31"
+  },
+  "start": "",
+  "skip": [],
+  "until": "23:59",
+  "addr": "Concord Point Park, 352 Commerce St, Havre de Grace",
+  "phone": "",
+  "services": "Music and midnight fireworks.",
+  "note": "",
+  "confirm": false,
+  "source": "https://harfordtv.org/events-calendar/",
+  "asof": "Harford TV calendar, read Dec 23, 2026",
+  "added": "2026-12-23",
+  "updated": "",
+  "state": "Maryland",
+  "counties": [
+   "Harford County"
+  ]
+ },
+ {
+  "id": "e-md-nabash",
+  "name": "Narcotics Anonymous Holiday Bash",
+  "kind": "social",
+  "cats": [
+   "substance",
+   "support"
+  ],
+  "when": "Fri, Dec 25, 10am–6pm",
+  "rule": {
+   "date": "2026-12-25"
+  },
+  "start": "",
+  "skip": [],
+  "until": "18:00",
+  "addr": "Commotion Dance Studio, 18012 Mateny Rd, Germantown, 20874",
+  "phone": "800-543-4670",
+  "services": "Sober Christmas Day gathering.",
+  "note": "Bring a food item or dessert to share if you can. Donations are welcome.",
+  "confirm": false,
+  "source": "https://www.cprna.org/event/mana-holiday/",
+  "asof": "NA regional calendar, read Dec 23, 2026",
+  "added": "2026-12-23",
+  "updated": "",
+  "state": "Maryland",
+  "counties": [
+   "Montgomery County"
+  ]
+ },
+ {
+  "id": "e-md-najam",
+  "name": "Narcotics Anonymous online speaker jam",
+  "kind": "social",
+  "cats": [
+   "substance",
+   "support"
+  ],
+  "when": "Sat, Dec 26, noon–5pm",
+  "rule": {
+   "date": "2026-12-26"
+  },
+  "start": "",
+  "skip": [],
+  "until": "17:00",
+  "addr": "Online by Zoom",
+  "phone": "800-543-4670",
+  "services": "Online recovery speakers. The Zoom details are on the event page.",
+  "note": "Open to people anywhere.",
+  "confirm": false,
+  "source": "https://www.cprna.org/event/speaker-jam/",
+  "asof": "NA regional calendar, read Dec 23, 2026",
+  "added": "2026-12-23",
+  "updated": "",
+  "state": "Maryland",
+  "counties": [
+   "Montgomery County"
+  ]
+ },
+ {
+  "id": "e-md-temple",
+  "name": "Festival of Lights, Kensington",
+  "kind": "social",
+  "cats": [],
+  "when": "Nightly through Fri, Jan 1, 4:30–8:45pm",
+  "rule": {
+   "dates": [
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01"
+   ]
+  },
+  "start": "",
+  "skip": [],
+  "until": "20:45",
+  "addr": "Washington DC Temple Visitors’ Center, 9900 Stoneybrook Dr, Kensington, 20895",
+  "phone": "",
+  "services": "Free holiday lights.",
+  "note": "You need a free timed parking pass.",
+  "confirm": false,
+  "source": "https://www.rallytakesthetrain.com/maryland-events/best-christmas-activities",
+  "asof": "Maryland events guide, read Dec 22, 2026",
+  "added": "2026-12-23",
+  "updated": "",
+  "state": "Maryland",
+  "counties": [
+   "Montgomery County"
+  ]
+ },
+ {
+  "id": "e-md-parade",
+  "name": "Military Bowl Parade",
+  "kind": "social",
+  "cats": [],
+  "when": "Mon, Dec 28, 10am",
+  "rule": {
+   "date": "2026-12-28"
+  },
+  "start": "",
+  "skip": [],
+  "until": "11:30",
+  "addr": "Starts at West St and Amos Garrett Blvd, Annapolis",
+  "phone": "",
+  "services": "Free parade.",
+  "note": "",
+  "confirm": false,
+  "source": "https://www.eyeonannapolis.net/2026/11/the-annapolis-holiday-event-guide-from-chocolate-to-clydesdales/",
+  "asof": "Eye On Annapolis, Nov 2026",
+  "added": "2026-12-23",
+  "updated": "",
+  "state": "Maryland",
+  "counties": [
+   "Anne Arundel County"
+  ]
+ },
+ {
+  "id": "e-md-donut",
+  "name": "Krumpe’s Donut Drop",
+  "kind": "social",
+  "cats": [
+   "family"
+  ],
+  "when": "Thu, Dec 31, 5–7pm",
+  "rule": {
+   "date": "2026-12-31"
+  },
+  "start": "",
+  "skip": [],
+  "until": "19:00",
+  "addr": "Meritus Park, Hagerstown",
+  "phone": "",
+  "services": "Free family New Year’s Eve event. Free donuts for the first 5,000 people.",
+  "note": "Some parking costs money.",
+  "confirm": false,
+  "source": "https://mdtheatre.org/donut-drop-2026",
+  "asof": "Maryland Theatre, read Dec 23, 2026",
+  "added": "2026-12-23",
+  "updated": "",
+  "state": "Maryland",
+  "counties": [
+   "Washington County"
+  ]
+ },
+ {
+  "id": "e-md-candle",
+  "name": "Candlelights on the Creek",
+  "kind": "social",
+  "cats": [],
+  "when": "Thu, Dec 31. Time not posted.",
+  "rule": {
+   "date": "2026-12-31"
+  },
+  "start": "",
+  "skip": [],
+  "until": "",
+  "addr": "Carroll Creek Park, Frederick",
+  "phone": "",
+  "services": "Free event with candles, live music and activities, rain or shine.",
+  "note": "Check the time before you go.",
+  "confirm": true,
+  "source": "https://www.visitmaryland.org/list/new-years-eve-celebrations",
+  "asof": "Visit Maryland, read Dec 23, 2026",
+  "added": "2026-12-23",
+  "updated": "",
+  "state": "Maryland",
+  "counties": [
+   "Frederick County"
+  ]
+ },
+ {
+  "id": "e-md-berlin",
+  "name": "Berlin New Year’s Eve celebration",
+  "kind": "social",
+  "cats": [],
+  "when": "Thu, Dec 31. Ball drop at 6pm.",
+  "rule": {
+   "date": "2026-12-31"
+  },
+  "start": "",
+  "skip": [],
+  "until": "18:30",
+  "addr": "Downtown Berlin",
+  "phone": "",
+  "services": "Free early New Year’s Eve event with free parking.",
+  "note": "",
+  "confirm": false,
+  "source": "https://www.visitmaryland.org/list/new-years-eve-celebrations",
+  "asof": "Visit Maryland, read Dec 23, 2026",
+  "added": "2026-12-23",
+  "updated": "",
+  "state": "Maryland",
+  "counties": [
+   "Worcester County"
+  ]
+ },
+ {
+  "id": "e-md-easton",
+  "name": "Easton New Year celebration",
+  "kind": "social",
+  "cats": [],
+  "when": "Thu, Dec 31. Countdowns at 9pm and midnight.",
+  "rule": {
+   "date": "2026-12-31"
+  },
+  "start": "",
+  "skip": [],
+  "until": "23:59",
+  "addr": "Harrison St, by the Tidewater Inn, Easton",
+  "phone": "",
+  "services": "Outdoor New Year’s Eve countdowns.",
+  "note": "",
+  "confirm": false,
+  "source": "https://www.visitmaryland.org/list/new-years-eve-celebrations",
+  "asof": "Visit Maryland, read Dec 23, 2026",
+  "added": "2026-12-23",
+  "updated": "",
+  "state": "Maryland",
+  "counties": [
+   "Talbot County"
+  ]
+ },
+ {
+  "id": "e-dc-kwanzaa",
+  "name": "Kwanzaa at the Anacostia Community Museum",
+  "kind": "social",
+  "cats": [],
+  "when": "Daily, Dec 26 to Jan 1, noon–2pm",
+  "rule": {
+   "dates": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01"
+   ]
+  },
+  "start": "",
+  "skip": [],
+  "until": "14:00",
+  "addr": "1901 Fort Pl SE",
+  "phone": "",
+  "services": "Free Kwanzaa events.",
+  "note": "Signing up is suggested.",
+  "confirm": false,
+  "source": "https://afrodmv.com/kwanzaa-turns-60-where-to-celebrate-in-the-dmv-this-year/",
+  "asof": "AfroDMV, Dec 2026",
+  "added": "2026-12-23",
+  "updated": "",
+  "state": "DC",
+  "counties": [
+   "Washington, DC"
+  ]
  }
 ]

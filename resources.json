@@ -10582,5 +10582,328 @@
   "asof": "211 Maryland, Feb 2026",
   "added": "2026-12-23",
   "updated": ""
+ },
+ {
+  "id": "vo-civicworks",
+  "name": "Civic Works career training",
+  "cats": [
+   "work"
+  ],
+  "addr": "3501 Brehms Ln, 21213",
+  "phone": "410-929-6120",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "Construction, utility, solar and roofing training, with safety and forklift certificates.",
+  "who": "Unemployed or underemployed Baltimore residents",
+  "bring": "",
+  "near": false,
+  "note": "On the state list for free SNAP job training. If you do not get SNAP, ask what it costs.",
+  "confirm": false,
+  "source": "https://dhs.maryland.gov/documents/SNAP/FFY%2026-28%20Third%20Party%20Partner%20List%20Public%20Database.pdf",
+  "asof": "State SNAP training partner list, 2026–28",
+  "added": "2026-12-23",
+  "updated": "",
+  "more": [
+   [
+    "Program page",
+    "https://civicworks.com/career-training/center-for-sustainable-careers/"
+   ]
+  ]
+ },
+ {
+  "id": "vo-jarc",
+  "name": "Jane Addams Resource Corporation (JARC)",
+  "cats": [
+   "work"
+  ],
+  "addr": "4910 Park Heights Ave, 21215",
+  "phone": "410-900-1451",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "Welding and CNC machine training.",
+  "who": "People with SNAP. Others can ask.",
+  "bring": "",
+  "near": false,
+  "note": "On the state list for free SNAP job training. If you do not get SNAP, ask what it costs.",
+  "confirm": false,
+  "source": "https://dhs.maryland.gov/documents/SNAP/FFY%2026-28%20Third%20Party%20Partner%20List%20Public%20Database.pdf",
+  "asof": "State SNAP training partner list, 2026–28",
+  "added": "2026-12-23",
+  "updated": ""
+ },
+ {
+  "id": "vo-ncia",
+  "name": "NCIA Vocational Training Center",
+  "cats": [
+   "work"
+  ],
+  "addr": "310 S. Eden St, 21231",
+  "phone": "443-413-7825",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "17-week training in auto repair, HVAC and commercial driving (CDL Class B), with job help.",
+  "who": "Adults 18+. Welcomes people in recovery, people with a record and people who are homeless.",
+  "bring": "Photo ID",
+  "near": false,
+  "note": "Free for people who qualify, such as people with SNAP. Classes can fill, so ask about the next start date.",
+  "confirm": false,
+  "source": "https://www.ncianet.org/locations/",
+  "asof": "NCIA site, read Dec 23, 2026",
+  "added": "2026-12-23",
+  "updated": "",
+  "more": [
+   [
+    "WBAL, Jun 2026",
+    "https://www.wbaltv.com/article/free-hvac-training-maryland-job-placement/71679346"
+   ],
+   [
+    "State list",
+    "https://dhs.maryland.gov/documents/SNAP/FFY%2026-28%20Third%20Party%20Partner%20List%20Public%20Database.pdf"
+   ]
+  ]
+ },
+ {
+  "id": "vo-bti",
+  "name": "BioTechnical Institute of Maryland",
+  "cats": [
+   "work"
+  ],
+  "addr": "1101 W. Pratt St, Suite 302, 21223",
+  "phone": "410-752-4224",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "Tuition-free laboratory associate training.",
+  "who": "People with SNAP. Others can ask.",
+  "bring": "",
+  "near": false,
+  "note": "On the state list for free SNAP job training. If you do not get SNAP, ask what it costs.",
+  "confirm": false,
+  "source": "https://dhs.maryland.gov/documents/SNAP/FFY%2026-28%20Third%20Party%20Partner%20List%20Public%20Database.pdf",
+  "asof": "State SNAP training partner list, 2026–28",
+  "added": "2026-12-23",
+  "updated": ""
+ },
+ {
+  "id": "vo-npower",
+  "name": "NPower Maryland tech training",
+  "cats": [
+   "work"
+  ],
+  "addr": "1101 W. Pratt St, Suite 1A, 21223",
+  "phone": "410-694-7520",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "Computer and IT training, including CompTIA and Google IT certificates.",
+  "who": "People with SNAP. Others can ask.",
+  "bring": "",
+  "near": false,
+  "note": "On the state list for free SNAP job training. If you do not get SNAP, ask what it costs.",
+  "confirm": false,
+  "source": "https://dhs.maryland.gov/documents/SNAP/FFY%2026-28%20Third%20Party%20Partner%20List%20Public%20Database.pdf",
+  "asof": "State SNAP training partner list, 2026–28",
+  "added": "2026-12-23",
+  "updated": ""
+ },
+ {
+  "id": "vo-mnd",
+  "name": "Maryland New Directions",
+  "cats": [
+   "work"
+  ],
+  "addr": "2305 N. Charles St, 21218",
+  "phone": "410-230-0630",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "Vocational training, job search classes and one-on-one job coaching.",
+  "who": "People with SNAP. Others can ask.",
+  "bring": "",
+  "near": false,
+  "note": "On the state list for free SNAP job training. If you do not get SNAP, ask what it costs.",
+  "confirm": false,
+  "source": "https://dhs.maryland.gov/documents/SNAP/FFY%2026-28%20Third%20Party%20Partner%20List%20Public%20Database.pdf",
+  "asof": "State SNAP training partner list, 2026–28",
+  "added": "2026-12-23",
+  "updated": ""
+ },
+ {
+  "id": "vo-vfc",
+  "name": "Vehicles for Change, Full Circle auto training",
+  "cats": [
+   "work",
+   "reentry"
+  ],
+  "addr": "3419 Greenmount Ave, 21218",
+  "phone": "410-242-3168",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "Auto repair training.",
+  "who": "Adults 18+",
+  "bring": "Driver's license and high school diploma or GED",
+  "near": false,
+  "note": "Also has a 12-week auto internship in Halethorpe for people with a record.",
+  "confirm": false,
+  "source": "https://search.211md.org/search/20e40a4b-8d76-5af8-af7a-fd154063a8a8",
+  "asof": "211 Maryland, Aug 2026",
+  "added": "2026-12-23",
+  "updated": "",
+  "more": [
+   [
+    "Internship",
+    "https://search.211md.org/search/b03ad1a6-7134-59d5-9a44-859e9e556f1d"
+   ]
+  ]
+ },
+ {
+  "id": "vo-living",
+  "name": "Living Classrooms job training",
+  "cats": [
+   "work",
+   "reentry"
+  ],
+  "addr": "1417 Thames St, 21231",
+  "phone": "410-591-6710",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "Job training, and a work program for people leaving jail or prison.",
+  "who": "People with SNAP. Others can ask.",
+  "bring": "",
+  "near": false,
+  "note": "On the state list for free SNAP job training. If you do not get SNAP, ask what it costs.",
+  "confirm": false,
+  "source": "https://dhs.maryland.gov/documents/SNAP/FFY%2026-28%20Third%20Party%20Partner%20List%20Public%20Database.pdf",
+  "asof": "State SNAP training partner list, 2026–28",
+  "added": "2026-12-23",
+  "updated": ""
+ },
+ {
+  "id": "vo-roca",
+  "name": "Roca Baltimore job training",
+  "cats": [
+   "work"
+  ],
+  "addr": "880 Park Ave, Suite 200, 21201",
+  "phone": "443-439-4100",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "Training in food service, forklift, HVAC, auto repair and welding.",
+  "who": "People with SNAP. Others can ask.",
+  "bring": "",
+  "near": false,
+  "note": "On the state list for free SNAP job training. If you do not get SNAP, ask what it costs. Call to ask who can join.",
+  "confirm": false,
+  "source": "https://dhs.maryland.gov/documents/SNAP/FFY%2026-28%20Third%20Party%20Partner%20List%20Public%20Database.pdf",
+  "asof": "State SNAP training partner list, 2026–28",
+  "added": "2026-12-23",
+  "updated": ""
+ },
+ {
+  "id": "vo-wtc",
+  "name": "DORS Workforce and Technology Center",
+  "cats": [
+   "work",
+   "dd"
+  ],
+  "addr": "2301 Argonne Dr, 21218",
+  "phone": "410-554-9108",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "Career and technology training, GED classes and help getting ready for an apprenticeship.",
+  "who": "People with disabilities, including mental health conditions, referred by a DORS counselor",
+  "bring": "",
+  "near": false,
+  "note": "Start with DORS at 410-333-6118. Toll-free: 888-200-7117.",
+  "confirm": false,
+  "source": "https://dors.maryland.gov/Brochures/WTC.pdf",
+  "asof": "DORS brochure, read Dec 23, 2026",
+  "added": "2026-12-23",
+  "updated": ""
+ },
+ {
+  "id": "vo-harborcity",
+  "name": "Harbor City Unlimited, supported employment",
+  "cats": [
+   "work",
+   "mental"
+  ],
+  "addr": "1227 W. Pratt St, 21223",
+  "phone": "410-328-2177",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "Supported employment: one-on-one help finding and keeping a job.",
+  "who": "People with a mental health condition. DORS can refer you.",
+  "bring": "",
+  "near": false,
+  "note": "University of Maryland Medical System.",
+  "confirm": false,
+  "source": "https://dors.maryland.gov/InDORS/CRPs/Providers/Pages/Harbor_City.aspx",
+  "asof": "DORS, Jan 2025",
+  "added": "2026-12-23",
+  "updated": ""
+ },
+ {
+  "id": "vo-mosaic",
+  "name": "Sheppard Pratt supported employment, Baltimore",
+  "cats": [
+   "work",
+   "mental"
+  ],
+  "addr": "2225 N. Charles St, 21218",
+  "phone": "410-366-4360 ext. 243",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "Supported employment: one-on-one help finding and keeping a job.",
+  "who": "People with a mental health condition. DORS can refer you.",
+  "bring": "",
+  "near": false,
+  "note": "Formerly Mosaic Community Services.",
+  "confirm": false,
+  "source": "https://dors.maryland.gov/InDORS/CRPs/Providers/Pages/Mosaic-Baltimore.aspx",
+  "asof": "DORS, May 2025",
+  "added": "2026-12-23",
+  "updated": ""
+ },
+ {
+  "id": "vo-epic",
+  "name": "Johns Hopkins Bayview EPIC, supported employment",
+  "cats": [
+   "work",
+   "mental"
+  ],
+  "addr": "5500 Lombard St, 21224",
+  "phone": "410-550-0137",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "Supported employment: one-on-one help finding and keeping a job.",
+  "who": "People in early psychosis care",
+  "bring": "",
+  "near": false,
+  "note": "The source is from 2023, so call first.",
+  "confirm": true,
+  "source": "https://dors.maryland.gov/InDORS/CRPs/Providers/Pages/Johns_Hopkins_EPIC.aspx",
+  "asof": "DORS, Jan 2023",
+  "added": "2026-12-23",
+  "updated": ""
+ },
+ {
+  "id": "vo-apprentice",
+  "name": "Maryland Office of Apprenticeship",
+  "cats": [
+   "work"
+  ],
+  "addr": "By phone",
+  "phone": "410-767-2246",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "Help finding a registered apprenticeship, which is a job with training. Most need little or no experience.",
+  "who": "People who can legally work in the United States",
+  "bring": "",
+  "near": false,
+  "note": "Search openings by county and trade on the state site.",
+  "confirm": false,
+  "source": "https://labor.maryland.gov/EMPLOYMENT/appr/apprbecomeappr.shtml",
+  "asof": "Maryland Department of Labor, read Dec 23, 2026",
+  "added": "2026-12-23",
+  "updated": "",
+  "reach": "md"
  }
 ]
