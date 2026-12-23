@@ -3143,6 +3143,35 @@
   "access": "same"
  },
  {
+  "id": "tuerk-residential",
+  "name": "Tuerk House residential treatment",
+  "cats": [
+   "substance"
+  ],
+  "addr": "730 Ashburton St, 21216",
+  "phone": "410-233-0684",
+  "hours": "24 hours, every day",
+  "days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "services": "Low and medium intensity residential substance use treatment, with medication, counseling and case management.",
+  "who": "Adults 18+",
+  "bring": "Photo ID",
+  "near": false,
+  "note": "Takes Medicaid and private insurance. Free care may be available. Ask about the level of care, such as 3.1.",
+  "confirm": false,
+  "source": "https://mch.211md.org/search/017b216e-510f-58e9-b8bf-d72331d98cd4",
+  "asof": "211 Maryland, Jul 2026",
+  "added": "2026-12-23",
+  "updated": ""
+ },
+ {
   "id": "life-renewal",
   "name": "Life Renewal Services",
   "cats": [
@@ -10495,5 +10524,63 @@
   "added": "2026-12-21",
   "updated": "",
   "reach": "us"
+ },
+ {
+  "id": "recovery-network-res",
+  "name": "Recovery Network halfway house, Level 3.1",
+  "cats": [
+   "substance",
+   "housing"
+  ],
+  "addr": "21 W. 25th St, 21218",
+  "phone": "443-541-4455",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "Low-intensity residential substance use treatment (Level 3.1).",
+  "who": "Men, women, and women with children, by one source. Another says men only.",
+  "bring": "Photo ID",
+  "near": false,
+  "note": "Another list gives 410-366-1717. Call first to check who they take.",
+  "confirm": true,
+  "source": "https://calvertcountymd.gov/3983/Recovery",
+  "asof": "Calvert County list, read Dec 23, 2026",
+  "added": "2026-12-23",
+  "updated": "",
+  "more": [
+   [
+    "211",
+    "https://search.marylandaccesspoint.211md.org/search/b9e231c6-52d4-573b-a33d-61e9082570a0"
+   ]
+  ]
+ },
+ {
+  "id": "damascus-house",
+  "name": "Damascus House halfway house",
+  "cats": [
+   "substance",
+   "housing"
+  ],
+  "addr": "4203 Ritchie Hwy, Brooklyn, 21225",
+  "phone": "410-789-7446",
+  "hours": "24 hours, every day",
+  "days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "services": "Free halfway house for men, with counseling, computer training and help with work. Stay at least six months.",
+  "who": "Men 18+ who have finished detox and passed a background check",
+  "bring": "",
+  "near": false,
+  "note": "No nicotine is allowed. Support group meetings are required five times a week.",
+  "confirm": false,
+  "source": "https://search.marylandaccesspoint.211md.org/search/b88f6eca-3106-514a-b3b9-35e91f512647",
+  "asof": "211 Maryland, Feb 2026",
+  "added": "2026-12-23",
+  "updated": ""
  }
 ]
