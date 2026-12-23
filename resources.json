@@ -10914,5 +10914,38 @@
   "added": "2026-12-23",
   "updated": "",
   "reach": "md"
+ },
+ {
+  "id": "charlie-health",
+  "name": "Charlie Health, online intensive outpatient program (IOP)",
+  "cats": [
+   "mental",
+   "youth"
+  ],
+  "addr": "Online, anywhere in Maryland",
+  "phone": "986-206-0414",
+  "hours": "Intake by phone 24 hours a day. Sessions morning, afternoon and evening, Mon–Sat.",
+  "days": [],
+  "services": "Online group therapy about 9 hours a week, plus weekly individual therapy, family therapy and medication help if needed. Most people stay 6 to 12 weeks.",
+  "who": "Ages 8 to 64 who need more than weekly therapy or are leaving a hospital or day program",
+  "bring": "",
+  "near": false,
+  "note": "National private company. It says it takes many private plans, TRICARE, and Medicaid in some states. Ask whether it takes Maryland Medicaid, and get your cost in writing before you start. In a crisis, call or text 988.",
+  "confirm": false,
+  "source": "https://www.charliehealth.com/locations/maryland",
+  "asof": "Charlie Health site, read Dec 23, 2026",
+  "added": "2026-12-23",
+  "updated": "",
+  "reach": "md",
+  "more": [
+   [
+    "Insurance",
+    "https://www.charliehealth.com/insurance"
+   ],
+   [
+    "Program",
+    "https://www.charliehealth.com/how-it-works/iop"
+   ]
+  ]
  }
 ]
