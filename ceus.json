@@ -1,0 +1,555 @@
+{
+ "checked": "2026-12-23",
+ "items": [
+  {
+   "title": "The Power of Language: queer theory and cultural humility",
+   "sponsor": "NASW-Maryland Chapter",
+   "cats": [
+    "c1",
+    "anti"
+   ],
+   "hours": "1",
+   "cost": "Price on the sign-up page",
+   "url": "https://naswmd.socialworkers.org/Professional-Development/NASW-MD-Events/ArtMID/67449/ArticleID/7905/The-Power-of-Language",
+   "date": "2027-01-12",
+   "end": "2027-01-12",
+   "time": "noon–1pm",
+   "format": "Live. Check if online",
+   "note": "Counts for 1 of the 3 anti-oppressive hours.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Ethics and AI in Therapy",
+   "sponsor": "Elevate CE",
+   "cats": [
+    "c1",
+    "eth"
+   ],
+   "hours": "3",
+   "cost": "$69",
+   "url": "https://www.elevatece.com/live-webinar/fri-jan-15-2027-8-40am-12pm-et-ethics-and-ai-in-therapy-3-ethi",
+   "date": "2027-01-15",
+   "end": "2027-01-15",
+   "time": "8:40am–noon",
+   "format": "Live online",
+   "note": "",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Racism as a Clinical Issue",
+   "sponsor": "Elevate CE",
+   "cats": [
+    "c1",
+    "anti"
+   ],
+   "hours": "3",
+   "cost": "$69",
+   "url": "https://www.elevatece.com/live-webinar/fri-jan-15-2027-12-40pm-4pm-et-racism-as-a-clinical-issue-3-ce-hours",
+   "date": "2027-01-15",
+   "end": "2027-01-15",
+   "time": "12:40–4pm",
+   "format": "Live online",
+   "note": "The provider says it also meets the one-time structural racism training.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Clinical Supervision Forum",
+   "sponsor": "Telehealth Certification Institute",
+   "cats": [
+    "sup"
+   ],
+   "hours": "1.5",
+   "cost": "Free",
+   "url": "https://www.telementalhealthtraining.com/clinical-supervision-forum",
+   "date": "2027-01-15",
+   "end": "2027-01-15",
+   "time": "",
+   "format": "Live online",
+   "note": "The page does not say Category I or II, or that it meets the Maryland supervision hours. Ask before you count it.",
+   "basis": "Approved by the national social work board association (ASWB ACE #1609)",
+   "free": true
+  },
+  {
+   "title": "Helping Couples Through Infidelity",
+   "sponsor": "Jewish Community Services",
+   "cats": [
+    "c1"
+   ],
+   "hours": "3",
+   "cost": "$75",
+   "url": "https://jcsbalt.org/professional-development/",
+   "date": "2027-01-20",
+   "end": "2027-01-20",
+   "time": "noon–3:15pm",
+   "format": "Live online",
+   "note": "",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "We Are Here Too: Supervising and Supporting LGBTQIA+ Social Workers",
+   "sponsor": "NASW-Maryland Chapter",
+   "cats": [
+    "c1",
+    "sup"
+   ],
+   "hours": "3",
+   "cost": "$50 members, $75 others",
+   "url": "https://naswmd.socialworkers.org/Professional-Development/NASW-MD-Events/ArtMID/67449/ArticleID/8239/We-are-Here-Too-Supervising-Supporting-LGBTQIA-Social-Workers",
+   "date": "2027-01-25",
+   "end": "2027-01-25",
+   "time": "5–8:15pm",
+   "format": "Live. Check if online",
+   "note": "Meets the 3 supervision hours for renewal.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Internal Family Systems (IFS)",
+   "sponsor": "Elevate CE",
+   "cats": [
+    "c1"
+   ],
+   "hours": "6",
+   "cost": "$139",
+   "url": "https://www.elevatece.com/live-webinar/fri-feb-5-2027-8-40am-4-00pm-et-internal-family-systems-ifs-6-c",
+   "date": "2027-02-05",
+   "end": "2027-02-05",
+   "time": "8:40am–4pm",
+   "format": "Live online",
+   "note": "",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Unmasking and Transforming Racial Bias",
+   "sponsor": "CE You!",
+   "cats": [
+    "c1",
+    "anti"
+   ],
+   "hours": "3",
+   "cost": "Price on the sign-up page",
+   "url": "https://ceyou.org/events/unmasking-and-transforming-racial-bias-developing-resistance-to-implicit-bias-in-clinical-practice-monday-2-8-27-live-webinar/",
+   "date": "2027-02-08",
+   "end": "2027-02-08",
+   "time": "",
+   "format": "Live online",
+   "note": "",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Cultural Humility: Working with Orthodox Jewish Clients",
+   "sponsor": "Jewish Community Services",
+   "cats": [
+    "c1",
+    "anti"
+   ],
+   "hours": "1.5",
+   "cost": "$37.50",
+   "url": "https://jcsbalt.org/professional-development/",
+   "date": "2027-02-17",
+   "end": "2027-02-17",
+   "time": "noon–1:30pm",
+   "format": "Live online",
+   "note": "Counts for 1.5 of the 3 anti-oppressive hours.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Journal Club: ACT in Grief Treatment",
+   "sponsor": "Jewish Community Services",
+   "cats": [
+    "c2"
+   ],
+   "hours": "1",
+   "cost": "$25",
+   "url": "https://jcsbalt.org/professional-development/",
+   "date": "2027-02-24",
+   "end": "2027-02-24",
+   "time": "noon–1pm",
+   "format": "Live online",
+   "note": "",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Stuck on Scroll",
+   "sponsor": "Elevate CE",
+   "cats": [
+    "c1"
+   ],
+   "hours": "3",
+   "cost": "$69",
+   "url": "https://www.elevatece.com/live-webinar/fri-feb-26-2027-10-40am-2pm-et-stuck-on-scroll-3-ce-hours",
+   "date": "2027-02-26",
+   "end": "2027-02-26",
+   "time": "10:40am–2pm",
+   "format": "Live online",
+   "note": "",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "The Couples Counselor's Toolbox",
+   "sponsor": "Jewish Community Services",
+   "cats": [
+    "c1"
+   ],
+   "hours": "1.5",
+   "cost": "$37.50",
+   "url": "https://jcsbalt.org/professional-development/",
+   "date": "2027-03-17",
+   "end": "2027-03-17",
+   "time": "noon–1:30pm",
+   "format": "Live online",
+   "note": "",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Implicit Bias Interrupted",
+   "sponsor": "CE You!",
+   "cats": [
+    "c1",
+    "anti"
+   ],
+   "hours": "3",
+   "cost": "$59.99",
+   "url": "https://ceyouny.deridan.com/implicit-bias-interrupted-how-to-reveal-confront-and-get-unconscious-biases-out-of-your-way-thursday-3-18-27-live-webinar/",
+   "date": "2027-03-18",
+   "end": "2027-03-18",
+   "time": "7–10pm",
+   "format": "Live online",
+   "note": "The provider says it also meets the implicit bias training.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Clinical Supervision Forum",
+   "sponsor": "Telehealth Certification Institute",
+   "cats": [
+    "sup"
+   ],
+   "hours": "1.5",
+   "cost": "Free",
+   "url": "https://www.telementalhealthtraining.com/clinical-supervision-forum",
+   "date": "2027-03-19",
+   "end": "2027-03-19",
+   "time": "",
+   "format": "Live online",
+   "note": "The page does not say Category I or II, or that it meets the Maryland supervision hours. Ask before you count it.",
+   "basis": "Approved by the national social work board association (ASWB ACE #1609)",
+   "free": true
+  },
+  {
+   "title": "Cultural Intelligence and Trauma",
+   "sponsor": "Elevate CE",
+   "cats": [
+    "c1",
+    "anti"
+   ],
+   "hours": "3",
+   "cost": "$69",
+   "url": "https://www.elevatece.com/live-webinar/tues-march-23-2027-8-40am-12pm-et-cultural-intelligence-and-trauma-3-ces",
+   "date": "2027-03-23",
+   "end": "2027-03-23",
+   "time": "8:40am–noon",
+   "format": "Live online",
+   "note": "",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Ethics of Duty to Warn",
+   "sponsor": "Elevate CE",
+   "cats": [
+    "c1",
+    "eth"
+   ],
+   "hours": "3",
+   "cost": "$69",
+   "url": "https://www.elevatece.com/live-webinar/tues-mar-23-2027-12-40pm-4pm-et-ethics-of-duty-to-warn-3-ethics",
+   "date": "2027-03-23",
+   "end": "2027-03-23",
+   "time": "12:40–4pm",
+   "format": "Live online",
+   "note": "",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Clinical Supervision, 2 days",
+   "sponsor": "Elevate CE",
+   "cats": [
+    "c1",
+    "sup"
+   ],
+   "hours": "12",
+   "cost": "$279",
+   "url": "https://www.elevatece.com/live-webinar/april-8-9-202-8-40am-4pm-et-clinical-supervision-2-day-12-ce-hrs",
+   "date": "2027-04-08",
+   "end": "2027-04-09",
+   "time": "8:40am–4pm both days",
+   "format": "Live online",
+   "note": "The provider says it meets the 12-hour training for new supervisors.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Implicit Bias Interrupted",
+   "sponsor": "CE You!",
+   "cats": [
+    "c1",
+    "anti"
+   ],
+   "hours": "3",
+   "cost": "Price on the sign-up page",
+   "url": "https://ceyou.org/live-webinars/",
+   "date": "2027-04-14",
+   "end": "2027-04-14",
+   "time": "",
+   "format": "Live online",
+   "note": "",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Ethics Symposium 2027: Rooted in Justice",
+   "sponsor": "NASW-Maryland Chapter",
+   "cats": [
+    "c1",
+    "eth"
+   ],
+   "hours": "6 or more",
+   "cost": "$110 members, $155 others. Lower for students and retired members",
+   "url": "https://naswmd.socialworkers.org/Professional-Development/NASW-MD-Events/ArtMID/67449/ArticleID/8332/Ethics-Symposium-2027",
+   "date": "2027-04-22",
+   "end": "2027-04-22",
+   "time": "8am–4:15pm",
+   "format": "Live online",
+   "note": "Covers all 3 ethics hours. The closing talk also meets the one-time structural racism training.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Bias and Structural Racism Case Studies",
+   "sponsor": "Elevate CE",
+   "cats": [
+    "c1",
+    "anti"
+   ],
+   "hours": "3",
+   "cost": "$69",
+   "url": "https://www.elevatece.com/live-webinar/fri-may-7-2027-10-40am-2pm-et-bias-structural-racism-case-studies-3-ces",
+   "date": "2027-05-07",
+   "end": "2027-05-07",
+   "time": "10:40am–2pm",
+   "format": "Live online",
+   "note": "",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Bridges Over Barriers: ableism and ethics",
+   "sponsor": "CE You!",
+   "cats": [
+    "c1",
+    "anti",
+    "eth"
+   ],
+   "hours": "3",
+   "cost": "Price on the sign-up page",
+   "url": "https://ceyou.org/live-webinars/",
+   "date": "2027-05-13",
+   "end": "2027-05-13",
+   "time": "",
+   "format": "Live online",
+   "note": "Listed for both topics. Ask the board before you count the same hours twice.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Pride in Your Practice",
+   "sponsor": "CE You!",
+   "cats": [
+    "c1",
+    "anti"
+   ],
+   "hours": "3",
+   "cost": "Price on the sign-up page",
+   "url": "https://ceyou.org/live-webinars/",
+   "date": "2027-05-27",
+   "end": "2027-05-27",
+   "time": "",
+   "format": "Live online",
+   "note": "",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Ethics and AI Technology",
+   "sponsor": "Elevate CE",
+   "cats": [
+    "c1",
+    "eth"
+   ],
+   "hours": "3",
+   "cost": "$69",
+   "url": "https://www.elevatece.com/live-webinar/thurs-july-15-2027-8-40am-12pm-et-ethics-and-record-keeping-3-ethics-ces",
+   "date": "2027-07-15",
+   "end": "2027-07-15",
+   "time": "8:40am–noon",
+   "format": "Live online",
+   "note": "",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Ethics and Suicide Management",
+   "sponsor": "Elevate CE",
+   "cats": [
+    "c1",
+    "eth"
+   ],
+   "hours": "3",
+   "cost": "$69",
+   "url": "https://www.elevatece.com/live-webinar/thurs-july-15-2027-12-40pm-4pm-et-ethics-harm-reduction-3-ethics-ces",
+   "date": "2027-07-15",
+   "end": "2027-07-15",
+   "time": "12:40–4pm",
+   "format": "Live online",
+   "note": "",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Grand Rounds",
+   "sponsor": "Sheppard Pratt",
+   "cats": [
+    "c1"
+   ],
+   "hours": "Varies",
+   "cost": "Free",
+   "url": "https://www.sheppardpratt.org/training-education/continuing-education/grand-rounds/",
+   "date": "",
+   "end": "",
+   "time": "Every other Wednesday at noon",
+   "format": "Live online",
+   "note": "Check the category and hours on each class page.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": true
+  },
+  {
+   "title": "Recorded talks",
+   "sponsor": "Sheppard Pratt",
+   "cats": [
+    "c2"
+   ],
+   "hours": "Varies",
+   "cost": "Free",
+   "url": "https://www.sheppardpratt.org/training-education/center-for-professional-education/continuing-education-offerings/",
+   "date": "",
+   "end": "",
+   "time": "",
+   "format": "Watch any time",
+   "note": "Check the hours on each class page.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": true
+  },
+  {
+   "title": "Supervision, ethics and clinical workshops",
+   "sponsor": "University of Maryland School of Social Work, Continuing Professional Education",
+   "cats": [
+    "c1",
+    "sup",
+    "eth"
+   ],
+   "hours": "Varies",
+   "cost": "Varies",
+   "url": "https://ssw.umaryland.edu/cpe/catalog",
+   "date": "",
+   "end": "",
+   "time": "",
+   "format": "Check each class",
+   "note": "No 2027 dates were posted on Dec 23, 2026. Call 410-706-7790.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Virtual seminars for professionals",
+   "sponsor": "Gilchrist Training Institute",
+   "cats": [
+    "c1"
+   ],
+   "hours": "1 to 3 or more",
+   "cost": "Ask",
+   "url": "https://gilchristcares.org/traininginstitute/",
+   "date": "",
+   "end": "",
+   "time": "",
+   "format": "Live online",
+   "note": "Email TrainingInstitute@gilchristcares.org for dates.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Maryland Clinical Social Work Supervision Training",
+   "sponsor": "CE You!",
+   "cats": [
+    "c2",
+    "sup"
+   ],
+   "hours": "12",
+   "cost": "Price on the sign-up page",
+   "url": "https://ceyou.org/required-training/",
+   "date": "",
+   "end": "",
+   "time": "",
+   "format": "Take any time",
+   "note": "The provider says it meets the 12-hour training for new supervisors.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Recorded supervision and ethics classes",
+   "sponsor": "Elevate CE",
+   "cats": [
+    "c2",
+    "sup",
+    "eth"
+   ],
+   "hours": "3 each",
+   "cost": "$59",
+   "url": "https://www.elevatece.com/state-ce-approval-info/maryland",
+   "date": "",
+   "end": "",
+   "time": "",
+   "format": "Watch any time",
+   "note": "",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Self-study classes",
+   "sponsor": "NASW-Maryland Chapter",
+   "cats": [
+    "c2"
+   ],
+   "hours": "Varies",
+   "cost": "Varies",
+   "url": "https://naswmd.socialworkers.org/Professional-Development/Maryland-Continuing-Education/NASW-Maryland-Chapter-CEUs",
+   "date": "",
+   "end": "",
+   "time": "",
+   "format": "Take any time",
+   "note": "",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  }
+ ]
+}
