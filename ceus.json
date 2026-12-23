@@ -59,6 +59,7 @@
    "title": "Clinical Supervision Forum",
    "sponsor": "Telehealth Certification Institute",
    "cats": [
+    "c1",
     "sup"
    ],
    "hours": "1.5",
@@ -66,9 +67,9 @@
    "url": "https://www.telementalhealthtraining.com/clinical-supervision-forum",
    "date": "2027-01-15",
    "end": "2027-01-15",
-   "time": "",
+   "time": "1–2:30pm",
    "format": "Live online",
-   "note": "The page does not say Category I or II, or that it meets the Maryland supervision hours. Ask before you count it.",
+   "note": "A live, interactive webinar. The provider lists these as clinical hours, so ask before you count them as supervision hours.",
    "basis": "Approved by the national social work board association (ASWB ACE #1609)",
    "free": true
   },
@@ -173,7 +174,7 @@
    "end": "2027-02-24",
    "time": "noon–1pm",
    "format": "Live online",
-   "note": "",
+   "note": "This is live, but the sponsor gives Category II credit for it.",
    "basis": "On the board's sponsor list, Dec 18, 2026",
    "free": false
   },
@@ -233,6 +234,7 @@
    "title": "Clinical Supervision Forum",
    "sponsor": "Telehealth Certification Institute",
    "cats": [
+    "c1",
     "sup"
    ],
    "hours": "1.5",
@@ -240,9 +242,9 @@
    "url": "https://www.telementalhealthtraining.com/clinical-supervision-forum",
    "date": "2027-03-19",
    "end": "2027-03-19",
-   "time": "",
+   "time": "1–2:30pm",
    "format": "Live online",
-   "note": "The page does not say Category I or II, or that it meets the Maryland supervision hours. Ask before you count it.",
+   "note": "A live, interactive webinar. The provider lists these as clinical hours, so ask before you count them as supervision hours.",
    "basis": "Approved by the national social work board association (ASWB ACE #1609)",
    "free": true
   },
@@ -548,7 +550,7 @@
    "end": "",
    "time": "January to July 2027. See the catalog for dates.",
    "format": "Live online, or in person",
-   "note": "The spring catalog comes out in December. Look for \"Live Interactive Webinar\" or in person, which are Category I. UM lists its plain \"Live Webinars\" as Category II. Questions: 410-706-1839 or cpe@ssw.umaryland.edu.",
+   "note": "Live interactive webinars and in-person classes are Category I. If a class only lets you watch and use the chat, UM gives Category II, so check the class page. The spring catalog comes out in December. Questions: 410-706-1839 or cpe@ssw.umaryland.edu.",
    "basis": "On the board's sponsor list, Dec 18, 2026",
    "free": false,
    "um": true
