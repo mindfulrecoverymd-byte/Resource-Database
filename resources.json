@@ -174,7 +174,8 @@
    "food",
    "housing",
    "homeless",
-   "caseman"
+   "caseman",
+   "daycenter"
   ],
   "addr": "400 S. Bond St, 21231",
   "phone": "410-732-1892",
@@ -456,7 +457,8 @@
    "clothing",
    "food",
    "homeless",
-   "caseman"
+   "caseman",
+   "daycenter"
   ],
   "addr": "1118 Ward St, 21230",
   "phone": "410-625-0775",
@@ -554,7 +556,8 @@
    "housing",
    "homeless",
    "caseman",
-   "lgbtq"
+   "lgbtq",
+   "daycenter"
   ],
   "addr": "814 N. Collington Ave",
   "phone": "443-869-6867",
@@ -1085,7 +1088,8 @@
   "name": "Weinberg Housing and Resource Center",
   "cats": [
    "housing",
-   "homeless"
+   "homeless",
+   "daycenter"
   ],
   "addr": "620 Fallsway, 21202",
   "phone": "443-824-5326",
@@ -1311,7 +1315,8 @@
    "family",
    "homeless",
    "ids",
-   "youth"
+   "youth",
+   "daycenter"
   ],
   "addr": "1111 Park Ave, Suite A, 21201",
   "phone": "410-235-7744",
@@ -1339,7 +1344,8 @@
   "name": "My Sister's Place",
   "cats": [
    "housing",
-   "homeless"
+   "homeless",
+   "daycenter"
   ],
   "addr": "17 W. Franklin St, 21201",
   "phone": "667-600-3700",
@@ -2846,7 +2852,8 @@
    "mental",
    "substance",
    "homeless",
-   "caseman"
+   "caseman",
+   "daycenter"
   ],
   "addr": "1214 N. Wolfe St, 21213",
   "phone": "443-478-3015",
@@ -7341,7 +7348,8 @@
   "name": "VA walk-in center for homeless veterans",
   "cats": [
    "vets",
-   "homeless"
+   "homeless",
+   "daycenter"
   ],
   "addr": "209 W. Fayette St, 21201",
   "phone": "410-605-7000",
@@ -8460,7 +8468,8 @@
   "name": "Springboard Youth Resource Center",
   "cats": [
    "youth",
-   "homeless"
+   "homeless",
+   "daycenter"
   ],
   "addr": "4623 Falls Rd, 21209",
   "phone": "410-995-7159",
