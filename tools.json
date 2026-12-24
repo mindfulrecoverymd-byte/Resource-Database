@@ -1,0 +1,711 @@
+{
+ "checked": "2026-12-24",
+ "items": [
+  {
+   "topics": [
+    "dbt"
+   ],
+   "kind": "Worksheets",
+   "name": "DBT diary card",
+   "by": "Choosing Therapy",
+   "text": "One-week card for urges, emotions, actions and skills.",
+   "cost": "Free",
+   "url": "https://www.choosingtherapy.com/therapy-worksheets/dbt-diary-card-worksheet/"
+  },
+  {
+   "topics": [
+    "dbt"
+   ],
+   "kind": "Worksheets",
+   "name": "DBT visual review flash cards",
+   "by": "Department of Veterans Affairs",
+   "text": "Printable cards that review the DBT skills.",
+   "cost": "Free",
+   "url": "https://www.mirecc.va.gov/visn16/docs/DBT_Visual_Review_Flash_Cards.pdf"
+  },
+  {
+   "topics": [
+    "dbt"
+   ],
+   "kind": "Worksheets",
+   "name": "DBT worksheets",
+   "by": "Therapist Aid",
+   "text": "Worksheets and handouts on DBT skills.",
+   "cost": "Some free, some paid",
+   "url": "https://www.therapistaid.com/tools/dbt"
+  },
+  {
+   "topics": [
+    "dbt"
+   ],
+   "kind": "Training",
+   "name": "DBT e-books and demonstration videos",
+   "by": "PsychWire",
+   "text": "Opposite action, wise mind, TIPP, dissociation, and DBT with teens.",
+   "cost": "Free",
+   "url": "https://psychwire.com/free-resources/linehan"
+  },
+  {
+   "topics": [
+    "dbt"
+   ],
+   "kind": "Training",
+   "name": "DBT skills videos",
+   "by": "Rutgers University (DBT-RU)",
+   "text": "Short videos you can watch or share with clients.",
+   "cost": "Free",
+   "url": "https://www.youtube.com/c/DBTRU/featured"
+  },
+  {
+   "topics": [
+    "dbt"
+   ],
+   "kind": "Manual",
+   "name": "DBT Skills Training Handouts and Worksheets",
+   "by": "Marsha Linehan, Guilford Press",
+   "text": "The full set of handouts. Downloads come with the book.",
+   "cost": "You need to buy the book",
+   "url": "https://www.guilford.com/dbt-worksheets"
+  },
+  {
+   "topics": [
+    "dbt"
+   ],
+   "kind": "Find help",
+   "name": "Find a certified DBT clinician",
+   "by": "DBT-Linehan Board of Certification",
+   "text": "Search by state when a client needs full DBT.",
+   "cost": "Free",
+   "url": "https://dbt-lbc.org/consumers/find-a-certified-clinician/"
+  },
+  {
+   "topics": [
+    "dbt"
+   ],
+   "kind": "Find help",
+   "name": "Find a DBT-trained team",
+   "by": "Behavioral Tech",
+   "text": "A list of teams that took its training. It is not an endorsement.",
+   "cost": "Free",
+   "url": "https://behavioraltech.org/find-therapist/"
+  },
+  {
+   "topics": [
+    "cbt",
+    "depression"
+   ],
+   "kind": "Manual",
+   "name": "CBT for Depression therapist manual",
+   "by": "Department of Veterans Affairs",
+   "text": "Full session guide. Written for Veterans, useful for other adults.",
+   "cost": "Free",
+   "url": "https://www.mirecc.va.gov/docs/CBT-D_Manual_Depression.pdf"
+  },
+  {
+   "topics": [
+    "cbt",
+    "depression"
+   ],
+   "kind": "Worksheets",
+   "name": "CBT strategies guide",
+   "by": "Department of Veterans Affairs",
+   "text": "Handouts and exercises for early, middle and late sessions.",
+   "cost": "Free",
+   "url": "https://mirecc.va.gov/mirecc/visn16/docs/cbt-strategies-guide.pdf"
+  },
+  {
+   "topics": [
+    "cbt",
+    "depression"
+   ],
+   "kind": "Manual",
+   "name": "MyBriefCBT manual and patient workbook",
+   "by": "Department of Veterans Affairs",
+   "text": "Brief CBT in 3 to 6 sessions.",
+   "cost": "Free",
+   "url": "https://www.mirecc.va.gov/visn16/mybriefcbt.asp"
+  },
+  {
+   "topics": [
+    "cbt"
+   ],
+   "kind": "Worksheets",
+   "name": "CBT resources for professionals",
+   "by": "Beck Institute",
+   "text": "Worksheet packet, rating scales and client pamphlets. Check the cost of each one.",
+   "cost": "Check each item",
+   "url": "https://beckinstitute.org/cbt-resources/resources-for-professionals-and-students/"
+  },
+  {
+   "topics": [
+    "cbt"
+   ],
+   "kind": "Worksheets",
+   "name": "CBT worksheets",
+   "by": "Therapist Aid",
+   "text": "Thought records, cognitive distortions and more.",
+   "cost": "Some free, some paid",
+   "url": "https://www.therapistaid.com/tools/cbt"
+  },
+  {
+   "topics": [
+    "cbt"
+   ],
+   "kind": "Worksheets",
+   "name": "CBT workbooks and demonstration videos",
+   "by": "Centre for Clinical Interventions, Western Australia",
+   "text": "Worksheets, step-by-step modules and group manuals by problem.",
+   "cost": "Free",
+   "url": "https://cci.health.wa.gov.au/Resources/For-Clinicians"
+  },
+  {
+   "topics": [
+    "cbt"
+   ],
+   "kind": "Worksheets",
+   "name": "CBT self-help sheets by problem",
+   "by": "Get Self Help (UK)",
+   "text": "For therapy use only, not for sale.",
+   "cost": "Free",
+   "url": "https://www.getselfhelp.co.uk/free-downloads/"
+  },
+  {
+   "topics": [
+    "act",
+    "depression"
+   ],
+   "kind": "Worksheets",
+   "name": "ACT strategies guide",
+   "by": "Department of Veterans Affairs",
+   "text": "Exercises, metaphors and debriefing questions for depression care.",
+   "cost": "Free",
+   "url": "https://www.mirecc.va.gov/visn16/docs/act-strategies-guide.pdf"
+  },
+  {
+   "topics": [
+    "act"
+   ],
+   "kind": "Worksheets",
+   "name": "ACT worksheets and handouts",
+   "by": "Association for Contextual Behavioral Science",
+   "text": "Shared by members: defusion, values, change plan and decision tools. A few items need a login.",
+   "cost": "Free",
+   "url": "https://contextualscience.org/book/export/html/20730"
+  },
+  {
+   "topics": [
+    "act"
+   ],
+   "kind": "Worksheets",
+   "name": "Free ACT e-books, handouts, audio and videos",
+   "by": "Russ Harris, ACT Mindfully",
+   "text": "Extra materials that go with ACT Made Simple.",
+   "cost": "Free",
+   "url": "https://www.actmindfully.com.au/free-stuff/"
+  },
+  {
+   "topics": [
+    "act"
+   ],
+   "kind": "Worksheets",
+   "name": "ACT case formulation worksheet",
+   "by": "Russ Harris, PsychWire",
+   "text": "Maps values, barriers and patterns for treatment planning.",
+   "cost": "Free",
+   "url": "https://psychwire.com/free-resources/clinical-tools/resource-1yh1jmo/act-case-formulation-worksheet"
+  },
+  {
+   "topics": [
+    "act"
+   ],
+   "kind": "App",
+   "name": "ACT Coach app",
+   "by": "Department of Veterans Affairs",
+   "text": "App for practice between sessions.",
+   "cost": "Free",
+   "url": "https://mobile.va.gov/app/act-coach"
+  },
+  {
+   "topics": [
+    "emdr",
+    "ptsd"
+   ],
+   "kind": "Training",
+   "name": "EMDR to Treat PTSD",
+   "by": "National Center for PTSD",
+   "text": "One-hour online class with continuing education credit. It does not replace EMDR basic training.",
+   "cost": "Free",
+   "url": "https://www.ptsd.va.gov/professional/continuing_ed/emdr_treat_ptsd.asp"
+  },
+  {
+   "topics": [
+    "emdr",
+    "ptsd"
+   ],
+   "kind": "Training",
+   "name": "Navigating Complexities When Delivering EMDR Therapy",
+   "by": "National Center for PTSD",
+   "text": "Online class for clinicians already using EMDR.",
+   "cost": "Free",
+   "url": "https://www.ptsd.va.gov/professional/continuing_ed/delivering_emdr_therapy.asp"
+  },
+  {
+   "topics": [
+    "emdr"
+   ],
+   "kind": "Training",
+   "name": "EMDR Basic Training, Frederick or online",
+   "by": "Trauma Specialists Training Institute",
+   "text": "Jan 21–23 and Mar 18–20, 2027 in Frederick or online. Feb 25–27 and Apr 22–24, 2027 online. EMDRIA approved. Ask if the hours count for your Maryland board.",
+   "cost": "$1,725, or $1,525 early",
+   "url": "https://www.traumaspecialiststraining.com/trainings/emdr-basic-training"
+  },
+  {
+   "topics": [
+    "emdr"
+   ],
+   "kind": "Training",
+   "name": "Find an approved EMDR basic training",
+   "by": "EMDR International Association",
+   "text": "Check here before you pay, because not every EMDR class is approved.",
+   "cost": "Free to search",
+   "url": "https://www.emdria.org/?p=1914"
+  },
+  {
+   "topics": [
+    "emdr"
+   ],
+   "kind": "Worksheets",
+   "name": "EMDR practice toolkits",
+   "by": "EMDR International Association",
+   "text": "History taking, depression, addictions, children and more. Most are for members.",
+   "cost": "Mostly members only",
+   "url": "https://www.emdria.org/publications-resources/practice-resources/"
+  },
+  {
+   "topics": [
+    "depression",
+    "anxiety"
+   ],
+   "kind": "Worksheets",
+   "name": "PHQ-9 and GAD-7 screeners",
+   "by": "PHQ Screeners",
+   "text": "Depression and anxiety scales in many languages. You do not need permission to copy them.",
+   "cost": "Free",
+   "url": "https://www.phqscreeners.com"
+  },
+  {
+   "topics": [
+    "depression"
+   ],
+   "kind": "Guideline",
+   "name": "Depression pocket card",
+   "by": "VA and Department of Defense, 2022",
+   "text": "Assessment and treatment steps on a short card.",
+   "cost": "Free",
+   "url": "https://www.healthquality.va.gov/guidelines/MH/mdd/VADoDMDDCPG_PocketCard_Final_508_updated.pdf"
+  },
+  {
+   "topics": [
+    "depression"
+   ],
+   "kind": "Worksheets",
+   "name": "Depression worksheets and workbook",
+   "by": "Centre for Clinical Interventions",
+   "text": "CBT handouts and modules for low mood.",
+   "cost": "Free",
+   "url": "https://cci.health.wa.gov.au/Resources/For-Clinicians/Depression"
+  },
+  {
+   "topics": [
+    "depression"
+   ],
+   "kind": "Worksheets",
+   "name": "Depression worksheets",
+   "by": "Therapist Aid",
+   "text": "Worksheets, handouts and activities.",
+   "cost": "Some free, some paid",
+   "url": "https://www.therapistaid.com/tools/depression"
+  },
+  {
+   "topics": [
+    "anxiety",
+    "depression"
+   ],
+   "kind": "Guideline",
+   "name": "Tools for clinicians",
+   "by": "Anxiety and Depression Association of America",
+   "text": "Links to guidelines, tools and classes for anxiety, depression, OCD and PTSD.",
+   "cost": "Free",
+   "url": "https://www.adaa.org/professionals/research-practice/Mental-Health-Resources-for-Clinicians"
+  },
+  {
+   "topics": [
+    "anxiety"
+   ],
+   "kind": "Worksheets",
+   "name": "Anxiety worksheets",
+   "by": "Centre for Clinical Interventions",
+   "text": "CBT handouts for anxiety.",
+   "cost": "Free",
+   "url": "https://cci.health.wa.gov.au/Resources/For-Clinicians/Anxiety"
+  },
+  {
+   "topics": [
+    "anxiety"
+   ],
+   "kind": "Worksheets",
+   "name": "Generalized anxiety and worry",
+   "by": "Centre for Clinical Interventions",
+   "text": "Worksheets and modules.",
+   "cost": "Free",
+   "url": "https://cci.health.wa.gov.au/Resources/For-Clinicians/Generalised-Anxiety-and-Worry"
+  },
+  {
+   "topics": [
+    "anxiety"
+   ],
+   "kind": "Worksheets",
+   "name": "Panic",
+   "by": "Centre for Clinical Interventions",
+   "text": "Worksheets and modules.",
+   "cost": "Free",
+   "url": "https://cci.health.wa.gov.au/Resources/For-Clinicians/Panic"
+  },
+  {
+   "topics": [
+    "anxiety"
+   ],
+   "kind": "Worksheets",
+   "name": "Social anxiety",
+   "by": "Centre for Clinical Interventions",
+   "text": "Worksheets and modules.",
+   "cost": "Free",
+   "url": "https://cci.health.wa.gov.au/Resources/For-Clinicians/Social-Anxiety"
+  },
+  {
+   "topics": [
+    "anxiety"
+   ],
+   "kind": "Worksheets",
+   "name": "Health anxiety",
+   "by": "Centre for Clinical Interventions",
+   "text": "Worksheets and modules.",
+   "cost": "Free",
+   "url": "https://cci.health.wa.gov.au/Resources/For-Clinicians/Health-Anxiety"
+  },
+  {
+   "topics": [
+    "anxiety"
+   ],
+   "kind": "Worksheets",
+   "name": "Anxiety worksheets",
+   "by": "Therapist Aid",
+   "text": "Worksheets, handouts and activities.",
+   "cost": "Some free, some paid",
+   "url": "https://www.therapistaid.com/tools/anxiety"
+  },
+  {
+   "topics": [
+    "bipolar"
+   ],
+   "kind": "Guideline",
+   "name": "Bipolar disorder pocket card",
+   "by": "VA and Department of Defense, 2023",
+   "text": "Steps for diagnosis, mania and bipolar depression.",
+   "cost": "Free",
+   "url": "https://www.healthquality.va.gov/guidelines/MH/bd/Bipolar-pocket-card-508.pdf"
+  },
+  {
+   "topics": [
+    "bipolar"
+   ],
+   "kind": "Worksheets",
+   "name": "Bipolar worksheets and workbook",
+   "by": "Centre for Clinical Interventions",
+   "text": "CBT handouts and modules.",
+   "cost": "Free",
+   "url": "https://cci.health.wa.gov.au/Resources/For-Clinicians/Bipolar-Disorder"
+  },
+  {
+   "topics": [
+    "bipolar"
+   ],
+   "kind": "Worksheets",
+   "name": "Monthly mood chart",
+   "by": "Centre for Clinical Interventions",
+   "text": "A chart to print or fill in, with space for medications.",
+   "cost": "Free",
+   "url": "https://www.cci.health.wa.gov.au/-/media/CCI/Treatment-worksheets/Bipolar-Course/Mood-Monitoring-Chart.pdf"
+  },
+  {
+   "topics": [
+    "bipolar",
+    "depression"
+   ],
+   "kind": "Worksheets",
+   "name": "Wellness Tracker",
+   "by": "Depression and Bipolar Support Alliance",
+   "text": "Printable trackers for mood, symptoms and lifestyle.",
+   "cost": "Free",
+   "url": "https://dbsalliance.org/wellnesstracker"
+  },
+  {
+   "topics": [
+    "bipolar"
+   ],
+   "kind": "Guideline",
+   "name": "Interpersonal and social rhythm therapy list",
+   "by": "International Society for Bipolar Disorders",
+   "text": "Manuals, training and worksheets for keeping steady daily routines.",
+   "cost": "Free list, some items paid",
+   "url": "https://www.isbd.org/Files/Admin/PITF%20Clinicians%20Resources/Interpersonal%2Dand%2DSocial%2DRhythm%2DTherapy%2DResources%5FV10%2E25%2Epdf"
+  },
+  {
+   "topics": [
+    "psychosis"
+   ],
+   "kind": "Find help",
+   "name": "Early psychosis consultation line",
+   "by": "Maryland Early Intervention Program",
+   "text": "Talk with a specialist or refer a young person, ages 12 to 30. Call 877-277-6347.",
+   "cost": "Ask about cost",
+   "url": "https://www.medschool.umaryland.edu/marylandeip/program-initiatives/consultation-services/"
+  },
+  {
+   "topics": [
+    "psychosis"
+   ],
+   "kind": "Training",
+   "name": "25 online classes on early psychosis",
+   "by": "Maryland Early Intervention Program",
+   "text": "How to assess, diagnose and treat first-episode psychosis.",
+   "cost": "Free",
+   "url": "https://www.medschool.umaryland.edu/marylandeip/program-initiatives/training-and-implementation-support-services/"
+  },
+  {
+   "topics": [
+    "psychosis",
+    "bipolar",
+    "depression"
+   ],
+   "kind": "Worksheets",
+   "name": "Illness Management and Recovery kit",
+   "by": "SAMHSA",
+   "text": "Practitioner guides and client handouts. A good fit for PRP and group work.",
+   "cost": "Free",
+   "url": "https://library.samhsa.gov/product/illness-management-and-recovery-evidence-based-practices-ebp-kit/sma09-4462"
+  },
+  {
+   "topics": [
+    "psychosis"
+   ],
+   "kind": "Guideline",
+   "name": "Schizophrenia guideline and clinician guide",
+   "by": "American Psychiatric Association, 2020",
+   "text": "Includes a short clinician guide and a patient and family guide.",
+   "cost": "Check each item",
+   "url": "https://www.psychiatry.org/psychiatrists/practice/clinical-practice-guidelines/schizophrenia"
+  },
+  {
+   "topics": [
+    "psychosis"
+   ],
+   "kind": "Worksheets",
+   "name": "Paranoia and voices self-help sheet",
+   "by": "Get Self Help (UK)",
+   "text": "Look for \"Psychosis\" in the list.",
+   "cost": "Free",
+   "url": "https://www.getselfhelp.co.uk/free-downloads/"
+  },
+  {
+   "topics": [
+    "ptsd"
+   ],
+   "kind": "Training",
+   "name": "Free PTSD classes for clinicians",
+   "by": "National Center for PTSD",
+   "text": "Continuing education on trauma care and working with Veterans.",
+   "cost": "Free",
+   "url": "https://www.ptsd.va.gov/professional/continuing_ed/all_offerings.asp"
+  },
+  {
+   "topics": [
+    "ptsd"
+   ],
+   "kind": "Worksheets",
+   "name": "PTSD and flashback sheets",
+   "by": "Get Self Help (UK)",
+   "text": "Look for \"PTSD\" and \"Coping with Flashbacks\" in the list.",
+   "cost": "Free",
+   "url": "https://www.getselfhelp.co.uk/free-downloads/"
+  },
+  {
+   "topics": [
+    "grief"
+   ],
+   "kind": "Worksheets",
+   "name": "Grief worksheets",
+   "by": "The Loss Foundation (UK)",
+   "text": "Made by psychologists. One part is for therapists.",
+   "cost": "Free",
+   "url": "https://thelossfoundation.org/free-grief-worksheets-pdfs/"
+  },
+  {
+   "topics": [
+    "grief"
+   ],
+   "kind": "Worksheets",
+   "name": "Prolonged grief guides and handouts",
+   "by": "Center for Prolonged Grief, Columbia University",
+   "text": "Handouts for clients, families and friends.",
+   "cost": "Free",
+   "url": "https://prolongedgrief.columbia.edu/content/guides-other-resources"
+  },
+  {
+   "topics": [
+    "grief"
+   ],
+   "kind": "Training",
+   "name": "Prolonged grief webinars, manuals and measures",
+   "by": "Center for Prolonged Grief, Columbia University",
+   "text": "Prolonged grief is a DSM-5-TR diagnosis. Learn how to assess and treat it.",
+   "cost": "Some free, some paid",
+   "url": "https://prolongedgrief.columbia.edu/for-clinicians/"
+  },
+  {
+   "topics": [
+    "grief"
+   ],
+   "kind": "Training",
+   "name": "Prolonged grief tutorial and PG-13-R scale",
+   "by": "Weill Cornell Medicine",
+   "text": "Video tutorials on telling grief reactions apart. Ask for the scale on the page.",
+   "cost": "Free",
+   "url": "https://endoflife.weill.cornell.edu/node/358"
+  },
+  {
+   "topics": [
+    "grief"
+   ],
+   "kind": "Find help",
+   "name": "Grief groups for children, teens and adults",
+   "by": "Roberta’s House, Baltimore",
+   "text": "Free grief programs across Maryland. Call 410-235-6633.",
+   "cost": "Free",
+   "url": "https://robertashouse.org/"
+  },
+  {
+   "topics": [
+    "other"
+   ],
+   "kind": "Worksheets",
+   "name": "OCD self-help sheet",
+   "by": "Get Self Help (UK)",
+   "text": "Look for \"OCD\" in the list.",
+   "cost": "Free",
+   "url": "https://www.getselfhelp.co.uk/free-downloads/"
+  },
+  {
+   "topics": [
+    "other"
+   ],
+   "kind": "Worksheets",
+   "name": "Phobias self-help sheet",
+   "by": "Get Self Help (UK)",
+   "text": "Look for \"Phobias\" in the list.",
+   "cost": "Free",
+   "url": "https://www.getselfhelp.co.uk/free-downloads/"
+  },
+  {
+   "topics": [
+    "other"
+   ],
+   "kind": "Worksheets",
+   "name": "Eating disorders",
+   "by": "Centre for Clinical Interventions",
+   "text": "CBT handouts and workbook modules.",
+   "cost": "Free",
+   "url": "https://cci.health.wa.gov.au/Resources/For-Clinicians/Eating-Disorders"
+  },
+  {
+   "topics": [
+    "other"
+   ],
+   "kind": "Worksheets",
+   "name": "Body dysmorphic disorder",
+   "by": "Centre for Clinical Interventions",
+   "text": "CBT handouts and modules.",
+   "cost": "Free",
+   "url": "https://cci.health.wa.gov.au/Resources/For-Clinicians/Body-Dysmorphic-Disorder"
+  },
+  {
+   "topics": [
+    "other"
+   ],
+   "kind": "Worksheets",
+   "name": "Substance use worksheets",
+   "by": "Therapist Aid",
+   "text": "Relapse prevention, triggers and coping.",
+   "cost": "Some free, some paid",
+   "url": "https://www.therapistaid.com/tools/substance-use"
+  },
+  {
+   "topics": [
+    "other"
+   ],
+   "kind": "Worksheets",
+   "name": "Anger worksheets",
+   "by": "Therapist Aid",
+   "text": "Warning signs, triggers and coping.",
+   "cost": "Some free, some paid",
+   "url": "https://www.therapistaid.com/tools/anger"
+  },
+  {
+   "topics": [
+    "other",
+    "cbt"
+   ],
+   "kind": "Manual",
+   "name": "CBT for Insomnia therapist manual",
+   "by": "Department of Veterans Affairs",
+   "text": "Full session guide for sleep.",
+   "cost": "Free",
+   "url": "https://www.mirecc.va.gov/MIRECC/visn19/treatmentworksforvets/docs/CBT-I-Therapist-Manual.pdf"
+  },
+  {
+   "topics": [
+    "other"
+   ],
+   "kind": "Worksheets",
+   "name": "Sleep",
+   "by": "Centre for Clinical Interventions",
+   "text": "Sleep handouts.",
+   "cost": "Free",
+   "url": "https://cci.health.wa.gov.au/Resources/For-Clinicians/Sleep"
+  },
+  {
+   "topics": [
+    "other",
+    "dbt"
+   ],
+   "kind": "Worksheets",
+   "name": "Distress tolerance",
+   "by": "Centre for Clinical Interventions",
+   "text": "Handouts and modules for strong emotions.",
+   "cost": "Free",
+   "url": "https://cci.health.wa.gov.au/Resources/For-Clinicians/Distress-Tolerance"
+  },
+  {
+   "topics": [
+    "other"
+   ],
+   "kind": "Worksheets",
+   "name": "Self-esteem",
+   "by": "Centre for Clinical Interventions",
+   "text": "Handouts and modules.",
+   "cost": "Free",
+   "url": "https://cci.health.wa.gov.au/Resources/For-Clinicians/Self-Esteem"
+  }
+ ]
+}

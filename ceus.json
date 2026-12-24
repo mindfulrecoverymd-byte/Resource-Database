@@ -176,7 +176,8 @@
    "format": "Live online",
    "note": "This is live, but the sponsor gives Category II credit for it.",
    "basis": "On the board's sponsor list, Dec 18, 2026",
-   "free": false
+   "free": false,
+   "dbt": true
   },
   {
    "title": "Stuck on Scroll",
@@ -642,6 +643,78 @@
    "basis": "On the board's sponsor list, Dec 18, 2026",
    "free": false,
    "um": true
+  },
+  {
+   "title": "DBT Theory, Treatment Structure and Assessment (Session 1)",
+   "hours": "4",
+   "date": "2027-01-13",
+   "end": "2027-01-13",
+   "time": "9am–noon",
+   "note": "Listed as 4 credits for 3 hours, so ask how many you will get. Ask if the class is interactive, which Category I needs.",
+   "sponsor": "University of Pittsburgh School of Social Work",
+   "cats": [
+    "c1"
+   ],
+   "cost": "$100",
+   "url": "https://www.socialwork.pitt.edu/current-ce-trainings",
+   "format": "Live online by Zoom",
+   "basis": "Approved by the national social work board association (ASWB ACE)",
+   "free": false,
+   "dbt": true
+  },
+  {
+   "title": "Main Strategies in DBT (Session 2)",
+   "hours": "4",
+   "date": "2027-02-10",
+   "end": "2027-02-10",
+   "time": "9am–1pm",
+   "note": "Ask if the class is interactive, which Category I needs.",
+   "sponsor": "University of Pittsburgh School of Social Work",
+   "cats": [
+    "c1"
+   ],
+   "cost": "$100",
+   "url": "https://www.socialwork.pitt.edu/current-ce-trainings",
+   "format": "Live online by Zoom",
+   "basis": "Approved by the national social work board association (ASWB ACE)",
+   "free": false,
+   "dbt": true
+  },
+  {
+   "title": "DBT: The Skills (Session 3)",
+   "hours": "4",
+   "date": "2027-03-10",
+   "end": "2027-03-10",
+   "time": "9am–1pm",
+   "note": "Ask if the class is interactive, which Category I needs.",
+   "sponsor": "University of Pittsburgh School of Social Work",
+   "cats": [
+    "c1"
+   ],
+   "cost": "$100",
+   "url": "https://www.socialwork.pitt.edu/current-ce-trainings",
+   "format": "Live online by Zoom",
+   "basis": "Approved by the national social work board association (ASWB ACE)",
+   "free": false,
+   "dbt": true
+  },
+  {
+   "title": "A Deeper Dive into DBT (Session 4)",
+   "hours": "4",
+   "date": "2027-04-21",
+   "end": "2027-04-21",
+   "time": "9am–1pm",
+   "note": "Ask if the class is interactive, which Category I needs.",
+   "sponsor": "University of Pittsburgh School of Social Work",
+   "cats": [
+    "c1"
+   ],
+   "cost": "$100",
+   "url": "https://www.socialwork.pitt.edu/current-ce-trainings",
+   "format": "Live online by Zoom",
+   "basis": "Approved by the national social work board association (ASWB ACE)",
+   "free": false,
+   "dbt": true
   }
  ]
 }

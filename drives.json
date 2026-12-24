@@ -3419,5 +3419,583 @@
   "counties": [
    "Washington, DC"
   ]
+ },
+ {
+  "id": "s-pop-rink",
+  "name": "Johns Hopkins Pop-Up Ice Rink",
+  "kind": "social",
+  "cats": [
+   "family"
+  ],
+  "when": "Sat 8am–9:30pm and Sun 10am–7:30pm, Jan 9 to Feb 21. Also Mon, Jan 18.",
+  "rule": {
+   "dates": [
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-30",
+    "2027-01-31",
+    "2027-02-06",
+    "2027-02-07",
+    "2027-02-13",
+    "2027-02-14",
+    "2027-02-20",
+    "2027-02-21"
+   ]
+  },
+  "start": "",
+  "skip": [],
+  "until": "21:30",
+  "addr": "113 W. University Pkwy, by Homewood Field",
+  "phone": "",
+  "services": "Free pop-up ice skating in 90-minute sessions. Skates and refreshments are free.",
+  "note": "Sign up online first, and sign a waiver. Weekdays are for Hopkins only, except Jan 18. Ages 16 and under need an adult. No children under 3 on the ice.",
+  "confirm": false,
+  "source": "https://hub.jhu.edu/2026/12/10/hopkins-ice-rink-returns-2027/",
+  "asof": "Johns Hopkins Hub, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": ""
+ },
+ {
+  "id": "s-pop-nami",
+  "name": "NAMI Pop-Up Connection Support Group, Mondawmin",
+  "kind": "social",
+  "cats": [
+   "support"
+  ],
+  "when": "Thu, Jan 14, 11:30am–1pm",
+  "rule": {
+   "date": "2027-01-14"
+  },
+  "start": "",
+  "skip": [],
+  "until": "13:00",
+  "addr": "CareFirst Engagement Center, 3201 Tioga Pkwy, 21215",
+  "phone": "410-435-2600",
+  "services": "Free pop-up peer support group for adults living with a mental health condition. Light refreshments.",
+  "note": "Ages 18 and up. Sign up for each session. Ask about later dates.",
+  "confirm": true,
+  "source": "https://allevents.in/baltimore/nami-pop-up-connection-support-group-csg-mondawmin/100002004610427752",
+  "asof": "Event listing, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": ""
+ },
+ {
+  "id": "s-pop-collage",
+  "name": "Please Collage This, Baltimore",
+  "kind": "social",
+  "cats": [],
+  "when": "1st Mon of the month through May, 6:30–8:30pm",
+  "rule": {
+   "dates": [
+    "2027-01-04",
+    "2027-02-01",
+    "2027-03-01",
+    "2027-04-05",
+    "2027-05-03"
+   ]
+  },
+  "start": "",
+  "skip": [],
+  "until": "20:30",
+  "addr": "Vision House, 136 W. 25th St",
+  "phone": "",
+  "services": "Free drop-in collage night. Materials are there. An art therapist helps lead it.",
+  "note": "Check the event page before you go.",
+  "confirm": false,
+  "source": "https://ma.to/event/please-collage-this-baltimore-2027-01-04",
+  "asof": "Event listing, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": ""
+ },
+ {
+  "id": "s-pop-bmahive",
+  "name": "Art Hive at the Baltimore Museum of Art",
+  "kind": "social",
+  "cats": [],
+  "when": "Fri, Jan 8 and Fri, Feb 5, 11am–1pm",
+  "rule": {
+   "dates": [
+    "2027-01-08",
+    "2027-02-05"
+   ]
+  },
+  "start": "",
+  "skip": [],
+  "until": "13:00",
+  "addr": "Joseph Education Center Studio, Baltimore Museum of Art, 10 Art Museum Dr",
+  "phone": "",
+  "services": "Free drop-in art making with others.",
+  "note": "No sign-up needed.",
+  "confirm": false,
+  "source": "https://artbma.org/events/",
+  "asof": "BMA calendar, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": ""
+ },
+ {
+  "id": "s-pop-bmafam",
+  "name": "Family Art Adventures at the Baltimore Museum of Art",
+  "kind": "social",
+  "cats": [
+   "family"
+  ],
+  "when": "Sat, Jan 16, 10am–noon and Sat, Feb 20, 9am–noon",
+  "rule": {
+   "dates": [
+    "2027-01-16",
+    "2027-02-20"
+   ]
+  },
+  "start": "",
+  "skip": [],
+  "until": "12:00",
+  "addr": "Baltimore Museum of Art, 10 Art Museum Dr",
+  "phone": "",
+  "services": "Free art activities for families.",
+  "note": "Signing up ahead is encouraged.",
+  "confirm": false,
+  "source": "https://artbma.org/events/",
+  "asof": "BMA calendar, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": ""
+ },
+ {
+  "id": "s-pop-cinema1",
+  "name": "Pop-Up Cinema: This Beautiful Fantastic",
+  "kind": "social",
+  "cats": [],
+  "when": "Thu, Jan 7, 2–4pm",
+  "rule": {
+   "date": "2027-01-07"
+  },
+  "start": "",
+  "skip": [],
+  "until": "16:00",
+  "addr": "Baltimore County Public Library, Pikesville branch",
+  "phone": "",
+  "services": "Free pop-up movie for adults. A story about an unlikely friendship. Rated PG.",
+  "note": "",
+  "confirm": false,
+  "source": "https://events.bcpl.info/events?n=2&r=months",
+  "asof": "BCPL calendar, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": ""
+ },
+ {
+  "id": "s-pop-cinema2",
+  "name": "Pop-Up Cinema: Cosmic Dawn",
+  "kind": "social",
+  "cats": [],
+  "when": "Thu, Jan 21, 2–4pm",
+  "rule": {
+   "date": "2027-01-21"
+  },
+  "start": "",
+  "skip": [],
+  "until": "16:00",
+  "addr": "Baltimore County Public Library, Pikesville branch",
+  "phone": "",
+  "services": "Free pop-up movie for adults. A NASA documentary about the James Webb Space Telescope.",
+  "note": "",
+  "confirm": false,
+  "source": "https://events.bcpl.info/events?n=2&r=months",
+  "asof": "BCPL calendar, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": ""
+ },
+ {
+  "id": "s-pop-cinema3",
+  "name": "Pop-Up Cinema: Following Harry",
+  "kind": "social",
+  "cats": [],
+  "when": "Thu, Feb 4, 2–4pm",
+  "rule": {
+   "date": "2027-02-04"
+  },
+  "start": "",
+  "skip": [],
+  "until": "16:00",
+  "addr": "Baltimore County Public Library, Pikesville branch",
+  "phone": "",
+  "services": "Free pop-up movie for adults. A documentary about Harry Belafonte.",
+  "note": "",
+  "confirm": false,
+  "source": "https://events.bcpl.info/events?n=2&r=months",
+  "asof": "BCPL calendar, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": ""
+ },
+ {
+  "id": "s-pop-cinema4",
+  "name": "Pop-Up Cinema: Janis Ian: Breaking Silence",
+  "kind": "social",
+  "cats": [],
+  "when": "Thu, Feb 18, 2–4pm",
+  "rule": {
+   "date": "2027-02-18"
+  },
+  "start": "",
+  "skip": [],
+  "until": "16:00",
+  "addr": "Baltimore County Public Library, Pikesville branch",
+  "phone": "",
+  "services": "Free pop-up movie for adults. A documentary about the singer Janis Ian.",
+  "note": "",
+  "confirm": false,
+  "source": "https://events.bcpl.info/events?n=2&r=months",
+  "asof": "BCPL calendar, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": ""
+ },
+ {
+  "id": "s-pop-story1",
+  "name": "Pop-Up Story Time, winter",
+  "kind": "social",
+  "cats": [
+   "family"
+  ],
+  "when": "Thu, Jan 14, 6–6:30pm",
+  "rule": {
+   "date": "2027-01-14"
+  },
+  "start": "",
+  "skip": [],
+  "until": "18:30",
+  "addr": "Baltimore County Public Library, Cockeysville branch",
+  "phone": "",
+  "services": "Free pop-up story time for babies to age 8.",
+  "note": "",
+  "confirm": false,
+  "source": "https://events.bcpl.info/events?n=2&r=months",
+  "asof": "BCPL calendar, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": ""
+ },
+ {
+  "id": "s-pop-story2",
+  "name": "Pop-Up Story Time, Black History Month",
+  "kind": "social",
+  "cats": [
+   "family"
+  ],
+  "when": "Wed, Feb 10, 6:30–7pm",
+  "rule": {
+   "date": "2027-02-10"
+  },
+  "start": "",
+  "skip": [],
+  "until": "19:00",
+  "addr": "Baltimore County Public Library, Cockeysville branch",
+  "phone": "",
+  "services": "Free pop-up story time for ages 3 to 8.",
+  "note": "",
+  "confirm": false,
+  "source": "https://events.bcpl.info/events?n=2&r=months",
+  "asof": "BCPL calendar, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": ""
+ },
+ {
+  "id": "s-pop-zen",
+  "name": "Winter Zentangle",
+  "kind": "social",
+  "cats": [],
+  "when": "Tue, Jan 5, 4–5pm",
+  "rule": {
+   "date": "2027-01-05"
+  },
+  "start": "",
+  "skip": [],
+  "until": "17:00",
+  "addr": "Pratt Library, Brooklyn branch",
+  "phone": "",
+  "services": "Calm pattern drawing for adults.",
+  "note": "Free. Check the library calendar before you go.",
+  "confirm": false,
+  "source": "https://calendar.prattlibrary.org/",
+  "asof": "Pratt Library calendar, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": ""
+ },
+ {
+  "id": "s-pop-midday",
+  "name": "Monday Mid-Day Movie",
+  "kind": "social",
+  "cats": [],
+  "when": "Mon, Jan 4, 12:30–3pm",
+  "rule": {
+   "date": "2027-01-04"
+  },
+  "start": "",
+  "skip": [],
+  "until": "15:00",
+  "addr": "Pratt Library, Orleans Street branch",
+  "phone": "",
+  "services": "Free movie for adults.",
+  "note": "Check the library calendar before you go.",
+  "confirm": false,
+  "source": "https://calendar.prattlibrary.org/",
+  "asof": "Pratt Library calendar, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": ""
+ },
+ {
+  "id": "e-md-fireice",
+  "name": "Chesapeake Fire and Ice Festival, Easton",
+  "kind": "social",
+  "cats": [
+   "family"
+  ],
+  "when": "Fri, Feb 19, 5–9pm and Sat, Feb 20, 11am–8pm",
+  "rule": {
+   "dates": [
+    "2027-02-19",
+    "2027-02-20"
+   ]
+  },
+  "start": "",
+  "skip": [],
+  "until": "21:00",
+  "addr": "Downtown Easton. Maps at 11 S. Harrison St.",
+  "phone": "",
+  "services": "Free pop-up trail of ice sculptures, with music and family fun.",
+  "note": "The Stews and Brews event and the Avalon concert cost money.",
+  "confirm": false,
+  "source": "https://discovereaston.com/fireandice/",
+  "asof": "Discover Easton, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": "",
+  "state": "Maryland",
+  "counties": [
+   "Talbot County"
+  ]
+ },
+ {
+  "id": "e-dc-frosted",
+  "name": "Frosted at Franklin Park",
+  "kind": "social",
+  "cats": [
+   "family"
+  ],
+  "when": "Daily through Sat, Jan 9",
+  "rule": {
+   "dates": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09"
+   ]
+  },
+  "start": "",
+  "skip": [],
+  "until": "",
+  "addr": "Franklin Park, 1332 I St NW",
+  "phone": "",
+  "services": "Free pop-up light display with an icicle walkway and giant snowflakes.",
+  "note": "Hours are not posted there. Go after dark for the lights.",
+  "confirm": false,
+  "source": "https://washington.org/things-to-do-this-january-in-washington-dc",
+  "asof": "Washington.org, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": "",
+  "state": "DC",
+  "counties": [
+   "Washington, DC"
+  ]
+ },
+ {
+  "id": "e-dc-3kings",
+  "name": "Three Kings Day at GALA Theatre",
+  "kind": "social",
+  "cats": [
+   "family"
+  ],
+  "when": "Sun, Jan 3. Check the time.",
+  "rule": {
+   "date": "2027-01-03"
+  },
+  "start": "",
+  "skip": [],
+  "until": "",
+  "addr": "GALA Hispanic Theatre, Columbia Heights",
+  "phone": "",
+  "services": "Free celebration with music, dance, a street parade and gifts for children.",
+  "note": "",
+  "confirm": true,
+  "source": "https://mommypoppins.com/washington-dc-kids/fun-free-activities-for-kids-dc-january",
+  "asof": "Mommy Poppins, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": "",
+  "state": "DC",
+  "counties": [
+   "Washington, DC"
+  ]
+ },
+ {
+  "id": "e-dc-teenskate",
+  "name": "Teen Night: Skate Into the New Year",
+  "kind": "social",
+  "cats": [
+   "family"
+  ],
+  "when": "Fri, Jan 8. Check the time.",
+  "rule": {
+   "date": "2027-01-08"
+  },
+  "start": "",
+  "skip": [],
+  "until": "",
+  "addr": "National Building Museum, 401 F St NW",
+  "phone": "",
+  "services": "Free roller skating, live music and crafts for ages 13 to 18. Skates, snacks and drinks are free.",
+  "note": "You must sign up first.",
+  "confirm": true,
+  "source": "https://mommypoppins.com/washington-dc-kids/fun-free-activities-for-kids-dc-january",
+  "asof": "Mommy Poppins, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": "",
+  "state": "DC",
+  "counties": [
+   "Washington, DC"
+  ]
+ },
+ {
+  "id": "e-va-block",
+  "name": "Winter Block Party, McLean",
+  "kind": "social",
+  "cats": [
+   "family"
+  ],
+  "when": "Sat, Jan 9, 1–4pm",
+  "rule": {
+   "date": "2027-01-09"
+  },
+  "start": "",
+  "skip": [],
+  "until": "16:00",
+  "addr": "McLean Community Center, 1234 Ingleside Ave, McLean",
+  "phone": "",
+  "services": "Free pop-up party with games, sound baths, crafts, s’mores and hot chocolate.",
+  "note": "For children and families.",
+  "confirm": false,
+  "source": "https://mcleancenter.org/events/winter-block-party/?occurrence=2027-01-09",
+  "asof": "Mommy Poppins, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": "",
+  "state": "Virginia",
+  "counties": [
+   "Fairfax and Falls Church (Virginia)"
+  ]
+ },
+ {
+  "id": "e-de-fireice",
+  "name": "Fire and Ice Festival, Delaware beaches",
+  "kind": "social",
+  "cats": [
+   "family"
+  ],
+  "when": "Fri, Jan 29 to Sun, Jan 31. Check the times.",
+  "rule": {
+   "dates": [
+    "2027-01-29",
+    "2027-01-30",
+    "2027-01-31"
+   ]
+  },
+  "start": "",
+  "skip": [],
+  "until": "",
+  "addr": "Bethany Beach, Ocean View and Millville",
+  "phone": "302-539-2100",
+  "services": "Free pop-up festival with ice sculptures in several towns.",
+  "note": "Some side events need tickets.",
+  "confirm": false,
+  "source": "https://fireandicede.com",
+  "asof": "Festival website, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": "",
+  "state": "Delaware",
+  "counties": [
+   "Sussex County, Delaware"
+  ]
+ },
+ {
+  "id": "e-nj-fireice",
+  "name": "Mount Holly Fire and Ice Festival",
+  "kind": "social",
+  "cats": [
+   "family"
+  ],
+  "when": "Sat, Jan 30, 10am–4pm",
+  "rule": {
+   "date": "2027-01-30"
+  },
+  "start": "",
+  "skip": [],
+  "until": "16:00",
+  "addr": "High St, downtown Mount Holly",
+  "phone": "",
+  "services": "Free pop-up festival with live ice carving, performers and a s’more pit.",
+  "note": "Food costs money. There is a beer garden.",
+  "confirm": false,
+  "source": "https://mainstreetmountholly.org/event/fire-ice-festival-2-2-2/2027-01-30/",
+  "asof": "Main Street Mount Holly, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": "",
+  "state": "New Jersey",
+  "counties": [
+   "Burlington County, New Jersey"
+  ]
+ },
+ {
+  "id": "e-pa-frost",
+  "name": "Fire and Frost Fun at Peddler’s Village",
+  "kind": "social",
+  "cats": [
+   "family"
+  ],
+  "when": "Fridays and Saturdays, Jan 8–9 and 15–16, 4–8pm",
+  "rule": {
+   "dates": [
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-15",
+    "2027-01-16"
+   ]
+  },
+  "start": "",
+  "skip": [],
+  "until": "20:00",
+  "addr": "Peddler’s Village, Route 202 and Street Rd, Lahaska",
+  "phone": "",
+  "services": "Free pop-up event with ice sculptures, a DJ and outdoor fire pits. Parking is free.",
+  "note": "Food trucks cost money.",
+  "confirm": false,
+  "source": "https://www.phillyvoice.com/peddlers-village-fire-frost-2027-holiday-lights-ice-sculptures/",
+  "asof": "PhillyVoice, read Dec 24, 2026",
+  "added": "2026-12-24",
+  "updated": "",
+  "state": "Pennsylvania",
+  "counties": [
+   "Bucks County, Pennsylvania"
+  ]
  }
 ]
