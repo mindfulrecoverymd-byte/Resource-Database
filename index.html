@@ -222,7 +222,7 @@ const drawCeu=()=>{$('cbar').innerHTML=CK.map(([k,n])=>`<button class="chip" id=
 $('cjump').onclick=v=>{const b=v.target.closest('[data-to]');if(b)go(b.dataset.to)};
 $('cbar').onclick=v=>{const b=v.target.closest('[data-ck]');if(b)keep(()=>{S.ck=b.dataset.ck;drawCeu()})};
 // Therapy tools and worksheets, from tools.json. "ws" shows every worksheet.
-const TK=[['dbt','DBT'],['cbt','CBT'],['act','ACT'],['emdr','EMDR'],['depression','Depression'],['anxiety','Anxiety'],['bipolar','Bipolar'],['psychosis','Schizophrenia'],['ptsd','PTSD'],['grief','Grief'],['other','More disorders'],['ws','All worksheets']];let T=null;
+const TK=[['dbt','DBT'],['cbt','CBT'],['act','ACT'],['emdr','EMDR'],['depression','Depression'],['anxiety','Anxiety'],['bipolar','Bipolar'],['psychosis','Schizophrenia'],['ptsd','PTSD'],['ocd','OCD'],['grief','Grief'],['other','More disorders'],['ws','All worksheets']];let T=null;
 const drawT=()=>{const k=S.tk||'dbt';$('tbar').innerHTML=TK.map(([a,n])=>`<button class="chip" id="tk-${a}" data-tk="${a}" aria-pressed="${k===a}">${n}</button>`).join('');if(!T){$('tcount').textContent='Loading tools…';return}
  const a=T.items.filter(t=>k==='ws'?t.kind==='Worksheets':t.topics.includes(k));$('tcount').textContent=`${a.length} for ${TK.find(x=>x[0]===k)[1]==='All worksheets'?'all topics':TK.find(x=>x[0]===k)[1]}. Last checked ${fd(T.checked)}.`;
  $('tlist').innerHTML=a.filter(t=>safe(t.url)).map(t=>`<li><a href="${e(t.url)}">${e(t.name)}</a><span>${e(t.by)}. ${e(t.text)}</span><span class="tk">${e(t.kind)} · ${e(t.cost)}</span></li>`).join('')};

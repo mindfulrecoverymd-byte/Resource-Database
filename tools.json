@@ -330,7 +330,8 @@
   {
    "topics": [
     "anxiety",
-    "depression"
+    "depression",
+    "ocd"
    ],
    "kind": "Guideline",
    "name": "Tools for clinicians",
@@ -597,7 +598,84 @@
   },
   {
    "topics": [
-    "other"
+    "ocd"
+   ],
+   "kind": "Worksheets",
+   "name": "OCD assessments and worksheets",
+   "by": "International OCD Foundation",
+   "text": "Scales and forms to use in sessions.",
+   "cost": "Free",
+   "url": "https://iocdf.org/?p=23352"
+  },
+  {
+   "topics": [
+    "ocd"
+   ],
+   "kind": "Training",
+   "name": "OCD Basics webinar",
+   "by": "International OCD Foundation",
+   "text": "Free class for clinicians, with 2 continuing education credits. Ask if they count for your Maryland board.",
+   "cost": "Free",
+   "url": "https://iocdf.org/professionals/training/"
+  },
+  {
+   "topics": [
+    "ocd"
+   ],
+   "kind": "Worksheets",
+   "name": "OCD exposure hierarchy packet",
+   "by": "Therapist Aid",
+   "text": "A blank hierarchy and an exposure homework form.",
+   "cost": "Some free, some paid",
+   "url": "https://www.therapistaid.com/therapy-worksheet/ocd-exposure-hierarchy"
+  },
+  {
+   "topics": [
+    "ocd"
+   ],
+   "kind": "Worksheets",
+   "name": "Exposure and response prevention log",
+   "by": "Choosing Therapy",
+   "text": "Explains ERP and gives clients a practice log.",
+   "cost": "Free",
+   "url": "https://www.choosingtherapy.com/therapy-worksheets/exposure-and-response-prevention-worksheet/"
+  },
+  {
+   "topics": [
+    "ocd"
+   ],
+   "kind": "Worksheets",
+   "name": "OCD workbook",
+   "by": "Choosing Therapy",
+   "text": "Fear hierarchy, the OCD cycle and more.",
+   "cost": "Free",
+   "url": "https://www.choosingtherapy.com/wp-content/uploads/2025/05/OCD-Workbook.pdf"
+  },
+  {
+   "topics": [
+    "ocd"
+   ],
+   "kind": "Worksheets",
+   "name": "ERP videos and worksheets",
+   "by": "Government of Ontario",
+   "text": "A step-by-step course with a fear hierarchy and ERP tools.",
+   "cost": "Free",
+   "url": "https://www.ontario.ca/document/exposure-and-response-prevention"
+  },
+  {
+   "topics": [
+    "ocd"
+   ],
+   "kind": "Find help",
+   "name": "Find an OCD therapist or group",
+   "by": "International OCD Foundation",
+   "text": "Search by ZIP code for in-person or online care.",
+   "cost": "Free",
+   "url": "https://iocdf.org/find-help/"
+  },
+  {
+   "topics": [
+    "ocd"
    ],
    "kind": "Worksheets",
    "name": "OCD self-help sheet",
@@ -630,7 +708,8 @@
   },
   {
    "topics": [
-    "other"
+    "other",
+    "ocd"
    ],
    "kind": "Worksheets",
    "name": "Body dysmorphic disorder",
