@@ -91,11 +91,12 @@ html{scroll-padding-top:72px}
 <section id="obrowse" aria-labelledby="obh"><h2 id="obh" tabindex="-1">Not sure what you need?</h2><p>Look through the types of help below and tap one. The counts match the state and county you picked.</p><div id="ostreet"></div></section>
 <section class="drv oev" id="oev" aria-labelledby="oeh"><div class="dh"><h2 id="oeh">Events</h2><div class="bar" style="margin:0" role="group" aria-label="Type of event"><button class="chip" id="ok-get" aria-pressed="true">Giveaways and help</button><button class="chip" id="ok-social" aria-pressed="false">Social events</button><button class="chip" id="ok-give" aria-pressed="false">Volunteer</button></div></div><div class="evs" id="odrives"></div><button class="chip" id="oemore" hidden></button></section><h2 id="olh" tabindex="-1">All listings</h2><button class="chip" id="oback" hidden>See all types of help</button><p id="osafe" class="warn" hidden><b>Stay safe.</b> In danger now, call 911. If someone may check your phone or computer, call from a phone they cannot see, and clear this page from your history. A saved or printed referral list can be found too.</p><p id="ocount" role="status"></p><div id="olist" class="cards"></div><button class="chip" id="omore" style="margin:22px 0 110px" hidden>Show more</button></section>
 <style>
+#low[hidden],#lback[hidden]{display:none!important}#lnav{margin-top:12px}#lnav #todrives,#lnav #lback{margin:0}#low{margin-top:36px;padding:26px clamp(12px,2vw,24px) 0;background:var(--sky);border-bottom:14px solid var(--road);scroll-margin-top:64px}#lowh{font-size:clamp(24px,3.4vw,32px);line-height:1.1;font-weight:800;margin:0;text-align:center;outline:none}main .drv{margin-top:36px}
 main[hidden],nav[hidden],#street[hidden]{display:none!important}main{padding-block:16px 110px}#list{margin-top:10px}
 .chip{min-height:44px;padding:0 16px;border:2px solid var(--line);background:none;border-radius:22px;font-weight:600}
 .chip[aria-pressed=true]{background:var(--go);border-color:var(--go);color:var(--onGo)}
 #count{margin:10px 0 0;color:var(--soft)}
-#listings{scroll-margin-top:0}#lh{font-size:clamp(24px,3.4vw,32px);line-height:1.1;font-weight:800;margin:0;outline:none}#todrives{margin-top:12px}
+#listings{scroll-margin-top:52px}#street{scroll-margin-top:64px}#lh{font-size:clamp(24px,3.4vw,32px);line-height:1.1;font-weight:800;margin:0;outline:none}#todrives{margin-top:12px}
 #safe{margin:12px 0 0;max-width:75ch}#safe[hidden]{display:none}
 #top{position:fixed;right:max(16px,2vw);bottom:16px;z-index:5;min-height:48px;padding:0 20px;border:2px solid var(--bg);border-radius:24px;background:var(--go);color:var(--onGo);font-weight:700;box-shadow:0 2px 10px #0005}#top[hidden]{display:none}
 #list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:0 36px}
@@ -135,7 +136,7 @@ header.out{padding-bottom:24px}#outside{padding-block:26px 110px}#outside[hidden
 <section class="drv" id="drives-section"><div class="w"><div class="dh"><h2>Events near Baltimore</h2><div class="bar" style="margin:0" role="group" aria-label="Type of event"><button class="chip" id="k-get" aria-pressed="true">Giveaways and help</button><button class="chip" id="k-social" aria-pressed="false">Social events</button><button class="chip" id="k-give" aria-pressed="false">Donate or volunteer</button></div></div>
 <div id="drives"></div><button class="chip" id="more" hidden></button></div></section>
 <style>
-#ojump{display:block;margin:16px auto 0;min-height:48px;padding:0 20px;border:0;border-radius:4px;background:var(--go);color:var(--onGo);font-weight:700}#obrowse{margin:26px 0 30px}#obh,#olh{font-size:clamp(24px,3.4vw,32px);line-height:1.1;font-weight:800;margin:0;outline:none;text-align:center}#obrowse>p{margin:6px auto 0;max-width:70ch;text-align:center}#olh{margin-top:26px;scroll-margin-top:12px}#obh{scroll-margin-top:12px}#ostreet .street{border-bottom:4px solid light-dark(#59666b,#0a1013)}#oback{display:block;margin:12px auto 0}#osafe{margin:12px auto 0;max-width:75ch}#oback[hidden],#osafe[hidden]{display:none}
+#ojump[hidden]{display:none!important}#outside.up{padding-bottom:110px}#outside.up #omore{margin:22px auto 0!important}#outside.up #obrowse{margin-top:44px;border-top:6px solid var(--ink);padding-top:22px}#ojump{display:block;margin:16px auto 0;min-height:48px;padding:0 20px;border:0;border-radius:4px;background:var(--go);color:var(--onGo);font-weight:700}#obrowse{margin:26px 0 30px}#obh,#olh{font-size:clamp(24px,3.4vw,32px);line-height:1.1;font-weight:800;margin:0;outline:none;text-align:center}#obrowse>p{margin:6px auto 0;max-width:70ch;text-align:center}#olh{margin-top:26px;scroll-margin-top:12px}#obh{scroll-margin-top:12px}#ostreet .street{border-bottom:4px solid light-dark(#59666b,#0a1013)}#oback{display:block;margin:12px auto 0}#osafe{margin:12px auto 0;max-width:75ch}#oback[hidden],#osafe[hidden]{display:none}
 /* centered layout; listing and event details stay left-aligned so they are easy to read */
 .urgent .w{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 44px;text-align:center}
 .top{flex-direction:column;align-items:center;text-align:center;gap:18px}.logo{margin-inline:auto}
@@ -159,9 +160,10 @@ header.out{padding-bottom:24px}#outside{padding-block:26px 110px}#outside[hidden
 @media(max-width:560px){.askr{flex-direction:column}#aq{flex:none;width:100%}}
 </style>
 <main class="w" id="listings">
-<h2 id="lh" tabindex="-1">All listings</h2><button class="chip" id="todrives" hidden>See events and giveaways</button><p id="safe" class="warn" hidden><b>Stay safe.</b> In danger now, call 911. If someone may check your phone or computer, call from a phone they cannot see, and clear this page from your history. A saved or printed referral list can be found too.</p>
+<h2 id="lh" tabindex="-1">All listings</h2><div class="bar" id="lnav"><button class="chip" id="lback" hidden>See all types of help</button><button class="chip" id="todrives" hidden>See events and giveaways</button></div><p id="safe" class="warn" hidden><b>Stay safe.</b> In danger now, call 911. If someone may check your phone or computer, call from a phone they cannot see, and clear this page from your history. A saved or printed referral list can be found too.</p>
 <p id="count" role="status"></p>
 <div id="list"></div>
+<section id="low" aria-labelledby="lowh" hidden><h2 id="lowh" tabindex="-1">Look at another type of help</h2></section>
 <section class="log"><h2>What changed</h2><p>New listings and changed details are logged here. Hours change often and holidays are not shown, so call before sending a client.</p><ul id="log"></ul></section>
 <section class="log" id="fixes"><h2>Additions, gaps and corrections</h2><p>To suggest an addition, point out a gap or report a quality control issue, please email Lindsey Weller, LCSW-C, at <a style="overflow-wrap:anywhere" href="mailto:Mindfulrecoverymd@gmail.com?subject=Resource%20Database%20update">Mindfulrecoverymd@gmail.com</a>.</p></section>
 </main>
@@ -224,6 +226,13 @@ const DV=['house-ruth','dv-turnaround','dv-fcc','dv-hotline','dv-order','dv-comm
 const place=()=>{if(S.view==='ceu')return['Showing:','Social work CEUs for Maryland'];if(S.view==='in')return['Searching in:',S.near?'Close to 21206 in Baltimore':'Baltimore City and nearby Baltimore County'];if(S.reg==='us')return['Searching in:','National lines'];
  const st=S.oc?ofS(S.oc):S.os,n=S.oc?(st==='DC'?'Washington, DC':short(S.oc)+', '+st):st?SN(st):'';return['Searching in:',n?n+(S.reg==='md'?' (statewide only)':''):'All 5 states and DC, plus national lines']};
 const drawLoc=()=>{const[a,b]=place(),h=`<span>${a}</span> ${e(b)}`;if($('loch').innerHTML!==h)$('loch').innerHTML=h;$('locb').hidden=S.view==='ceu'};
+// once someone picks or types something, the results move above the houses; with nothing picked, the houses come first
+const picked=()=>S.view==='in'?!!(S.cat||S.q||S.near||S.today||S.walk||S.rent||S.fresh):!!(S.ok||S.oc||S.os||S.oq||S.reg);
+const home=$('street').parentNode,events=$('drives-section'),main=$('listings');
+const arrange=()=>{if(S.view==='in'){const up=picked();if(up&&$('street').parentNode===home){$('low').append($('street'));$('low').after(events)}else if(!up&&$('street').parentNode!==home){home.append($('street'));main.before(events)}$('low').hidden=!up;$('lback').hidden=!up;document.querySelector('header').classList.toggle('out',up)}
+ if(S.view==='out'){const up=picked(),b=$('obrowse'),v=$('oev');if(up&&b.nextElementSibling===v){$('omore').after(b);b.after(v)}else if(!up&&b.previousElementSibling===$('omore')){$('ojump').after(b);b.after(v)}$('outside').classList.toggle('up',up);$('obh').textContent=up?'Look at another type of help':'Not sure what you need?';$('ojump').hidden=up;$('oback').hidden=!up}};
+// keeps the thing someone just tapped or typed in at the same spot on the screen while the page changes around it
+const hold=f=>{const a=window.event?.target?.closest?.('button[id],input[id],select[id]')||document.activeElement,id=a?.id,y=id&&a.getBoundingClientRect().top,sel=id&&document.activeElement===a;f();const b=id&&$(id);if(!b||!b.offsetParent)return;if(sel)b.focus({preventScroll:true});scrollBy({top:b.getBoundingClientRect().top-y,behavior:'instant'})};
 function draw(){
  const rk=r=>['carepoint','mla','carepoint-cru'].includes(r.id)?-2:r.id==='mindful-recovery'?-1:r.access==='walk'?0:r.access==='same'?1:2,out=R.filter(r=>pass(r));if(['mental','substance','legal','crisis'].includes(S.cat))out.sort((a,b)=>rk(a)-rk(b)||(rk(a)===1?b.near-a.near:0));
  const hs=([k,n,c,h])=>`<button class="house" id="cat-${k}" data-cat="${k}" aria-pressed="${S.cat===k}" style="--c:${c};--h:${h}px"><b>${n}</b><small>${(c=>c+(c===1?' listing':' listings'))(R.filter(r=>pass(r,k)).length)}</small><span class="win"><i></i><i></i></span><span class="door"></span><span class="stoop"></span></button>`;
@@ -236,24 +245,25 @@ function draw(){
  $('safe').hidden=S.cat!=='dv';if(S.cat==='dv')out.sort((a,b)=>dvr(a)-dvr(b));if(S.cat==='group')out.sort((a,b)=>/^(gt-|su-nami)/.test(b.id)-/^(gt-|su-nami)/.test(a.id));if(S.cat==='homeless')out.sort((a,b)=>hlr(a)-hlr(b));
  $('lh').textContent=S.cat?label[S.cat]:'All listings';$('todrives').hidden=!S.cat||$('drives-section').hidden;
  $('count').textContent=`Showing ${out.length} of ${R.length} listings`+(S.today?'. Listings without set days are hidden.':'');
- $('list').innerHTML=out.map(card).join('')||`<p>${S.fresh?'Nothing new or changed in the past 31 days.':'No listings match. Clear a filter, try the search for other states at the top, or call 211.'}</p>`;tray();drawOut();show()}
+ $('list').innerHTML=out.map(card).join('')||`<p>${S.fresh?'Nothing new or changed in the past 31 days.':'No listings match. Clear a filter, try the search for other states at the top, or call 211.'}</p>`;tray();drawOut();show();arrange()}
 function tray(){for(const b of document.querySelectorAll('.pick')){const on=S.picked.includes(b.dataset.id);b.setAttribute('aria-pressed',on);b.textContent=on?'On referral list':'Add to referral list'}const n=S.picked.length;$('tray').hidden=!n;$('n').textContent=`${n} on referral list`;$('copy').textContent='Copy referral list';$('manual').hidden=true;$('top').style.bottom=(n?$('tray').offsetHeight:0)+16+'px'}
-const keep=f=>{const id=document.activeElement?.id;f();id&&$(id)?.focus({preventScroll:true})};
+const keep=hold;
 $('street').onclick=v=>{const b=v.target.closest('[data-cat]');if(b)keep(()=>{S.cat=S.cat===b.dataset.cat?'':b.dataset.cat;draw()});if(b&&S.cat)go('listings','lh')};
 const go=(to,f)=>{$(to).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});$(f)?.focus({preventScroll:true})};
 for(const k of['in','out','ceu'])$('v-'+k).onclick=()=>{S.view=k;draw();scrollTo(0,0)};
-const again=()=>{S.on=60;drawOut()};$('oq').oninput=v=>{S.oq=v.target.value.trim();again()};$('ok').onchange=v=>{S.ok=v.target.value;again()};$('oc').onchange=v=>{S.oc=v.target.value;again()};$('os').onchange=v=>{S.os=v.target.value;S.oc='';fillC();again()};$('omore').onclick=()=>{S.on+=60;drawOut()};
+const again=()=>hold(()=>{S.on=60;drawOut();arrange()});$('oq').oninput=v=>{S.oq=v.target.value.trim();again()};$('ok').onchange=v=>{S.ok=v.target.value;again()};$('oc').onchange=v=>{S.oc=v.target.value;again()};$('os').onchange=v=>{S.os=v.target.value;S.oc='';fillC();again()};$('omore').onclick=()=>{S.on+=60;drawOut()};
 for(const k of['all','county','md','us'])$('r-'+k).onclick=()=>{S.reg=k==='all'?'':k;again()};
 $('ostreet').onclick=v=>{const b=v.target.closest('[data-ocat]');if(!b)return;keep(()=>{S.ok=S.ok===b.dataset.ocat?'':b.dataset.ocat;$('ok').value=S.ok;again()});if(S.ok)go('olh','olh')};
 $('ojump').onclick=()=>go('olh','olh');
 $('oback').onclick=()=>{S.ok='';$('ok').value='';again();go('obrowse','obh')};
 $('locb').onclick=()=>{if(S.view==='out')go('oh','os');else{document.querySelector('.tabs').scrollIntoView({block:'center'});$('v-'+S.view).focus({preventScroll:true})}};
 $('todrives').onclick=()=>go('drives-section');
-$('top').onclick=()=>{document.body.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});$(S.view!=='in'?'v-'+S.view:'cat-'+(S.cat||'food')).focus({preventScroll:true})};
+$('top').onclick=()=>{document.body.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});$(S.view!=='in'||picked()?'v-'+S.view:'cat-food').focus({preventScroll:true})};
 addEventListener('scroll',()=>{$('top').hidden=scrollY<500},{passive:true});
-for(const k of['near','today','walk','rent','fresh'])$(k).onclick=()=>{S[k]=!S[k];draw()};
-$('reset').onclick=()=>{Object.assign(S,{q:'',cat:'',near:false,today:false,walk:false,rent:false,fresh:false});$('q').value='';draw()};
-$('q').oninput=v=>{S.q=v.target.value.trim();draw()};
+for(const k of['near','today','walk','rent','fresh'])$(k).onclick=()=>hold(()=>{S[k]=!S[k];draw()});
+$('reset').onclick=()=>hold(()=>{Object.assign(S,{q:'',cat:'',near:false,today:false,walk:false,rent:false,fresh:false});$('q').value='';draw()});
+$('lback').onclick=()=>{S.cat='';draw();picked()?go('low','lowh'):go('street','cat-food')};
+$('q').oninput=v=>hold(()=>{S.q=v.target.value.trim();draw()});
 $('more').onclick=()=>{S.all=!S.all;draw()};
 for(const k of['get','social','give']){$('k-'+k).onclick=()=>{S.kind=k;S.all=false;draw()};$('ok-'+k).onclick=()=>{S.okind=k;S.oall=false;drawOev()}}$('oemore').onclick=()=>{S.oall=!S.oall;drawOev()};
 $('list').onclick=$('olist').onclick=$('odrives').onclick=$('drives').onclick=v=>{const b=v.target.closest('.pick');if(!b)return;const id=b.dataset.id,on=!S.picked.includes(id);S.picked=on?[...S.picked,id]:S.picked.filter(x=>x!==id);b.setAttribute('aria-pressed',on);tray()};
