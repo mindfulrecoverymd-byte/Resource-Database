@@ -9800,25 +9800,32 @@
  },
  {
   "id": "barcs",
-  "name": "BARCS pet food and vet help",
+  "name": "BARCS pet food and pet care",
   "cats": [
-   "food",
-   "caseman"
+   "pets"
   ],
   "addr": "2490 Giles Rd, 21225",
   "phone": "410-396-4695",
-  "hours": "Call for hours",
-  "days": [],
-  "services": "Pet food bank, free or low-cost vaccines, spay and neuter, and emergency boarding for pets.",
-  "who": "Pet owners in need",
+  "hours": "Mon–Fri 2–6pm, Sat–Sun 11am–4pm",
+  "days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "services": "Pet food pantry and low-cost vaccines. Free spay and neuter when grants allow. Emergency boarding for pets.",
+  "who": "Baltimore City pet owners in need",
   "bring": "",
   "near": false,
-  "note": "",
+  "note": "Email petsupport@barcs.org first to set up help. Closed New Year’s Day and Martin Luther King Day.",
   "confirm": false,
-  "source": "https://baltimorebeat.com/community-resources/",
-  "asof": "Baltimore Beat resource list, Oct 2026",
+  "source": "https://www.barcs.org/hours-directions",
+  "asof": "BARCS site, read Dec 26, 2026",
   "added": "2026-12-21",
-  "updated": ""
+  "updated": "2026-12-26"
  },
  {
   "id": "hope-lodge",
@@ -11028,5 +11035,164 @@
   "added": "2026-12-23",
   "updated": "",
   "reach": "md"
+ },
+ {
+  "id": "mdspca-kibble",
+  "name": "Kibble Connection pet food pantry, Maryland SPCA",
+  "cats": [
+   "pets"
+  ],
+  "addr": "3300 Falls Rd, 21211",
+  "phone": "410-235-8826",
+  "hours": "By appointment: first four Saturdays and last Wednesday of the month",
+  "days": [],
+  "services": "Free dog and cat food and supplies.",
+  "who": "New sign-ups are limited to Baltimore City residents",
+  "bring": "",
+  "near": false,
+  "note": "Apply online first. Up to six visits a year. Homebound seniors can get pet food through Meals on Wheels.",
+  "confirm": false,
+  "source": "https://mdspca.org/kibble-connection/",
+  "asof": "Maryland SPCA site, read Dec 26, 2026",
+  "added": "2026-12-26",
+  "updated": ""
+ },
+ {
+  "id": "mdspca-clinic",
+  "name": "Maryland SPCA spay, neuter and wellness clinics",
+  "cats": [
+   "pets"
+  ],
+  "addr": "3300 Falls Rd, 21211. Wellness clinic at 4007 Falls Rd.",
+  "phone": "410-889-7729",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "Low-cost spay and neuter, vaccines and wellness exams. Sometimes free for low-income families.",
+  "who": "",
+  "bring": "",
+  "near": false,
+  "note": "Wellness clinic: 410-400-9355. Appointments fill up fast.",
+  "confirm": true,
+  "source": "https://www.bmoredog.org/free-spayneuter",
+  "asof": "B-More Dog list, date not shown",
+  "added": "2026-12-26",
+  "updated": ""
+ },
+ {
+  "id": "bmore-kind",
+  "name": "Bmore Kind Pet Food Bank, Baltimore Humane Society",
+  "cats": [
+   "pets"
+  ],
+  "addr": "1601 Nicodemus Rd, Reisterstown, 21136",
+  "phone": "410-833-8848",
+  "hours": "Every day. Call for hours.",
+  "days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "services": "Free pet food while supplies last. Also low-cost spay, neuter, vaccines and exams.",
+  "who": "",
+  "bring": "",
+  "near": false,
+  "note": "Its site says 9am–4pm. 211 says noon–5pm, and noon–4pm on Mondays. Closed some holidays.",
+  "confirm": false,
+  "source": "https://bmorehumane.org/resources/bmore-kind-pet-food-bank/",
+  "asof": "Baltimore Humane Society site, 2026",
+  "added": "2026-12-26",
+  "updated": ""
+ },
+ {
+  "id": "bcas-pets",
+  "name": "Baltimore County Animal Services",
+  "cats": [
+   "pets"
+  ],
+  "addr": "13800 Manor Rd, Baldwin, 21013",
+  "phone": "410-887-7297",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "A $20 package with spay or neuter, vaccines, microchip and county license. Short-term foster care, up to 30 days, for pets of families in a crisis.",
+  "who": "Baltimore City and Baltimore County residents",
+  "bring": "",
+  "near": false,
+  "note": "",
+  "confirm": false,
+  "source": "https://www.baltimorecountymd.gov/files/departments/health/documents/petcareassistance.pdf",
+  "asof": "Baltimore County pet care guide, read Dec 26, 2026",
+  "added": "2026-12-26",
+  "updated": ""
+ },
+ {
+  "id": "mdspca-foster",
+  "name": "Maryland SPCA temporary pet foster program",
+  "cats": [
+   "pets",
+   "dv"
+  ],
+  "addr": "3300 Falls Rd, 21211",
+  "phone": "410-235-8826",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "Cares for your pet for a short time if you are leaving domestic violence or lost your home to a fire or other disaster.",
+  "who": "Domestic violence: anywhere in Maryland. Home destroyed: Baltimore City residents.",
+  "bring": "",
+  "near": false,
+  "note": "",
+  "confirm": false,
+  "source": "https://www.baltimorecountymd.gov/departments/animal-services/pet-owner-resources",
+  "asof": "Baltimore County Animal Services, read Dec 26, 2026",
+  "added": "2026-12-26",
+  "updated": "",
+  "reach": "md"
+ },
+ {
+  "id": "barcs-dv",
+  "name": "BARCS emergency boarding for pets of abuse survivors",
+  "cats": [
+   "pets",
+   "dv"
+  ],
+  "addr": "2490 Giles Rd, 21225",
+  "phone": "410-396-4695",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "Keeps your pet safe while you leave an abusive home.",
+  "who": "",
+  "bring": "",
+  "near": false,
+  "note": "You can also email petsupport@barcs.org.",
+  "confirm": false,
+  "source": "https://www.barcs.org/domestic-violence-support",
+  "asof": "BARCS site, read Dec 26, 2026",
+  "added": "2026-12-26",
+  "updated": ""
+ },
+ {
+  "id": "pet-wellness-clinic",
+  "name": "Pet Wellness Clinic",
+  "cats": [
+   "pets"
+  ],
+  "addr": "5017 Ritchie Hwy, 21225",
+  "phone": "410-636-0044",
+  "hours": "Call for hours",
+  "days": [],
+  "services": "Walk-in vaccines for pets. There is a charge.",
+  "who": "",
+  "bring": "",
+  "near": false,
+  "note": "",
+  "confirm": false,
+  "source": "https://mdspca.org/wp-content/uploads/2025/03/Affordable-Vet-Care-Providers-3.pdf",
+  "asof": "Maryland SPCA affordable vet list, 2025",
+  "added": "2026-12-26",
+  "updated": "",
+  "access": "walk"
  }
 ]
