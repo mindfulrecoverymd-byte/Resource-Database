@@ -1,917 +1,152 @@
 [
- {
-  "date": "2026-12-26",
-  "type": "added",
-  "text": "Added: a Pet food and care category for pet food, low-cost vets, spay and neuter, and short-term boarding."
- },
- {
-  "date": "2026-12-26",
-  "type": "added",
-  "text": "Added: Kibble Connection pet food pantry at the Maryland SPCA, and Bmore Kind Pet Food Bank in Reisterstown."
- },
- {
-  "date": "2026-12-26",
-  "type": "added",
-  "text": "Added: low-cost spay, neuter and vaccines through the Maryland SPCA, Baltimore County and Pet Wellness Clinic."
- },
- {
-  "date": "2026-12-26",
-  "type": "added",
-  "text": "Added: safe care for pets when someone leaves abuse, through BARCS and the Maryland SPCA."
- },
- {
-  "date": "2026-12-26",
-  "type": "changed",
-  "text": "Changed: BARCS pet food and pet care, new hours and details."
- },
- {
-  "date": "2026-12-26",
-  "type": "added",
-  "text": "Added: pet food and pet care in 23 Maryland counties, DC, Delaware, Virginia, New Jersey and Pennsylvania."
- },
- {
-  "date": "2026-12-24",
-  "type": "added",
-  "text": "Added: Johns Hopkins pop-up ice rink, free on weekends Jan 9 to Feb 21."
- },
- {
-  "date": "2026-12-24",
-  "type": "added",
-  "text": "Added: free Pop-Up Cinema and Pop-Up Story Time at Baltimore County libraries."
- },
- {
-  "date": "2026-12-24",
-  "type": "added",
-  "text": "Added: NAMI Pop-Up Connection Support Group at Mondawmin, Jan 14."
- },
- {
-  "date": "2026-12-24",
-  "type": "added",
-  "text": "Added: free art and movie drop-ins at the BMA, Vision House and Pratt Library."
- },
- {
-  "date": "2026-12-24",
-  "type": "added",
-  "text": "Added: free pop-up events in Easton, DC, McLean, Lahaska, Mount Holly and the Delaware beaches."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: Expungement category, for free help clearing a criminal record."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: How to file for expungement, Maryland Court Help Center, with fees and forms."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: expungement help in Prince George’s and Montgomery counties, and a low-cost lawyer referral."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: Charlie Health, online intensive outpatient program for ages 8 to 64."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: Day centers category, for places to go during the day for showers, laundry, meals, mail and help."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: Arundel House of Hope Resource and Day Center, Glen Burnie."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: day centers in White Plains, Hyattsville, Laurel, Silver Spring and Rockville."
- },
- {
-  "date": "2026-12-23",
-  "type": "changed",
-  "text": "Changed: The Light House, now shows its Safe Harbour Resource Center and day center hours."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: job training programs in Baltimore: trades, welding, auto repair, HVAC, lab, IT and apprenticeships."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: supported employment for people with mental health conditions, 3 Baltimore programs."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: job training in the counties, including Goodwill, community colleges and Job Corps."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: holiday events through early January: Kwanzaa, New Year’s Eve, lights, sober gatherings and First Day Hikes."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: Serenity Treatment Center, Hagerstown, Level 3.1 residential treatment."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: Recovery Network, Baltimore, Level 3.1 halfway house. Call to confirm."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: Humble Beginnings Recovery, Level 3.1 for men. Call to confirm."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: Tuerk House residential treatment, low and medium intensity."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: Damascus House, free halfway house for men in Brooklyn."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: Allegany House, halfway house in Cumberland."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: Haven House, halfway house for men. Call to confirm."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: Joseph S. Massie Unit, detox and inpatient treatment in Cumberland."
- },
- {
-  "date": "2026-12-23",
-  "type": "changed",
-  "text": "Changed: Wells House, now shows Level 3.1 treatment in Hagerstown."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: State reentry job navigators for every county that had no reentry listing."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: Carroll County Re-Entry Services, case management after jail."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: Gatekeepers Re-Entry Program, case management in Hagerstown."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: HITTS, mentoring and reentry help in Calvert County."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: State prison Reentry Unit, release planning and ID help."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: Howard County Reentry Program, case management and job help. Call to confirm."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: New Horizons Re-Entry Program, Allegany County. Call to confirm."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: State veterans benefits offices in 11 towns, free help with VA claims."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: Anne Arundel Veterans Services Coordination Center, benefits, housing and rides."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: Howard County Office of Veterans and Military Families."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: Vet Centers in Annapolis, Elkton, Aberdeen and Salisbury, free counseling."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: VA clinics in Cambridge, Pocomoke City, Glen Burnie and Fort Meade."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: VA clinics in Cumberland and Charlotte Hall."
- },
- {
-  "date": "2026-12-23",
-  "type": "added",
-  "text": "Added: Oxford House, resident-run sober homes in Maryland."
- },
- {
-  "date": "2026-12-22",
-  "type": "added",
-  "text": "Added: Good Pill, prescriptions by mail for Marylanders with little or no insurance."
- },
- {
-  "date": "2026-12-22",
-  "type": "added",
-  "text": "Added: Elkton Senior Activity Center, activities and midday meals for age 60+ in Cecil County."
- },
- {
-  "date": "2026-12-22",
-  "type": "added",
-  "text": "Added: Channel Marker, Easton, The Bridge crisis house and RRP housing."
- },
- {
-  "date": "2026-12-22",
-  "type": "added",
-  "text": "Added: The Retreat, HealthPort, crisis house on the Lower Shore."
- },
- {
-  "date": "2026-12-22",
-  "type": "added",
-  "text": "Added: HealthPort RRP and supported housing on the Lower Shore."
- },
- {
-  "date": "2026-12-22",
-  "type": "added",
-  "text": "Added: Crossroads Community, RRP housing in Kent and Queen Anne’s counties."
- },
- {
-  "date": "2026-12-22",
-  "type": "added",
-  "text": "Added: Safe Journey House, crisis house in Waldorf."
- },
- {
-  "date": "2026-12-22",
-  "type": "added",
-  "text": "Added: Harbour House, crisis house in Glen Burnie. Call to confirm."
- },
- {
-  "date": "2026-12-22",
-  "type": "added",
-  "text": "Added: Sheppard Pratt crisis houses, Frederick and Howard counties."
- },
- {
-  "date": "2026-12-22",
-  "type": "added",
-  "text": "Added: Amy Lynn Ferris Adult Activity Center, activities, lunch and rides for age 60+ in Chestertown."
- },
- {
-  "date": "2026-12-22",
-  "type": "added",
-  "text": "Added: Caroline County senior centers, Denton and Federalsburg."
- },
- {
-  "date": "2026-12-22",
-  "type": "added",
-  "text": "Added: The Resource Exchange, St. Vincent de Paul Parish, furniture for people leaving homelessness."
- },
- {
-  "date": "2026-12-22",
-  "type": "changed",
-  "text": "Changed: Cornerstone Montgomery, now also lists its three crisis houses."
- },
- {
-  "date": "2026-12-22",
-  "type": "changed",
-  "text": "Changed: Upper Bay Counseling, Cecil County, now also listed under RRP housing."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: community and social events in Baltimore, Maryland, DC, Delaware, Virginia, New Jersey and Pennsylvania"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: AA and NA meetings, and group therapy and support groups, in Baltimore and every state"
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Changed: Mindful Recovery LLC phone and website"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Washington DC, Virginia, New Jersey and Pennsylvania (729 listings), and a state menu"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Mindful Recovery LLC"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Delaware, with 224 listings for New Castle, Kent and Sussex counties."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: 428 more county listings from each county’s own guides, and updated hours for 16 others."
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Updated: all 23 county cards now list energy, Medicare, Medicaid rides, ACT and legal aid numbers."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: 173 county listings outside Baltimore: food, shelter, clinics, walk-in crisis care, peer centers and job centers."
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Updated: Sharp Dressed Man"
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Updated: Bea Gaddy Family Center"
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Updated: HARBEL food pantry and youth meals"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Women veterans' housing, The Baltimore Station"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Fugett Intergenerational Center"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Family Survivor Network"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: The Food Project"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: So What Else food sites"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: First & Franklin Presbyterian food pantry"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: First Mount Calvary Baptist Church"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: God is King Center"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: My Brother's Keeper lunch"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: New Shiloh Baptist Church food pantry"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Pathway Forward food pantry"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Y Fresh Mart, Druid Hill"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Y Fresh Mart, Parkville"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Food Rescue Baltimore free food stops"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: City lead removal and weatherization"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Catholic Charities Senior Communities"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Christopher's Place Employment Academy"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Neighborhood Housing Services of Baltimore"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: New Vision House of Hope, veteran services"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Project Fresh Start"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Project Promise"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: St. Ambrose Housing Aid Center"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Holden Hall"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Hosanna House"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Project Waves free home internet"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: B'More Clubhouse"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Baltimore City Cancer Program"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Franciscan Center dental and glasses help"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Free Baltimore"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: HARBEL Prevention and Recovery Center"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Youth Crisis Line"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: VA Eastern Baltimore County Clinic"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Family support groups, Catholic Charities"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Level Up job training"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Work4Success"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Learn to Earn"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: St. Edward's Automotive Training"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Earn Benefits, Catholic Charities"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Charm City Cares"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: City Schools Re-Engagement Center"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Building Hope Dundalk"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Head Start of Baltimore City"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: BARCS pet food and vet help"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Hope Lodge Baltimore"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: SNAP application help, Maryland Hunger Solutions"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Employment Law Hotline"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: ACLU of Maryland legal intake"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Kids in Safety Seats"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Patient Advocate Foundation"
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Rest of Maryland and national search, with contacts for all 23 counties and 20 new statewide and national lines."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Case management category, with 21 listings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: IDs and documents category, with 7 listings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: SSI and cash benefits category, with 10 listings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Reentry category, with 11 listings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Veterans category, with 12 listings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Seniors and disability category, with 26 listings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Phones and internet category, with 3 listings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Furniture category, with 3 listings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: HIV and sexual health category, with 9 listings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: LGBTQ+ category, with 7 listings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Payee and money help category, with 3 listings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Developmental and brain injury category, with 12 listings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Prescription help category, with 4 listings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Peer and family support category, with 17 listings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Adult protection category, with 7 listings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Teens and young adults category, with 14 listings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Vision and hearing category, with 5 listings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Grief and trauma category, with 9 listings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Gambling and smoking category, with 3 listings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Homelessness category, with 46 listings: shelter lines, day centers, street outreach, veterans, youth, families and ID help."
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Changed: Youth Empowered Society (YES), two addresses are listed, so call before going."
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Changed: City Emergency Shelter Hotline, Weinberg, Beans and Bread, and Manna House, with winter shelter, walk-in and service details."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Domestic violence category, with 21 listings for shelter, protective orders, hospitals, counseling and address privacy."
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Changed: District Court Help Center, now at 500 N. Calvert St. The court moved from 501 E. Fayette St in October 2025."
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Changed: Community Schools Rental Assistance, United Way, opened and then stopped taking applications on Dec 10, 2026."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Eviction Assistance Program, Baltimore City DSS, possible help with back rent for city renters facing eviction. Call to check funds."
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Changed: Salvation Army, Greater Baltimore, new address, 31 Light St, plus hours and what to bring."
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Changed: Friendship Outreach Center, shorter hours, a new phone number and who it serves."
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Changed: Loaves and Fishes at Epiphany Lutheran Church, now listed at 4301 Raspe Ave instead of St. Matthias Church, with new hours and phone."
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Changed: Action in Maturity rides, address, hours and who can ride."
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Changed: Lawyer in the Library, Enoch Pratt, 2027 dates. No appointment is needed."
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Changed: Global Refuge, Baltimore Welcome Center, walk-in time confirmed and services added."
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Changed: City Emergency Shelter Hotline, winter shelter day hours and warming centers."
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Changed: Health Care for the Homeless, walk-in details, shorter Thursday hours and the West Baltimore site."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Health Care for the Homeless, Baltimore County, medical, dental, counseling and substance use care near 21206."
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Changed: ShareBaby free diapers, closed for the holidays until early January."
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Changed: SNAP (food stamps), Baltimore City DSS, new phone line, office list and a closed office."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Feeding the Flock, Church of the Messiah, free groceries every Tuesday morning."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Faith Community Church food pantry, Saturday food pantry."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: HARBEL food distribution, monthly free produce. Call to confirm the day."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Baltimore Healthy Start food pantry, food pantry three days a week."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: New Life Food Pantry, food pantry three mornings a week. Call to confirm."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Bea Gaddy Family Center, food help on weekday mornings. Call to confirm."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Health and Recovery Practice (HARP), University of Maryland, addiction medicine, psychiatry and primary care in one place."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Hopkins SPARC Center, harm reduction supplies and overdose training."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Ascension Saint Agnes Primary Care, Edmondson Village, new primary care office in West Baltimore. Check that it is open."
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Changed: Pop-Up Pantry, Lexington Market, now ends at 11am. Next date is Jan 5."
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Changed: Pop-Up Pantry, Northeast Market, now ends at 12:30pm. Next date is Jan 20."
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Changed: Warm Up to Wellness resource and health fair, more services listed."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: MLK Day Chili Bowl on Jan 18, with hot food, warm clothing and health screenings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Assisted living category, with 20 listings: programs that help pay, homes that take mental health clients, and how to check a license."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: RRP housing category, with how to apply in the city and county and 5 programs."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Crisis houses (5 listings) and ACT teams (5 teams), with referral numbers."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Legal help (24 listings, including Maryland Legal Aid) and Immigration (15 listings)."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Dental and Transportation categories, including MobilityLink and Medicaid rides, plus a Rent help filter with 16 listings."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Substance use category, with 10 walk-in sites and 13 same-day clinics. Also added VBHC, open for walk-ins Mon–Fri 9am–3pm."
- },
- {
-  "date": "2026-12-21",
-  "type": "changed",
-  "text": "Changed: BCRI, now listed first under Mental health with its new name, CarePoint Response."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Mental health category, with 9 walk-in sites and 17 same-day clinics."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: Moms and kids, Jobs and school, and Fishes and Loaves Food Pantry. 37 new listings in all."
- },
- {
-  "date": "2026-12-21",
-  "type": "added",
-  "text": "Added: drives and giveaways, with 11 places to get food or clothing and 6 places to donate."
- },
- {
-  "date": "2026-12-21",
-  "type": "start",
-  "text": "Dashboard started with 63 listings."
- }
+{"date": "2026-12-28", "type": "changed", "text": "Changed: Housing Authority of Baltimore City vouchers and public housing, voucher list still closed. Office visits are by appointment, Mon–Thu 9am–2pm."},
+{"date": "2026-12-28", "type": "changed", "text": "Changed: Eviction Assistance Program, Baltimore City DSS, funding status checked again. Call to confirm."},
+{"date": "2026-12-28", "type": "added", "text": "Added: Baltimore Regional Housing Partnership vouchers, regional housing vouchers. The waiting list is closed."},
+{"date": "2026-12-28", "type": "added", "text": "Added: St. Michael food pantry, Overlea, food help Mon–Thu, 10am–noon."},
+{"date": "2026-12-28", "type": "added", "text": "Added: St. Clement and St. Vincent de Paul food pantry, Rosedale, food help on Thursdays, 9–11am."},
+{"date": "2026-12-28", "type": "added", "text": "Added: Prince of Peace Lutheran Church food pantry, Rosedale, food help on Wednesdays. Call to confirm."},
+{"date": "2026-12-28", "type": "added", "text": "Added: AfriThrive food pantry, Essex, food help on two Sundays a month in Essex. Call to confirm."},
+{"date": "2026-12-28", "type": "added", "text": "Added: St. John's food pantry, Essex, food by appointment in Essex. Call to confirm."},
+{"date": "2026-12-28", "type": "added", "text": "Added: Essex United Methodist Church pantry and meal, pantry and hot meal on Wednesdays. Call to confirm."},
+{"date": "2026-12-28", "type": "added", "text": "Added: Church of the Harbor Sunday meal, Essex, free Sunday meal in Essex. Call to confirm."},
+{"date": "2026-12-28", "type": "added", "text": "Added: We Our Us youth life coaching and mentoring, job and computer training for boys and men ages 10–26."},
+{"date": "2026-12-28", "type": "changed", "text": "Changed: So What Else, Baltimore Resource Center and food sites, now shows its Baltimore Resource Center with clothing, shoes and household goods."},
+{"date": "2026-12-28", "type": "changed", "text": "Changed: The Food Project, sources now disagree on the phone number and Saturday start time."},
+{"date": "2026-12-28", "type": "changed", "text": "Changed: Community Assistance Network rent help, Baltimore County, pantry sign-in times, who can use it, and holiday closings."},
+{"date": "2026-12-28", "type": "changed", "text": "Changed: Baltimore County freezing weather shelter, Rosedale, season runs through April 15, and the county now lists a site in Woodlawn too."},
+{"date": "2026-12-28", "type": "changed", "text": "Changed: Health Care for the Homeless, Baltimore County, open Mon–Fri. Case management is by phone or video on Thu and Fri."},
+{"date": "2026-12-28", "type": "changed", "text": "Changed: City Emergency Shelter Hotline, one more pickup spot for rides to winter shelter."},
+{"date": "2026-12-28", "type": "changed", "text": "Changed: Springboard Youth Resource Center, drop-in hours added."},
+{"date": "2026-12-28", "type": "changed", "text": "Changed: Housing navigators at Pratt Library, a newer list shows other branches and days. Call first."},
+{"date": "2026-12-28", "type": "changed", "text": "Changed: Maryland SPCA spay, neuter and wellness clinics, hours, prices and who can book. Spay and neuter is fully booked right now."},
+{"date": "2026-12-28", "type": "changed", "text": "Changed: Good Pill mail-order pharmacy, price, phone hours and who can use it."},
+{"date": "2026-12-28", "type": "changed", "text": "Changed: PIVOT Baltimore, more about the program. Call to confirm the address."},
+{"date": "2026-12-28", "type": "changed", "text": "Changed: Caroline, Dorchester and Washington counties, now show warming center or cold weather numbers."},
+{"date": "2026-12-28", "type": "changed", "text": "Changed: Calvert County, second domestic violence number and warming center link."},
+{"date": "2026-12-28", "type": "added", "text": "Added: Baltimore City Fire Service coat drive, drop off coats at 6 fire stations through Jan 15."},
+{"date": "2026-12-28", "type": "added", "text": "Added: Happy Helpers for the Homeless, food, goods and clothing, Sun, Jan 10. Check before you go."},
+{"date": "2026-12-28", "type": "added", "text": "Added: Essex library community food pantry sign-up, Tue, Jan 5 at noon. Check with the library first."},
+{"date": "2026-12-28", "type": "changed", "text": "Changed: Free estate planning clinic, who it is for, the address and the sign-up deadline."},
+{"date": "2026-12-28", "type": "changed", "text": "Changed: Youth job training and hiring, College HUNKS, sign-up is required, and what to bring."},
+{"date": "2026-12-26", "type": "added", "text": "Added: a Pet food and care category for pet food, low-cost vets, spay and neuter, and short-term boarding."},
+{"date": "2026-12-26", "type": "added", "text": "Added: Kibble Connection pet food pantry at the Maryland SPCA, and Bmore Kind Pet Food Bank in Reisterstown."},
+{"date": "2026-12-26", "type": "added", "text": "Added: low-cost spay, neuter and vaccines through the Maryland SPCA, Baltimore County and Pet Wellness Clinic."},
+{"date": "2026-12-26", "type": "added", "text": "Added: safe care for pets when someone leaves abuse, through BARCS and the Maryland SPCA."},
+{"date": "2026-12-26", "type": "changed", "text": "Changed: BARCS pet food and pet care, new hours and details."},
+{"date": "2026-12-26", "type": "added", "text": "Added: pet food and pet care in 23 Maryland counties, DC, Delaware, Virginia, New Jersey and Pennsylvania."},
+{"date": "2026-12-24", "type": "added", "text": "Added: Johns Hopkins pop-up ice rink, free on weekends Jan 9 to Feb 21."},
+{"date": "2026-12-24", "type": "added", "text": "Added: free Pop-Up Cinema and Pop-Up Story Time at Baltimore County libraries."},
+{"date": "2026-12-24", "type": "added", "text": "Added: NAMI Pop-Up Connection Support Group at Mondawmin, Jan 14."},
+{"date": "2026-12-24", "type": "added", "text": "Added: free art and movie drop-ins at the BMA, Vision House and Pratt Library."},
+{"date": "2026-12-24", "type": "added", "text": "Added: free pop-up events in Easton, DC, McLean, Lahaska, Mount Holly and the Delaware beaches."},
+{"date": "2026-12-23", "type": "added", "text": "Added: Expungement category, for free help clearing a criminal record."},
+{"date": "2026-12-23", "type": "added", "text": "Added: How to file for expungement, Maryland Court Help Center, with fees and forms."},
+{"date": "2026-12-23", "type": "added", "text": "Added: expungement help in Prince George’s and Montgomery counties, and a low-cost lawyer referral."},
+{"date": "2026-12-23", "type": "added", "text": "Added: Charlie Health, online intensive outpatient program for ages 8 to 64."},
+{"date": "2026-12-23", "type": "added", "text": "Added: Day centers category, for places to go during the day for showers, laundry, meals, mail and help."},
+{"date": "2026-12-23", "type": "added", "text": "Added: Arundel House of Hope Resource and Day Center, Glen Burnie."},
+{"date": "2026-12-23", "type": "added", "text": "Added: day centers in White Plains, Hyattsville, Laurel, Silver Spring and Rockville."},
+{"date": "2026-12-23", "type": "changed", "text": "Changed: The Light House, now shows its Safe Harbour Resource Center and day center hours."},
+{"date": "2026-12-23", "type": "added", "text": "Added: job training programs in Baltimore: trades, welding, auto repair, HVAC, lab, IT and apprenticeships."},
+{"date": "2026-12-23", "type": "added", "text": "Added: supported employment for people with mental health conditions, 3 Baltimore programs."},
+{"date": "2026-12-23", "type": "added", "text": "Added: job training in the counties, including Goodwill, community colleges and Job Corps."},
+{"date": "2026-12-23", "type": "added", "text": "Added: holiday events through early January: Kwanzaa, New Year’s Eve, lights, sober gatherings and First Day Hikes."},
+{"date": "2026-12-23", "type": "added", "text": "Added: Serenity Treatment Center, Hagerstown, Level 3.1 residential treatment."},
+{"date": "2026-12-23", "type": "added", "text": "Added: Recovery Network, Baltimore, Level 3.1 halfway house. Call to confirm."},
+{"date": "2026-12-23", "type": "added", "text": "Added: Humble Beginnings Recovery, Level 3.1 for men. Call to confirm."},
+{"date": "2026-12-23", "type": "added", "text": "Added: Tuerk House residential treatment, low and medium intensity."},
+{"date": "2026-12-23", "type": "added", "text": "Added: Damascus House, free halfway house for men in Brooklyn."},
+{"date": "2026-12-23", "type": "added", "text": "Added: Allegany House, halfway house in Cumberland."},
+{"date": "2026-12-23", "type": "added", "text": "Added: Haven House, halfway house for men. Call to confirm."},
+{"date": "2026-12-23", "type": "added", "text": "Added: Joseph S. Massie Unit, detox and inpatient treatment in Cumberland."},
+{"date": "2026-12-23", "type": "changed", "text": "Changed: Wells House, now shows Level 3.1 treatment in Hagerstown."},
+{"date": "2026-12-23", "type": "added", "text": "Added: State reentry job navigators for every county that had no reentry listing."},
+{"date": "2026-12-23", "type": "added", "text": "Added: Carroll County Re-Entry Services, case management after jail."},
+{"date": "2026-12-23", "type": "added", "text": "Added: Gatekeepers Re-Entry Program, case management in Hagerstown."},
+{"date": "2026-12-23", "type": "added", "text": "Added: HITTS, mentoring and reentry help in Calvert County."},
+{"date": "2026-12-23", "type": "added", "text": "Added: State prison Reentry Unit, release planning and ID help."},
+{"date": "2026-12-23", "type": "added", "text": "Added: Howard County Reentry Program, case management and job help. Call to confirm."},
+{"date": "2026-12-23", "type": "added", "text": "Added: New Horizons Re-Entry Program, Allegany County. Call to confirm."},
+{"date": "2026-12-23", "type": "added", "text": "Added: State veterans benefits offices in 11 towns, free help with VA claims."},
+{"date": "2026-12-23", "type": "added", "text": "Added: Anne Arundel Veterans Services Coordination Center, benefits, housing and rides."},
+{"date": "2026-12-23", "type": "added", "text": "Added: Howard County Office of Veterans and Military Families."},
+{"date": "2026-12-23", "type": "added", "text": "Added: Vet Centers in Annapolis, Elkton, Aberdeen and Salisbury, free counseling."},
+{"date": "2026-12-23", "type": "added", "text": "Added: VA clinics in Cambridge, Pocomoke City, Glen Burnie and Fort Meade."},
+{"date": "2026-12-23", "type": "added", "text": "Added: VA clinics in Cumberland and Charlotte Hall."},
+{"date": "2026-12-23", "type": "added", "text": "Added: Oxford House, resident-run sober homes in Maryland."},
+{"date": "2026-12-22", "type": "added", "text": "Added: Good Pill, prescriptions by mail for Marylanders with little or no insurance."},
+{"date": "2026-12-22", "type": "added", "text": "Added: Elkton Senior Activity Center, activities and midday meals for age 60+ in Cecil County."},
+{"date": "2026-12-22", "type": "added", "text": "Added: Channel Marker, Easton, The Bridge crisis house and RRP housing."},
+{"date": "2026-12-22", "type": "added", "text": "Added: The Retreat, HealthPort, crisis house on the Lower Shore."},
+{"date": "2026-12-22", "type": "added", "text": "Added: HealthPort RRP and supported housing on the Lower Shore."},
+{"date": "2026-12-22", "type": "added", "text": "Added: Crossroads Community, RRP housing in Kent and Queen Anne’s counties."},
+{"date": "2026-12-22", "type": "added", "text": "Added: Safe Journey House, crisis house in Waldorf."},
+{"date": "2026-12-22", "type": "added", "text": "Added: Harbour House, crisis house in Glen Burnie. Call to confirm."},
+{"date": "2026-12-22", "type": "added", "text": "Added: Sheppard Pratt crisis houses, Frederick and Howard counties."},
+{"date": "2026-12-22", "type": "added", "text": "Added: Amy Lynn Ferris Adult Activity Center, activities, lunch and rides for age 60+ in Chestertown."},
+{"date": "2026-12-22", "type": "added", "text": "Added: Caroline County senior centers, Denton and Federalsburg."},
+{"date": "2026-12-22", "type": "added", "text": "Added: The Resource Exchange, St. Vincent de Paul Parish, furniture for people leaving homelessness."},
+{"date": "2026-12-22", "type": "changed", "text": "Changed: Cornerstone Montgomery, now also lists its three crisis houses."},
+{"date": "2026-12-22", "type": "changed", "text": "Changed: Upper Bay Counseling, Cecil County, now also listed under RRP housing."},
+{"date": "2026-12-21", "type": "added", "text": "Added: community and social events in Baltimore, Maryland, DC, Delaware, Virginia, New Jersey and Pennsylvania"},
+{"date": "2026-12-21", "type": "added", "text": "Added: AA and NA meetings, and group therapy and support groups, in Baltimore and every state"},
+{"date": "2026-12-21", "type": "changed", "text": "Changed: Mindful Recovery LLC phone and website"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Washington DC, Virginia, New Jersey and Pennsylvania (729 listings), and a state menu"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Mindful Recovery LLC"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Delaware, with 224 listings for New Castle, Kent and Sussex counties."},
+{"date": "2026-12-21", "type": "added", "text": "Added: 428 more county listings from each county’s own guides, and updated hours for 16 others."},
+{"date": "2026-12-21", "type": "changed", "text": "Updated: all 23 county cards now list energy, Medicare, Medicaid rides, ACT and legal aid numbers."},
+{"date": "2026-12-21", "type": "added", "text": "Added: 173 county listings outside Baltimore: food, shelter, clinics, walk-in crisis care, peer centers and job centers."},
+{"date": "2026-12-21", "type": "changed", "text": "Updated: Sharp Dressed Man"},
+{"date": "2026-12-21", "type": "changed", "text": "Updated: Bea Gaddy Family Center"},
+{"date": "2026-12-21", "type": "changed", "text": "Updated: HARBEL food pantry and youth meals"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Women veterans' housing, The Baltimore Station"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Fugett Intergenerational Center"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Family Survivor Network"},
+{"date": "2026-12-21", "type": "added", "text": "Added: The Food Project"},
+{"date": "2026-12-21", "type": "added", "text": "Added: So What Else food sites"},
+{"date": "2026-12-21", "type": "added", "text": "Added: First & Franklin Presbyterian food pantry"},
+{"date": "2026-12-21", "type": "added", "text": "Added: First Mount Calvary Baptist Church"},
+{"date": "2026-12-21", "type": "added", "text": "Added: God is King Center"},
+{"date": "2026-12-21", "type": "added", "text": "Added: My Brother's Keeper lunch"},
+{"date": "2026-12-21", "type": "added", "text": "Added: New Shiloh Baptist Church food pantry"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Pathway Forward food pantry"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Y Fresh Mart, Druid Hill"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Y Fresh Mart, Parkville"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Food Rescue Baltimore free food stops"},
+{"date": "2026-12-21", "type": "added", "text": "Added: City lead removal and weatherization"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Catholic Charities Senior Communities"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Christopher's Place Employment Academy"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Neighborhood Housing Services of Baltimore"},
+{"date": "2026-12-21", "type": "added", "text": "Added: New Vision House of Hope, veteran services"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Project Fresh Start"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Project Promise"},
+{"date": "2026-12-21", "type": "added", "text": "Added: St. Ambrose Housing Aid Center"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Holden Hall"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Hosanna House"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Project Waves free home internet"},
+{"date": "2026-12-21", "type": "added", "text": "Added: B'More Clubhouse"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Baltimore City Cancer Program"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Franciscan Center dental and glasses help"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Free Baltimore"},
+{"date": "2026-12-21", "type": "added", "text": "Added: HARBEL Prevention and Recovery Center"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Youth Crisis Line"},
+{"date": "2026-12-21", "type": "added", "text": "Added: VA Eastern Baltimore County Clinic"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Family support groups, Catholic Charities"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Level Up job training"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Work4Success"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Learn to Earn"},
+{"date": "2026-12-21", "type": "added", "text": "Added: St. Edward's Automotive Training"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Earn Benefits, Catholic Charities"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Charm City Cares"},
+{"date": "2026-12-21", "type": "added", "text": "Added: City Schools Re-Engagement Center"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Building Hope Dundalk"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Head Start of Baltimore City"},
+{"date": "2026-12-21", "type": "added", "text": "Added: BARCS pet food and vet help"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Hope Lodge Baltimore"},
+{"date": "2026-12-21", "type": "added", "text": "Added: SNAP application help, Maryland Hunger Solutions"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Employment Law Hotline"},
+{"date": "2026-12-21", "type": "added", "text": "Added: ACLU of Maryland legal intake"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Kids in Safety Seats"},
+{"date": "2026-12-21", "type": "added", "text": "Added: Patient Advocate Foundation"}
 ]
