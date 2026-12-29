@@ -99,7 +99,7 @@ html{scroll-padding-top:72px}
 </div>
 <section id="ask" aria-labelledby="askl"><form id="askf"><label id="askl" for="aq">What do you need?</label><p>Type it in your own words. Add a ZIP code or county if you want places close by.</p>
 <div class="askr"><input id="aq" type="text" maxlength="300" enterkeyhint="search" placeholder="Such as: food near 21206 today" autocomplete="off"><button id="ago">Find help</button></div></form>
-<div class="bar evb"><button id="gone">One-off and pop-up events</button><button id="gpop">Local giveaways and pop-ups</button></div>
+<div class="bar evb"><button id="gone">One-off and pop-up events</button></div>
 <div id="askx" role="group" aria-label="Examples"><button>Food open today</button><button>Help with rent</button><button>Shelter tonight</button><button>Walk-in therapy</button><button>Detox</button><button>Diapers</button></div>
 <p class="fine">This searches the listings. It isn't a person or a crisis line, and nobody reads what you type. It stays on your device.</p><div id="ans" hidden></div></section>
 <div class="tabs" role="group" aria-label="Area"><button class="tab" id="v-in" data-v="in" aria-pressed="true">Baltimore area</button><button class="tab" id="v-out" data-v="out" aria-pressed="false">MD, DC, DE, VA, NJ, PA and national</button><button class="tab" id="v-ceu" data-v="ceu" aria-pressed="false">For therapists</button></div>
@@ -173,7 +173,7 @@ article p{margin:0}.ph{font-size:20px;font-weight:800;text-decoration:none}
 .ev.no{grid-template-columns:minmax(0,1fr)}
 .ev time{text-align:center;font-weight:600;font-size:14px;line-height:1.2}.ev time b{display:block;font-size:34px;line-height:1;font-weight:800}
 .ev h3{margin:0 0 3px;font-size:18px;line-height:1.25}.ev p{margin:0 0 3px}.ev a{color:var(--ink);white-space:nowrap}.ev .src{color:var(--ink)}.ev .pick{border-color:var(--ink);color:var(--ink)}.ev .pick[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.evb{margin:14px 0 0}#gone,#gpop{min-height:48px;padding:0 22px;border:0;border-radius:4px;background:var(--go);color:var(--onGo);font-weight:800;font-size:17px}.dh h2{outline:none;scroll-margin-top:72px}.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.tab{min-height:48px;padding:0 20px;border:2px solid var(--ink);background:var(--bg);border-radius:4px;font-weight:800;font-size:17px}.tab[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.evb{margin:14px 0 0}#gone{min-height:48px;padding:0 22px;border:0;border-radius:4px;background:var(--go);color:var(--onGo);font-weight:800;font-size:17px}.dh h2{outline:none;scroll-margin-top:72px}.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.tab{min-height:48px;padding:0 20px;border:2px solid var(--ink);background:var(--bg);border-radius:4px;font-weight:800;font-size:17px}.tab[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 header.out{padding-bottom:24px}#outside{padding-block:26px 110px}#outside[hidden],#find[hidden]{display:none}#oh{font-size:clamp(24px,3.4vw,32px);line-height:1.1;margin:0 0 6px;outline:none}#outside>p{margin:0;max-width:70ch}
 .osearch{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:end;margin:18px 0 14px}.osearch label{font-weight:600;display:block;margin-bottom:4px}#oq,#os,#oc,#ok{width:100%;height:50px;border:2px solid var(--ink);background:var(--bg);padding:0 14px;border-radius:4px}#os,#oc,#ok{min-width:180px;max-width:100%}
 #ocount{margin:14px auto 0!important;color:var(--soft)}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:0 36px;margin-top:10px}
@@ -340,7 +340,7 @@ $('locb').onclick=()=>{if(S.view==='out')go('oh','os');else{document.querySelect
 $('todrives').onclick=()=>go('drives-section');
 const seeEv=k=>{if(S.view==='out'){Object.assign(S,{okind:k,oall:true,ok:'',oq:'',reg:''});$('ok').value=$('oq').value='';draw();if($('oev').hidden){S.os=S.oc='';$('os').value='';fillC();draw()}go('oev','oeh');return}
  Object.assign(S,{view:'in',kind:k,all:true,q:'',cat:'',near:false,today:false,walk:false,rent:false,fresh:false});$('q').value='';draw();go('drives-section','dsh')};
-$('gpop').onclick=()=>seeEv('get');$('gone').onclick=()=>seeEv('one');
+$('gone').onclick=()=>seeEv('one');
 $('top').onclick=()=>{document.body.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});$(S.view!=='in'||picked()?'v-'+S.view:'cat-food').focus({preventScroll:true})};
 addEventListener('scroll',()=>{$('top').hidden=scrollY<500},{passive:true});
 for(const k of['near','today','walk','rent','fresh'])$(k).onclick=()=>hold(()=>{S[k]=!S[k];draw()});
