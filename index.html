@@ -25,6 +25,34 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}
 <div><span>Partner violence, 24/7</span><a href="tel:4108897884">410-889-7884</a></div>
 <div><span>Danger to life</span><a href="tel:911">911</a></div></div></section>
 <style>
+.news{background:var(--warnbg);border-bottom:2px solid var(--line)}.news[hidden]{display:none}.news .w{display:flex;align-items:center;gap:8px 14px;padding-block:6px}
+.news h2{flex:none;margin:0;font-size:16px;line-height:1.2;font-weight:800;color:var(--warn)}
+#nview{flex:1;overflow:hidden}#nrun{display:flex;width:max-content;animation:news var(--t,60s) linear infinite}
+#nrun ul{flex:none;display:flex;margin:0;padding:0;list-style:none}#nrun li{white-space:nowrap;padding-right:56px}
+#nrun a{display:inline-block;padding-block:10px;color:var(--ink);font-weight:600}#nrun small{white-space:nowrap;font-size:14px;color:var(--soft)}
+.news button{flex:none;min-height:44px;padding:0 12px;border:2px solid var(--warn);border-radius:4px;background:none;font-weight:600}
+@keyframes news{to{transform:translateX(-50%)}}
+#nview:hover #nrun,#nview:focus-within #nrun,.news.off #nrun{animation-play-state:paused}
+.news.all #nrun{display:block;width:auto;animation:none}.news.all #nrun ul{display:block}.news.all #nrun ul+ul,.news.all #npause{display:none}.news.all #nrun li{white-space:normal;padding-right:0}.news.all .w{align-items:start}.news.all h2{padding-top:12px}
+@media(max-width:640px){.news .w{flex-wrap:wrap}.news h2{flex:1}#nview{order:1;flex:1 0 100%}}
+@media(prefers-reduced-motion:reduce){#npause,#nrun ul+ul{display:none}#nview{overflow-x:auto}}
+@media print{.news{display:none}}
+</style>
+<section class="news" id="news" aria-labelledby="nh" hidden><div class="w"><h2 id="nh">Resource news</h2><div id="nview"><div id="nrun"></div></div><button id="npause" aria-pressed="false">Pause</button><button id="nall" aria-expanded="false">Show all</button></div></section>
+<script>{/* Running headline, from news.json. Each item hides itself after its "until" date. */
+const n=document.getElementById('news'),run=document.getElementById('nrun'),view=document.getElementById('nview'),ps=document.getElementById('npause'),al=document.getElementById('nall');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),day=s=>new Date(s+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric'});
+const pace=()=>{const w=run.firstChild?.offsetWidth;if(w)run.style.setProperty('--t',Math.round(w/55)+'s')};
+fetch('news.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(a=>{
+ const d=new Date(),t=[d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,'0')).join('-');
+ a=a.filter(x=>/^https:\/\//.test(x.url)&&(!x.until||x.until>=t));if(!a.length)return;
+ const li=k=>a.map(x=>`<li><a href="${esc(x.url)}"${k}>${esc(x.text)}</a> <small>As of ${esc(day(x.date))}</small></li>`).join('');
+ run.innerHTML=`<ul>${li('')}</ul><ul aria-hidden="true">${li(' tabindex="-1"')}</ul>`;n.hidden=false;pace();document.fonts?.ready.then(pace)}).catch(()=>{});
+view.addEventListener('focusout',()=>{view.scrollLeft=0});
+ps.onclick=()=>{const p=n.classList.toggle('off');ps.setAttribute('aria-pressed',p);ps.textContent=p?'Play':'Pause'};
+al.onclick=()=>{const p=n.classList.toggle('all');al.setAttribute('aria-expanded',p);al.textContent=p?'Show less':'Show all';view.scrollLeft=0}
+}</script>
+<style>
 header{background:var(--sky);padding-top:clamp(20px,3vw,36px);border-bottom:14px solid var(--road)}
 .top{display:flex;flex-wrap:wrap;gap:14px 32px;align-items:end;justify-content:space-between}
 h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:800;margin:0 0 6px;text-wrap:balance}
