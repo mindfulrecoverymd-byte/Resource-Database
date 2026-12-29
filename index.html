@@ -177,7 +177,7 @@ header.out{padding-bottom:24px}#outside{padding-block:26px 110px}#outside[hidden
 #ocount{margin:14px auto 0!important;color:var(--soft)}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:0 36px;margin-top:10px}
 .lines{margin:0;display:grid;gap:8px}.lines dt{font-size:15px;color:var(--soft)}.lines dd{margin:0}.lines .ph{font-size:18px}
 </style>
-<nav class="w filters" aria-label="Filters"><div class="find" id="find"><label for="q">Search listings by name or word</label><input id="q" type="search" placeholder="Such as Paul’s Place or 21218" autocomplete="off"></div><div class="bar" style="margin:0"><button class="chip" id="near" aria-pressed="false">Near 21206</button><button class="chip" id="today" aria-pressed="false">Open today</button><button class="chip" id="walk" aria-pressed="false">Walk-in</button><button class="chip" id="rent" aria-pressed="false">Rent help</button><button class="chip" id="hasform" aria-pressed="false">Has a form</button><button class="chip" id="fresh" aria-pressed="false">New or changed</button><button class="chip" id="reset">Clear filters</button></div></nav>
+<nav class="w filters" aria-label="Filters"><div class="find" id="find"><label for="q">Search listings by name or word</label><input id="q" type="search" placeholder="Such as Paul’s Place or 21218" autocomplete="off"></div><div class="bar" style="margin:0"><button class="chip" id="near" aria-pressed="false">Near 21206</button><button class="chip" id="today" aria-pressed="false">Open today</button><button class="chip" id="walk" aria-pressed="false">Walk-in</button><button class="chip" id="rent" aria-pressed="false">Rent help</button><button class="chip" id="fresh" aria-pressed="false">New or changed</button><button class="chip" id="reset">Clear filters</button></div></nav>
 <section class="drv" id="drives-section"><div class="w"><div class="dh"><h2>Events near Baltimore</h2><div class="bar" style="margin:0" role="group" aria-label="Type of event"><button class="chip" id="k-get" aria-pressed="true">Giveaways and help</button><button class="chip" id="k-social" aria-pressed="false">Social events</button><button class="chip" id="k-give" aria-pressed="false">Donate or volunteer</button></div></div>
 <div id="drives"></div><button class="chip" id="more" hidden></button></div></section>
 <style>
@@ -221,12 +221,12 @@ const GROUPS=[['Basic needs','food clothing utilities furniture phones transport
 {const pal=['#57263f', '#9a4a7c', '#54305a', '#7d3f55', '#7a5490', '#434d56', '#a34860'];GROUPS.forEach(([,ks],gi)=>ks.forEach((k,i)=>{const c=CATS.find(c=>c[0]===k);if(c)c[2]=pal[(i+gi*2)%pal.length]}))}
 const rest=CATS.map(c=>c[0]).filter(k=>!GROUPS.some(g=>g[1].includes(k)));if(rest.length)GROUPS.push(['More',rest]);
 const label=Object.fromEntries(CATS.map(c=>[c[0],c[1]]));
-let R=[],D=[],L=[],O=[],S={view:'in',ck:'',oq:'',os:'',on:60,oc:'',ok:'',reg:'',all:false,kind:'get',okind:'get',oall:false,q:'',cat:'',near:false,today:false,walk:false,rent:false,fresh:false,hasform:false,picked:[]};
+let R=[],D=[],L=[],O=[],S={view:'in',ck:'',oq:'',os:'',on:60,oc:'',ok:'',reg:'',all:false,kind:'get',okind:'get',oall:false,q:'',cat:'',near:false,today:false,walk:false,rent:false,fresh:false,picked:[]};
 const fd=d=>{const[y,m,x]=String(d).split('-').map(Number);return new Date(y,m-1,x).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})};
 const recent=d=>{if(!d)return false;const[y,m,x]=d.split('-').map(Number);return Date.now()-new Date(y,m-1,x)<31*864e5};
 const status=r=>recent(r.added)?'New':recent(r.updated)?'Changed':'';
 const text=r=>[r.name,r.addr,r.phone,r.services,r.who,r.bring,r.note,ACC[r.access],r.rent?'rent rental assistance eviction':'',...(r.more||[]).filter(m=>/^Form: /.test(m[0])).map(m=>m[0]+' application'),...r.cats.map(c=>label[c])].join(' ').toLowerCase();
-const pass=(r,cat=S.cat)=>(!cat||r.cats.includes(cat))&&(!S.near||r.near)&&(!S.today||r.days.includes(new Date().getDay()))&&(!S.walk||r.access==='walk')&&(!S.rent||r.rent)&&(!S.fresh||status(r))&&(!S.hasform||(r.more||[]).some(m=>/^Form: /.test(m[0])))&&S.q.toLowerCase().split(/\s+/).every(w=>text(r).includes(w));
+const pass=(r,cat=S.cat)=>(!cat||r.cats.includes(cat))&&(!S.near||r.near)&&(!S.today||r.days.includes(new Date().getDay()))&&(!S.walk||r.access==='walk')&&(!S.rent||r.rent)&&(!S.fresh||status(r))&&S.q.toLowerCase().split(/\s+/).every(w=>text(r).includes(w));
 const day0=t=>new Date(t.getFullYear(),t.getMonth(),t.getDate()),pd=s=>{const[y,m,x]=s.split('-').map(Number);return new Date(y,m-1,x)};
 const iso=t=>`${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,'0')}-${String(t.getDate()).padStart(2,'0')}`;
 const next=d=>{const now=new Date(),over=t=>{if(+t>+day0(now))return false;if(+t<+day0(now))return true;const[h,m]=(d.until||'23:59').split(':').map(Number);return now.getHours()*60+now.getMinutes()>=h*60+m};
@@ -289,7 +289,7 @@ const place=()=>{if(S.view==='ceu')return['Showing:','For therapists'];if(S.view
 const newsArea=()=>S.view==='ceu'?'pro':S.view==='out'?S.reg==='us'?'us':S.os||(S.oc?ofS(S.oc):''):'Maryland';
 const drawLoc=()=>{const[a,b]=place(),h=`<span>${a}</span> ${e(b)}`;if($('loch').innerHTML!==h)$('loch').innerHTML=h;$('locb').hidden=S.view==='ceu'};
 // once someone picks or types something, the results move above the houses; with nothing picked, the houses come first
-const picked=()=>S.view==='in'?!!(S.cat||S.q||S.near||S.today||S.walk||S.rent||S.fresh||S.hasform):!!(S.ok||S.oc||S.os||S.oq||S.reg);
+const picked=()=>S.view==='in'?!!(S.cat||S.q||S.near||S.today||S.walk||S.rent||S.fresh):!!(S.ok||S.oc||S.os||S.oq||S.reg);
 const home=$('street').parentNode,events=$('drives-section'),main=$('listings');
 const arrange=()=>{if(S.view==='in'){const up=picked();if(up&&$('street').parentNode===home){$('low').append($('street'));$('low').after(events)}else if(!up&&$('street').parentNode!==home){home.append($('street'));main.before(events)}$('low').hidden=!up;$('lback').hidden=!up;document.querySelector('header').classList.toggle('out',up)}
  if(S.view==='out'){const up=picked(),b=$('obrowse'),v=$('oev');if(up&&b.nextElementSibling===v){$('omore').after(b);b.after(v)}else if(!up&&b.previousElementSibling===$('omore')){$('ojump').after(b);b.after(v)}$('outside').classList.toggle('up',up);$('obh').textContent=up?'Look at another type of help':'Not sure what you need?';$('ojump').hidden=up;$('oback').hidden=!up}};
@@ -299,10 +299,10 @@ function draw(){
  const rk=r=>['carepoint','mla','carepoint-cru'].includes(r.id)?-2:r.id==='mindful-recovery'?-1:r.access==='walk'?0:r.access==='same'?1:2,out=R.filter(r=>pass(r));if(['mental','substance','legal','crisis'].includes(S.cat))out.sort((a,b)=>rk(a)-rk(b)||(rk(a)===1?b.near-a.near:0));
  const hs=([k,n,c,h])=>`<button class="house" id="cat-${k}" data-cat="${k}" aria-pressed="${S.cat===k}" style="--c:${c};--h:${h}px"><b>${n}</b><small>${(c=>c+(c===1?' listing':' listings'))(R.filter(r=>pass(r,k)).length)}</small><span class="win"><i></i><i></i></span><span class="door"></span><span class="stoop"></span></button>`;
  $('street').innerHTML=GROUPS.map(([t,ks],i)=>`<h2 class="gh" id="g${i}">${t}</h2><div class="street" role="group" aria-labelledby="g${i}">${ks.map(k=>hs(CATS.find(c=>c[0]===k))).join('')}</div>`).join('');
- for(const k of['near','today','walk','rent','fresh','hasform'])$(k).setAttribute('aria-pressed',!!S[k]);
+ for(const k of['near','today','walk','rent','fresh'])$(k).setAttribute('aria-pressed',!!S[k]);
  const la=live().filter(dpass),lv=la.filter(d=>d.kind===S.kind);$('drives').innerHTML=(S.all?lv:lv.slice(0,4)).map(ev).join('')||'<p>Nothing here right now. Try the other buttons, clear a filter, or call 211.</p>';
  $('more').hidden=lv.length<5;$('more').textContent=S.all?'Show fewer':`Show all ${lv.length}`;
- $('drives-section').hidden=S.walk||S.rent||S.hasform||!!S.cat&&!la.length;
+ $('drives-section').hidden=S.walk||S.rent||!!S.cat&&!la.length;
  for(const k of['get','social','give'])$('k-'+k).setAttribute('aria-pressed',S.kind===k);
  $('safe').hidden=S.cat!=='dv';if(S.cat==='dv')out.sort((a,b)=>dvr(a)-dvr(b));if(S.cat==='group')out.sort((a,b)=>/^(gt-|su-nami)/.test(b.id)-/^(gt-|su-nami)/.test(a.id));if(S.cat==='homeless')out.sort((a,b)=>hlr(a)-hlr(b));
  $('lh').textContent=S.cat?label[S.cat]:'All listings';$('todrives').hidden=!S.cat||$('drives-section').hidden;
@@ -322,8 +322,8 @@ $('locb').onclick=()=>{if(S.view==='out')go('oh','os');else{document.querySelect
 $('todrives').onclick=()=>go('drives-section');
 $('top').onclick=()=>{document.body.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});$(S.view!=='in'||picked()?'v-'+S.view:'cat-food').focus({preventScroll:true})};
 addEventListener('scroll',()=>{$('top').hidden=scrollY<500},{passive:true});
-for(const k of['near','today','walk','rent','fresh','hasform'])$(k).onclick=()=>hold(()=>{S[k]=!S[k];draw()});
-$('reset').onclick=()=>hold(()=>{Object.assign(S,{q:'',cat:'',near:false,today:false,walk:false,rent:false,fresh:false,hasform:false});$('q').value='';draw()});
+for(const k of['near','today','walk','rent','fresh'])$(k).onclick=()=>hold(()=>{S[k]=!S[k];draw()});
+$('reset').onclick=()=>hold(()=>{Object.assign(S,{q:'',cat:'',near:false,today:false,walk:false,rent:false,fresh:false});$('q').value='';draw()});
 $('lback').onclick=()=>{S.cat='';draw();picked()?go('low','lowh'):go('street','cat-food')};
 $('q').oninput=v=>hold(()=>{S.q=v.target.value.trim();draw()});
 $('more').onclick=()=>{S.all=!S.all;draw()};
@@ -505,7 +505,7 @@ $('askf').onsubmit=v=>{v.preventDefault();const q=$('aq').value.trim();if(!q){$(
 $('askx').onclick=v=>{const b=v.target.closest('button');if(b&&R.length){$('aq').value=b.textContent;answer(b.textContent)}};
 $('ans').addEventListener('click',v=>{const p=v.target.closest('.pick'),b=v.target.closest('[data-all]');if(p)$('list').onclick(v);if(!b)return;const k=b.dataset.all,w=asked.where;
  if(w.cs||w.st){Object.assign(S,{view:'out',on:60,oq:k==='rent'?'rent':'',os:w.st||ofS(w.cs[0]),oc:w.cs?.length===1?w.cs[0]:'',ok:k==='rent'?'':k,reg:''});$('oq').value=S.oq;fillC();$('ok').value=S.ok;draw();go('olh','olh')}
- else{Object.assign(S,{view:'in',q:'',cat:k==='rent'?'':k,near:false,today:false,walk:false,rent:k==='rent',fresh:false,hasform:false});$('q').value='';draw();go('listings','lh')}});
+ else{Object.assign(S,{view:'in',q:'',cat:k==='rent'?'':k,near:false,today:false,walk:false,rent:k==='rent',fresh:false});$('q').value='';draw();go('listings','lh')}});
 $('aq').value='';
 const h=window.claude?.hot;h?.snapshot?.(()=>S);h?.ready?h.ready(start):start(h?.data??{});
 </script></body></html>
