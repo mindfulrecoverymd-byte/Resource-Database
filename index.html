@@ -45,20 +45,19 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}
 <script>{/* Running headline, from news.json and news-states.json. Each item hides itself after its "until" date. */
 const n=document.getElementById('news'),run=document.getElementById('nrun'),view=document.getElementById('nview'),ps=document.getElementById('npause'),al=document.getElementById('nall');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),day=s=>new Date(s+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric'});
-const pace=()=>{const w=run.firstChild?.offsetWidth;if(w)run.style.setProperty('--t',Math.round(w/55)+'s')};
+const pace=()=>{for(const u of run.children)u.style.minWidth=view.clientWidth+'px';const w=run.firstChild?.offsetWidth;if(w)run.style.setProperty('--t',Math.round(w/55)+'s')};
 let all=[],last='';
 const get=f=>fetch(f,{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
 // news.json is Maryland unless an item says otherwise ("us" is national). news-states.json covers the other areas.
-// Pick a state to see its news and national news. Otherwise Maryland comes first.
-window.newsFor=s=>{const own=s?all.filter(x=>x.state===s):[],a=own.length?[...own,...all.filter(x=>x.state==='us')]:[...all.filter(x=>x.state==='Maryland'),...all.filter(x=>x.state!=='Maryland')],key=a.map(x=>x.text).join();
- if(!a.length||key===last)return;last=key;const name=x=>x==='us'?'National':x;
- document.getElementById('nh').textContent=own.length?`${name(s)} news`:'Resource news';
+// The bar shows only the area being searched, plus national news. "" means any state, so it shows every area.
+window.newsFor=s=>{const a=all.filter(x=>!s||x.state===s||x.state==='us'),key=s+a.map(x=>x.text).join();if(key===last)return;last=key;n.hidden=!a.length;if(!a.length)return;const name=x=>x==='us'?'National':x;
+ document.getElementById('nh').textContent=s?`${name(s)} news`:'Resource news';
  const li=k=>a.map(x=>`<li><a href="${esc(x.url)}"${k}><b>${esc(name(x.state))}:</b> ${esc(x.text)}</a> <small>As of ${esc(day(x.date))}</small></li>`).join('');
- run.innerHTML=`<ul>${li('')}</ul><ul aria-hidden="true">${li(' tabindex="-1"')}</ul>`;n.hidden=false;pace()};
+ run.innerHTML=`<ul>${li('')}</ul><ul aria-hidden="true">${li(' tabindex="-1"')}</ul>`;pace()};
 Promise.all(['news.json','news-states.json'].map(get)).then(l=>{
  const d=new Date(),t=[d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,'0')).join('-');
  all=l.flat().filter(x=>/^https:\/\//.test(x.url)&&(!x.until||x.until>=t)).map(x=>({...x,state:x.state||'Maryland'}));
- newsFor(typeof S==='object'&&S.view==='out'?S.os:'');document.fonts?.ready.then(pace)}).catch(()=>{});
+ newsFor(typeof newsArea==='function'?newsArea():'Maryland');document.fonts?.ready.then(pace)}).catch(()=>{});
 view.addEventListener('focusout',()=>{view.scrollLeft=0});
 ps.onclick=()=>{const p=n.classList.toggle('off');ps.setAttribute('aria-pressed',p);ps.textContent=p?'Play':'Pause'};
 al.onclick=()=>{const p=n.classList.toggle('all');al.setAttribute('aria-expanded',p);al.textContent=p?'Show less':'Show all';view.scrollLeft=0}
@@ -276,6 +275,7 @@ const DV=['house-ruth','dv-turnaround','dv-fcc','dv-hotline','dv-order','dv-comm
 // the bar at the top that says which place the listings are for
 const place=()=>{if(S.view==='ceu')return['Showing:','For therapists'];if(S.view==='in')return['Searching in:',S.near?'Close to 21206 in Baltimore':'Baltimore City and nearby Baltimore County'];if(S.reg==='us')return['Searching in:','National lines'];
  const st=S.oc?ofS(S.oc):S.os,n=S.oc?(st==='DC'?'Washington, DC':short(S.oc)+', '+st):st?SN(st):'';return['Searching in:',n?n+(S.reg==='md'?' (statewide only)':''):'All 5 states and DC, plus national lines']};
+const newsArea=()=>S.view==='out'?S.reg==='us'?'us':S.os||(S.oc?ofS(S.oc):''):'Maryland';
 const drawLoc=()=>{const[a,b]=place(),h=`<span>${a}</span> ${e(b)}`;if($('loch').innerHTML!==h)$('loch').innerHTML=h;$('locb').hidden=S.view==='ceu'};
 // once someone picks or types something, the results move above the houses; with nothing picked, the houses come first
 const picked=()=>S.view==='in'?!!(S.cat||S.q||S.near||S.today||S.walk||S.rent||S.fresh||S.hasform):!!(S.ok||S.oc||S.os||S.oq||S.reg);
@@ -296,13 +296,13 @@ function draw(){
  $('safe').hidden=S.cat!=='dv';if(S.cat==='dv')out.sort((a,b)=>dvr(a)-dvr(b));if(S.cat==='group')out.sort((a,b)=>/^(gt-|su-nami)/.test(b.id)-/^(gt-|su-nami)/.test(a.id));if(S.cat==='homeless')out.sort((a,b)=>hlr(a)-hlr(b));
  $('lh').textContent=S.cat?label[S.cat]:'All listings';$('todrives').hidden=!S.cat||$('drives-section').hidden;
  $('count').textContent=`Showing ${out.length} of ${R.length} listings`+(S.today?'. Listings without set days are hidden.':'');
- $('list').innerHTML=out.map(card).join('')||`<p>${S.fresh?'Nothing new or changed in the past 31 days.':'No listings match. Clear a filter, try the search for other states at the top, or call 211.'}</p>`;tray();drawOut();show();arrange();window.newsFor?.(S.view==='out'?S.os:'')}
+ $('list').innerHTML=out.map(card).join('')||`<p>${S.fresh?'Nothing new or changed in the past 31 days.':'No listings match. Clear a filter, try the search for other states at the top, or call 211.'}</p>`;tray();drawOut();show();arrange();window.newsFor?.(newsArea())}
 function tray(){for(const b of document.querySelectorAll('.pick')){const on=S.picked.includes(b.dataset.id);b.setAttribute('aria-pressed',on);b.textContent=on?'On referral list':'Add to referral list'}const n=S.picked.length;$('tray').hidden=!n;$('n').textContent=`${n} on referral list`;$('copy').textContent='Copy referral list';$('manual').hidden=true;$('top').style.bottom=(n?$('tray').offsetHeight:0)+16+'px'}
 const keep=hold;
 $('street').onclick=v=>{const b=v.target.closest('[data-cat]');if(b)keep(()=>{S.cat=S.cat===b.dataset.cat?'':b.dataset.cat;draw()});if(b&&S.cat)go('listings','lh')};
 const go=(to,f)=>{$(to).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});$(f)?.focus({preventScroll:true})};
 for(const k of['in','out','ceu'])$('v-'+k).onclick=()=>{S.view=k;draw();scrollTo(0,0)};
-const again=()=>hold(()=>{S.on=60;drawOut();arrange();window.newsFor?.(S.os||(S.oc?ofS(S.oc):''))});$('oq').oninput=v=>{S.oq=v.target.value.trim();again()};$('ok').onchange=v=>{S.ok=v.target.value;again()};$('oc').onchange=v=>{S.oc=v.target.value;again()};$('os').onchange=v=>{S.os=v.target.value;S.oc='';fillC();again()};$('omore').onclick=()=>{S.on+=60;drawOut()};
+const again=()=>hold(()=>{S.on=60;drawOut();arrange();window.newsFor?.(newsArea())});$('oq').oninput=v=>{S.oq=v.target.value.trim();again()};$('ok').onchange=v=>{S.ok=v.target.value;again()};$('oc').onchange=v=>{S.oc=v.target.value;again()};$('os').onchange=v=>{S.os=v.target.value;S.oc='';fillC();again()};$('omore').onclick=()=>{S.on+=60;drawOut()};
 for(const k of['all','county','md','us'])$('r-'+k).onclick=()=>{S.reg=k==='all'?'':k;again()};
 $('ostreet').onclick=v=>{const b=v.target.closest('[data-ocat]');if(!b)return;keep(()=>{S.ok=S.ok===b.dataset.ocat?'':b.dataset.ocat;$('ok').value=S.ok;again()});if(S.ok)go('olh','olh')};
 $('ojump').onclick=()=>go('olh','olh');
