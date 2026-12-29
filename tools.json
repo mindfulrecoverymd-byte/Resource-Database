@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24",
+ "checked": "2026-12-29",
  "items": [
   {
    "topics": [
@@ -785,6 +785,65 @@
    "text": "Handouts and modules.",
    "cost": "Free",
    "url": "https://cci.health.wa.gov.au/Resources/For-Clinicians/Self-Esteem"
+  },
+  {
+   "topics": [
+    "dbt"
+   ],
+   "kind": "Worksheets",
+   "name": "DBT worksheet set",
+   "by": "Choosing Therapy",
+   "text": "Printable sheets for chain analysis, wise mind, DEAR MAN, PLEASE, distress tolerance and more.",
+   "cost": "Free",
+   "url": "https://www.choosingtherapy.com/therapy-worksheets/dbt/"
+  },
+  {
+   "topics": [
+    "ptsd"
+   ],
+   "kind": "Training",
+   "name": "Written Exposure Therapy for PTSD",
+   "by": "National Center for PTSD",
+   "text": "A 3-hour advanced class built on the treatment manual, with continuing education credit.",
+   "cost": "Free",
+   "url": "https://www.ptsd.va.gov/professional/continuing_ed/WET_Manual.asp"
+  },
+  {
+   "topics": [
+    "ptsd"
+   ],
+   "kind": "Guideline",
+   "name": "PTSD guideline, pocket card and client handouts",
+   "by": "VA and Department of Defense, 2023",
+   "text": "Full guideline, a quick guide, a pocket card, and sheets for clients and families.",
+   "cost": "Free",
+   "url": "https://www.healthquality.va.gov/guidelines/mh/ptsd/"
+  },
+  {
+   "topics": [
+    "ocd"
+   ],
+   "kind": "Training",
+   "name": "OCD Training Institute",
+   "by": "International OCD Foundation",
+   "text": "Multi-day training in exposure and response prevention, small consultation groups and recorded classes.",
+   "cost": "Check each item. OCD Basics is free",
+   "url": "https://iocdf.org/professionals/training-institute/"
+  },
+  {
+   "topics": [
+    "anxiety",
+    "depression",
+    "ocd",
+    "ptsd",
+    "grief"
+   ],
+   "kind": "Training",
+   "name": "Webinars for professionals",
+   "by": "Anxiety and Depression Association of America",
+   "text": "Live and recorded talks. Not all give credit, so ask if the hours count for your Maryland board.",
+   "cost": "Check each item. Some are free for members",
+   "url": "https://adaa.org/professionals/education/webinars"
   }
  ]
 }

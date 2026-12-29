@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23",
+ "checked": "2026-12-29",
  "items": [
   {
    "title": "The Power of Language: queer theory and cultural humility",
@@ -650,7 +650,7 @@
    "date": "2027-01-13",
    "end": "2027-01-13",
    "time": "9am–noon",
-   "note": "Listed as 4 credits for 3 hours, so ask how many you will get. Ask if the class is interactive, which Category I needs.",
+   "note": "Listed as 4 credits for 3 hours, so ask how many you will get. Ask if the class is interactive, which Category I needs. The page shows approval dates that ended May 6, 2026, so ask if the approval was renewed.",
    "sponsor": "University of Pittsburgh School of Social Work",
    "cats": [
     "c1"
@@ -668,7 +668,7 @@
    "date": "2027-02-10",
    "end": "2027-02-10",
    "time": "9am–1pm",
-   "note": "Ask if the class is interactive, which Category I needs.",
+   "note": "Ask if the class is interactive, which Category I needs. The page shows approval dates that ended May 6, 2026, so ask if the approval was renewed.",
    "sponsor": "University of Pittsburgh School of Social Work",
    "cats": [
     "c1"
@@ -686,7 +686,7 @@
    "date": "2027-03-10",
    "end": "2027-03-10",
    "time": "9am–1pm",
-   "note": "Ask if the class is interactive, which Category I needs.",
+   "note": "Ask if the class is interactive, which Category I needs. The page shows approval dates that ended May 6, 2026, so ask if the approval was renewed.",
    "sponsor": "University of Pittsburgh School of Social Work",
    "cats": [
     "c1"
@@ -704,7 +704,7 @@
    "date": "2027-04-21",
    "end": "2027-04-21",
    "time": "9am–1pm",
-   "note": "Ask if the class is interactive, which Category I needs.",
+   "note": "Ask if the class is interactive, which Category I needs. The page shows approval dates that ended May 6, 2026, so ask if the approval was renewed.",
    "sponsor": "University of Pittsburgh School of Social Work",
    "cats": [
     "c1"
@@ -715,6 +715,109 @@
    "basis": "Approved by the national social work board association (ASWB ACE)",
    "free": false,
    "dbt": true
+  },
+  {
+   "title": "Treating OCD with Exposure and Response Prevention",
+   "sponsor": "CE You!",
+   "cats": [
+    "c1"
+   ],
+   "hours": "3",
+   "cost": "Price on the sign-up page",
+   "url": "https://ceyou.org/live-webinars/",
+   "date": "2027-01-10",
+   "end": "2027-01-10",
+   "time": "",
+   "format": "Live online",
+   "note": "Check the time on the class page.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Integrated Grief Framework",
+   "sponsor": "CE You!",
+   "cats": [
+    "c1"
+   ],
+   "hours": "2",
+   "cost": "Price on the sign-up page",
+   "url": "https://ceyou.org/live-webinars/",
+   "date": "2027-01-27",
+   "end": "2027-01-27",
+   "time": "",
+   "format": "Live online",
+   "note": "Check the time on the class page.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Overview of EMDR",
+   "sponsor": "CE You!",
+   "cats": [
+    "c1"
+   ],
+   "hours": "3",
+   "cost": "Price on the sign-up page",
+   "url": "https://ceyou.org/live-webinars/",
+   "date": "2027-02-05",
+   "end": "2027-02-05",
+   "time": "",
+   "format": "Live online",
+   "note": "An overview only. It does not replace EMDR basic training. Check the time on the class page.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Guiding Clients Through Grief and Loss",
+   "sponsor": "CE You!",
+   "cats": [
+    "c1"
+   ],
+   "hours": "6",
+   "cost": "Price on the sign-up page",
+   "url": "https://ceyou.org/live-webinars/",
+   "date": "2027-02-09",
+   "end": "2027-02-09",
+   "time": "",
+   "format": "Live online",
+   "note": "Check the time on the class page. Also set for May 18.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Four Modules of DBT, 12-week series",
+   "sponsor": "CE You!",
+   "cats": [
+    "c1"
+   ],
+   "hours": "12",
+   "cost": "Price on the sign-up page",
+   "url": "https://ceyou.org/live-webinars/",
+   "date": "2027-03-19",
+   "end": "2027-06-18",
+   "time": "Fridays, 8:30–9:30am",
+   "format": "Live online",
+   "note": "Meets once a week. Check the class dates on the sign-up page.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false,
+   "dbt": true
+  },
+  {
+   "title": "Guiding Clients Through Grief and Loss",
+   "sponsor": "CE You!",
+   "cats": [
+    "c1"
+   ],
+   "hours": "6",
+   "cost": "Price on the sign-up page",
+   "url": "https://ceyou.org/live-webinars/",
+   "date": "2027-05-18",
+   "end": "2027-05-18",
+   "time": "",
+   "format": "Live online",
+   "note": "Check the time on the class page.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
   }
  ]
 }
