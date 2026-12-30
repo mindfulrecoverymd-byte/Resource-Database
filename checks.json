@@ -1,0 +1,192 @@
+{
+ "https://danieljregan.com/resources": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": "Not found on the page: York Street Project, Mercy Center, Samaritan Inn, Fulfill People's Pantry, Catholic Charities Warren. Page seems to differ: Elijah's Promise address (211 Livingston Ave), St. Joseph phone (908-352-2989), nourish.NJ phone. Call to confirm."
+ },
+ "https://www.frostburg.edu/student-engagement/student-life/service/paws-pantry/state-wide-md-food-resources.php": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": ""
+ },
+ "https://milfordadvocacyforthehomeless.org/wp-content/uploads/2026/09/MAH-Delaware-Shelter-Referral-Directory-2026-1.pdf": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": "Pantry hours for Casa San Francisco and Home of the Brave, and Home of the Brave's 302-424-1681 number, were not seen."
+ },
+ "https://img1.wsimg.com/blobby/go/2fa8cb01-88d1-408d-b7aa-bebe4f2968c6/SVDP%20Council%20Resource%20Guide%202.10.26-cb937db.pdf": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": "Not seen on the page: a Richmond Behavioral Health crisis number, and hours for Eastern Henrico FISH."
+ },
+ "https://health.maryland.gov/bha/Documents/BHA%20Maryland%20Funded%20WRCs.pdf": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": "The list is from Feb 2023, so listings still need a call to confirm."
+ },
+ "https://vadoc.virginia.gov/media/4ginbrqe/vadoc-resource-directory-4.pdf": {
+  "date": "2026-12-29",
+  "result": "changed",
+  "note": "Added meal times for Epworth and Market Street. The page gives phones only, so street addresses and office hours were not checked."
+ },
+ "https://search.211md.org/search?query=BH-1800.8500-150&query_label=&query_type=taxonomy": {
+  "date": "2026-12-29",
+  "result": "changed",
+  "note": "Opened the same 211 list under its labeled link, first 25 of 44 results. Grassroots shelter phone corrected from its own site."
+ },
+ "https://www.ccps.org/uploaded/Student_Services/Community_Resource_Guide_25-26_P_D_Copy.pdf": {
+  "date": "2026-12-29",
+  "result": "changed",
+  "note": "Alcohol and Drug Recovery Center: page gives 410-996-5550. Noted on the listing."
+ },
+ "https://www.roanokeva.gov/3158/Community-Resource-List": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": "Page was last revised Aug 2020. Not found: RAM House main phone, addresses for the Rescue Mission, Bradley Free Clinic and New Horizons."
+ },
+ "https://connect.alleghenycounty.us/wp-content/uploads/2026/01/Allegheny-County-CoC-Drop-In-and-Engagement-Centers-03-26-2026.pdf": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": "Table text was jumbled, so some shelter phones and hours could not be matched for certain. Not found: hours for 412 Youth Zone and Veteran's Place."
+ },
+ "https://health.maryland.gov/bha/Documents/Md%20Behavioral%20Health%20Walk-in,%20Urgent%20Care%20Resources.pdf": {
+  "date": "2026-12-29",
+  "result": "not loaded",
+  "note": ""
+ },
+ "https://alexandriava.gov/sites/default/files/2025-12/Resource%20List%202025%20V2%20%20(1)_0.pdf": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": "Not found: Hunger Free Alexandria, Community Services Board. Office of Housing could not be matched: page text was jumbled. A 2026 list is also posted."
+ },
+ "https://www.dauphincounty.gov/docs/default-source/human-services/2026-2027-where-to-go-when-you-need-help-qa-6_24_26.pdf?sfvrsn=ad40cd_1": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": ""
+ },
+ "https://dbh.dc.gov/page/dbh-telephone-directory": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": "Phones match. Addresses and hours for CPEP and the ARC are not on this page."
+ },
+ "https://www.garrettcountymd.org/": {
+  "date": "2026-12-29",
+  "result": "not loaded",
+  "note": "Page opened blank."
+ },
+ "https://www.foodhelpline.org/directory/locations/rosedale_7": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": "Opened under foodhelpline.org/locations/rosedale_7. AfriThrive and Church of the Harbor were found on the site's Essex page."
+ },
+ "https://www.bhsbaltimore.org/wp-content/uploads/2025/03/BHBS-Wellness-Resources-brochure_ENG-1.pdf": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": ""
+ },
+ "https://nj.gov/corrections/pdf/OPSS/FRARA/2026/Attachment%2010%20Newark_Community_Resource_Guide.pdf": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": ""
+ },
+ "https://recoverystarts.com/meetings/na/baltimore-maryland/": {
+  "date": "2026-12-29",
+  "result": "changed",
+  "note": "Added a Tuesday meeting at Bethesda UMC."
+ },
+ "https://www.umaryland.edu/recovery/community-resources/": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": ""
+ },
+ "https://opd.state.md.us/general-9": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": ""
+ },
+ "https://themacpastorate.org/food-pantries": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.freestatena.org": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": ""
+ },
+ "https://hruth.org/": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": ""
+ },
+ "https://mchb.hrsa.gov/national-maternal-mental-health-hotline": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": "The page does not say whether it is a crisis line."
+ },
+ "https://www.bhli.org/the-pcare-van.html": {
+  "date": "2026-12-29",
+  "result": "changed",
+  "note": "Added phone number."
+ },
+ "https://www.baltimorecity.gov/health/our-work/substance-use/naxolene-access-in-baltimore-city": {
+  "date": "2026-12-29",
+  "result": "not loaded",
+  "note": ""
+ },
+ "https://uwcm.org/csrap-baltcity/": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": "Still closed to new applications."
+ },
+ "https://search.211md.org/search/96973a74-403b-5181-b249-36ad857341b9": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": "Page gives only 410-738-2920 ext. 50118. The listing note already says so."
+ },
+ "https://bcg-prod.baltimorecountymd.gov/files/departments/aging/documents/bcda-2026-community-resource-guide.pdf": {
+  "date": "2026-12-29",
+  "result": "not loaded",
+  "note": ""
+ },
+ "https://search.marylandaccesspoint.211md.org/search/396cf415-3e73-5324-a0fb-57c106c14980": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": "Address matches. Page does not list the phone, hours or ID rule. Call to confirm."
+ },
+ "https://www.baltimorecountymd.gov/departments/health/freezing-weather": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": "Page does not list the 6pm to 9am hours or arrival times."
+ },
+ "https://search.211md.org/search/dfb6725b-e1d0-59a6-8cdf-99eea7763185": {
+  "date": "2026-12-29",
+  "result": "changed",
+  "note": "Page says a hospital psychiatric unit must refer. Phone corrected from CARF."
+ },
+ "https://www.baltimorecity.gov/moed/about/visit-a-job-center": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": ""
+ },
+ "https://streetreentry.org/re-entry-resources": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.baltimorecity.gov/health/our-work/aging-services/senior-centers": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": ""
+ },
+ "https://dors.maryland.gov/Brochures/WTC.pdf": {
+  "date": "2026-12-29",
+  "result": "ok",
+  "note": ""
+ },
+ "https://grassrootscrisis.org/?p=67": {
+  "date": "2026-12-29",
+  "result": "changed",
+  "note": "Now the source for the Grassroots crisis center and shelter listings."
+ }
+}
