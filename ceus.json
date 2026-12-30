@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "items": [
   {
    "title": "The Power of Language: queer theory and cultural humility",
@@ -81,7 +81,7 @@
    ],
    "hours": "3",
    "cost": "$75",
-   "url": "https://jcsbalt.org/professional-development/",
+   "url": "https://jcsbalt.org/event/couples-infidelity/",
    "date": "2027-01-20",
    "end": "2027-01-20",
    "time": "noon–3:15pm",
@@ -152,7 +152,7 @@
    ],
    "hours": "1.5",
    "cost": "$37.50",
-   "url": "https://jcsbalt.org/professional-development/",
+   "url": "https://jcsbalt.org/event/cultural-humility-orthodox-clients/",
    "date": "2027-02-17",
    "end": "2027-02-17",
    "time": "noon–1:30pm",
@@ -169,7 +169,7 @@
    ],
    "hours": "1",
    "cost": "$25",
-   "url": "https://jcsbalt.org/professional-development/",
+   "url": "https://jcsbalt.org/event/journal-club-living-with-loss-clinical-application-of-act-in-grief-treatment/",
    "date": "2027-02-24",
    "end": "2027-02-24",
    "time": "noon–1pm",
@@ -204,7 +204,7 @@
    ],
    "hours": "1.5",
    "cost": "$37.50",
-   "url": "https://jcsbalt.org/professional-development/",
+   "url": "https://jcsbalt.org/event/couples-counselor-toolbox/",
    "date": "2027-03-17",
    "end": "2027-03-17",
    "time": "noon–1:30pm",
@@ -312,7 +312,7 @@
    ],
    "hours": "3",
    "cost": "Price on the sign-up page",
-   "url": "https://ceyou.org/live-webinars/",
+   "url": "https://ceyou.org/events/implicit-bias-interrupted-how-to-reveal-confront-and-get-unconscious-biases-out-of-your-way-wednesday-4-14-27-live-webinar/",
    "date": "2027-04-14",
    "end": "2027-04-14",
    "time": "",
@@ -367,7 +367,7 @@
    ],
    "hours": "3",
    "cost": "Price on the sign-up page",
-   "url": "https://ceyou.org/live-webinars/",
+   "url": "https://ceyou.org/events/bridges-over-barriers-exploring-ableism-and-social-justice-with-ethics-based-perspectives-thursday-5-13-27-live-webinar/",
    "date": "2027-05-13",
    "end": "2027-05-13",
    "time": "",
@@ -650,13 +650,13 @@
    "date": "2027-01-13",
    "end": "2027-01-13",
    "time": "9am–noon",
-   "note": "Listed as 4 credits for 3 hours, so ask how many you will get. Ask if the class is interactive, which Category I needs. The page shows approval dates that ended May 6, 2026, so ask if the approval was renewed.",
+   "note": "Listed as 4 credits for 3 hours, so ask how many you will get. The page describes class discussion. It still shows approval dates that ended May 6, 2026, so ask if the approval was renewed before you pay.",
    "sponsor": "University of Pittsburgh School of Social Work",
    "cats": [
     "c1"
    ],
    "cost": "$100",
-   "url": "https://www.socialwork.pitt.edu/current-ce-trainings",
+   "url": "https://www.socialwork.pitt.edu/professional-continuing-education/current-live-and-demand-ce-trainings",
    "format": "Live online by Zoom",
    "basis": "Approved by the national social work board association (ASWB ACE)",
    "free": false,
@@ -668,13 +668,13 @@
    "date": "2027-02-10",
    "end": "2027-02-10",
    "time": "9am–1pm",
-   "note": "Ask if the class is interactive, which Category I needs. The page shows approval dates that ended May 6, 2026, so ask if the approval was renewed.",
+   "note": "The page describes class discussion. It still shows approval dates that ended May 6, 2026, so ask if the approval was renewed before you pay.",
    "sponsor": "University of Pittsburgh School of Social Work",
    "cats": [
     "c1"
    ],
    "cost": "$100",
-   "url": "https://www.socialwork.pitt.edu/current-ce-trainings",
+   "url": "https://www.socialwork.pitt.edu/professional-continuing-education/current-live-and-demand-ce-trainings",
    "format": "Live online by Zoom",
    "basis": "Approved by the national social work board association (ASWB ACE)",
    "free": false,
@@ -686,13 +686,13 @@
    "date": "2027-03-10",
    "end": "2027-03-10",
    "time": "9am–1pm",
-   "note": "Ask if the class is interactive, which Category I needs. The page shows approval dates that ended May 6, 2026, so ask if the approval was renewed.",
+   "note": "The page describes class discussion. It still shows approval dates that ended May 6, 2026, so ask if the approval was renewed before you pay.",
    "sponsor": "University of Pittsburgh School of Social Work",
    "cats": [
     "c1"
    ],
    "cost": "$100",
-   "url": "https://www.socialwork.pitt.edu/current-ce-trainings",
+   "url": "https://www.socialwork.pitt.edu/professional-continuing-education/current-live-and-demand-ce-trainings",
    "format": "Live online by Zoom",
    "basis": "Approved by the national social work board association (ASWB ACE)",
    "free": false,
@@ -704,13 +704,13 @@
    "date": "2027-04-21",
    "end": "2027-04-21",
    "time": "9am–1pm",
-   "note": "Ask if the class is interactive, which Category I needs. The page shows approval dates that ended May 6, 2026, so ask if the approval was renewed.",
+   "note": "The page describes class discussion. It still shows approval dates that ended May 6, 2026, so ask if the approval was renewed before you pay.",
    "sponsor": "University of Pittsburgh School of Social Work",
    "cats": [
     "c1"
    ],
    "cost": "$100",
-   "url": "https://www.socialwork.pitt.edu/current-ce-trainings",
+   "url": "https://www.socialwork.pitt.edu/professional-continuing-education/current-live-and-demand-ce-trainings",
    "format": "Live online by Zoom",
    "basis": "Approved by the national social work board association (ASWB ACE)",
    "free": false,
@@ -741,7 +741,7 @@
    ],
    "hours": "2",
    "cost": "Price on the sign-up page",
-   "url": "https://ceyou.org/live-webinars/",
+   "url": "https://ceyou.org/events/the-integrated-grief-framework-a-multidimensional-approach-to-supporting-your-clients-wednesday-1-27-27-live-webinar/",
    "date": "2027-01-27",
    "end": "2027-01-27",
    "time": "",
@@ -816,6 +816,197 @@
    "time": "",
    "format": "Live online",
    "note": "Check the time on the class page.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Do the Right Thing: ethics and neurodiversity",
+   "sponsor": "CE You!",
+   "cats": [
+    "c1",
+    "eth"
+   ],
+   "hours": "Up to 6",
+   "cost": "Price on the sign-up page",
+   "url": "https://ceyou.org/live-webinars/",
+   "date": "2027-01-17",
+   "end": "2027-01-17",
+   "time": "Sunday. Check the time",
+   "format": "Live online",
+   "note": "Ask how many hours count as ethics. Ask if the class is interactive, which Category I needs.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Trauma and Addiction",
+   "sponsor": "CE You!",
+   "cats": [
+    "c1"
+   ],
+   "hours": "3",
+   "cost": "Price on the sign-up page",
+   "url": "https://ceyou.org/live-webinars/",
+   "date": "2027-01-27",
+   "end": "2027-01-27",
+   "time": "",
+   "format": "Live online",
+   "note": "Check the time on the class page. Ask if the class is interactive, which Category I needs.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Ethics, Racial Colorblindness and Trauma",
+   "sponsor": "CE You!",
+   "cats": [
+    "c1",
+    "eth",
+    "anti"
+   ],
+   "hours": "Up to 6",
+   "cost": "Price on the sign-up page",
+   "url": "https://ceyou.org/live-webinars/",
+   "date": "2027-01-31",
+   "end": "2027-01-31",
+   "time": "Sunday. Check the time",
+   "format": "Live online",
+   "note": "Ask how many hours count for each topic. Ask if the class is interactive, which Category I needs.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Great Therapists Don't Outgrow Supervision",
+   "sponsor": "CE You!",
+   "cats": [
+    "c1"
+   ],
+   "hours": "3",
+   "cost": "Price on the sign-up page",
+   "url": "https://ceyou.org/live-webinars/",
+   "date": "2027-02-08",
+   "end": "2027-02-08",
+   "time": "",
+   "format": "Live online",
+   "note": "About giving and receiving supervision. Ask if it counts as supervision hours. Check the time on the class page. Ask if the class is interactive, which Category I needs.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Social Work Month Conference: Maryland, DC and Virginia",
+   "sponsor": "NASW-Maryland Chapter",
+   "cats": [],
+   "hours": "Up to 20.5 in person, 17.5 online",
+   "cost": "Price on the sign-up page",
+   "url": "https://naswmd.socialworkers.org/Professional-Development/NASW-MD-Events",
+   "date": "2027-03-10",
+   "end": "2027-03-13",
+   "time": "Starts Wednesday 4:30pm, ends Saturday 12:15pm",
+   "format": "In person in Woodford, Virginia, or online",
+   "note": "The page does not show Maryland categories, so ask. Recorded talks stay open until May 31.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Decisions, Decisions: building an ethical roadmap",
+   "sponsor": "CE You!",
+   "cats": [
+    "c1",
+    "eth"
+   ],
+   "hours": "3",
+   "cost": "Price on the sign-up page",
+   "url": "https://ceyou.org/events/decisions-decisions-building-an-ethical-roadmap-when-choices-are-not-always-clear-monday-4-19-27-live-webinar/",
+   "date": "2027-04-19",
+   "end": "2027-04-19",
+   "time": "Evening. Check the time",
+   "format": "Live online",
+   "note": "Ask if the class is interactive, which Category I needs.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Ethics and Opioids",
+   "sponsor": "CE You!",
+   "cats": [
+    "c1",
+    "eth"
+   ],
+   "hours": "3",
+   "cost": "Price on the sign-up page",
+   "url": "https://ceyou.org/events/ethics-and-opioids-treating-substance-use-disorders-from-an-ethical-perspective-monday-5-3-27-live-webinar/",
+   "date": "2027-05-03",
+   "end": "2027-05-03",
+   "time": "",
+   "format": "Live online",
+   "note": "About treating substance use. Check the time on the class page. Ask if the class is interactive, which Category I needs.",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Clinical Supervision Forum",
+   "sponsor": "Telehealth Certification Institute",
+   "cats": [
+    "c1",
+    "sup"
+   ],
+   "hours": "1.5",
+   "cost": "Free",
+   "url": "https://www.telementalhealthtraining.com/clinical-supervision-forum",
+   "date": "2027-05-14",
+   "end": "2027-05-14",
+   "time": "1–2:30pm",
+   "format": "Live online",
+   "note": "Save the date. The topic is not set yet. The provider’s approval is listed through May 2, 2027, so ask if it was renewed. Ask before you count these as supervision hours.",
+   "basis": "Approved by the national social work board association (ASWB ACE #1609)",
+   "free": true
+  },
+  {
+   "title": "Calming the Overactive Brain",
+   "sponsor": "Elevate CE",
+   "cats": [
+    "c1"
+   ],
+   "hours": "3",
+   "cost": "$69",
+   "url": "https://www.elevatece.com/live-webinar/may-21-2027-8-40am-12pm-et-calming-the-overactive-brain-3-ce-hours",
+   "date": "2027-05-21",
+   "end": "2027-05-21",
+   "time": "8:40am–noon",
+   "format": "Live online",
+   "note": "",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Neurodivergent Clients: ADHD and Autism",
+   "sponsor": "Elevate CE",
+   "cats": [
+    "c1"
+   ],
+   "hours": "3",
+   "cost": "$69",
+   "url": "https://www.elevatece.com/live-webinar/may-21-2027-12-40pm-4pm-et-neurodivergent-clients-adhd-autism-3-ce-hour",
+   "date": "2027-05-21",
+   "end": "2027-05-21",
+   "time": "12:40–4pm",
+   "format": "Live online",
+   "note": "",
+   "basis": "On the board's sponsor list, Dec 18, 2026",
+   "free": false
+  },
+  {
+   "title": "Trauma Certification, 2 days",
+   "sponsor": "Elevate CE",
+   "cats": [
+    "c1"
+   ],
+   "hours": "12",
+   "cost": "$289",
+   "url": "https://www.elevatece.com/live-webinar/thurs-fri-june-24-25-2026-8-40am-4pm-et-trauma-certification-12-ce",
+   "date": "2027-06-24",
+   "end": "2027-06-25",
+   "time": "8:40am–4pm both days",
+   "format": "Live online",
+   "note": "",
    "basis": "On the board's sponsor list, Dec 18, 2026",
    "free": false
   }
