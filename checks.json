@@ -188,5 +188,200 @@
   "date": "2026-12-29",
   "result": "changed",
   "note": "Now the source for the Grassroots crisis center and shelter listings."
+ },
+ "https://www.legalclinic.org/wp-content/uploads/2025/08/Resources-for-Persons-Who-Experience-Homelessness-in-Washington-DC-.pdf": {
+  "date": "2026-12-30",
+  "result": "changed",
+  "note": "Not found on the page: DC SAFE, DC Rape Crisis Center. Its web copy and PDF differ on some hours and on the Virginia Williams address."
+ },
+ "https://baltimorebeat.com/community-resources/": {
+  "date": "2026-12-30",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.hocmc.org/services/montgomery-county-resources/": {
+  "date": "2026-12-30",
+  "result": "changed",
+  "note": "Page shows 301-949-1790 for Catholic Charities, Silver Spring in one spot. Our listing has 301-942-1790. Call to confirm."
+ },
+ "https://www.fairfaxcounty.gov/community-services-board/sites/community-services-board/files/assets/documents/pdf/community-resource-list.pdf": {
+  "date": "2026-12-30",
+  "result": "ok",
+  "note": "Dated Aug 2025. Not on it: street addresses for Food for Others, HealthWorks and Neighborhood Health."
+ },
+ "https://onemissioncambridge.org/resource-list": {
+  "date": "2026-12-30",
+  "result": "changed",
+  "note": "Street address for Eastern Shore Wellness is not on the page."
+ },
+ "https://www.vdh.virginia.gov/content/uploads/sites/24/PWHD-Community-Resource-Guide-Sept-2026.pdf": {
+  "date": "2026-12-30",
+  "result": "changed",
+  "note": "Not found: Streetlight drop-in center, Greater Prince William Community Health Center details."
+ },
+ "https://healthytalbot.org/resource_category/food-and-nutrition-assistance/": {
+  "date": "2026-12-30",
+  "result": "changed",
+  "note": "Not found: St. Mark's Pantry at Brookletts Senior Center."
+ },
+ "https://211md.org/resources-by-county/calvert-county/": {
+  "date": "2026-12-30",
+  "result": "ok",
+  "note": "Now also the source for St. John Vianney pantry, phone corrected."
+ },
+ "https://www.dss.virginia.gov/files/division/cvs/ona/immigrant_services/resources/English_Hampton_Roads_Resource_Handbook_2.pdf": {
+  "date": "2026-12-30",
+  "result": "changed",
+  "note": "Not found: HOPES Clinic. Legal Aid Society of Eastern Virginia was asked for but no details came back. Page gives 757-258-5022 for Avalon. 211 Virginia confirms 757-258-5051."
+ },
+ "https://charlescountyhealth.org/wp-content/uploads/2026/07/Southern-Maryland-CIT-Resource-Guide.pdf": {
+  "date": "2026-12-30",
+  "result": "changed",
+  "note": "Phones match. Not on the page: addresses for Charles County crisis services and Jude House. Page gives 410-535-5011 for the Calvert housing authority. 211 gives 410-535-5010."
+ },
+ "https://qac.org/DocumentCenter/View/24658/2025-Resource-List-102325": {
+  "date": "2026-12-30",
+  "result": "changed",
+  "note": "Not found: health department peer support. A 2026 list is also posted and matches."
+ },
+ "https://gocpp.maryland.gov/media/1119": {
+  "date": "2026-12-30",
+  "result": "changed",
+  "note": "Not found: Human Services Programs of Carroll County."
+ },
+ "https://reallifeprogram.org/crp/richmond/": {
+  "date": "2026-12-30",
+  "result": "changed",
+  "note": ""
+ },
+ "https://homelessmatters.org/get-help/other-resources/": {
+  "date": "2026-12-30",
+  "result": "ok",
+  "note": "No phone shown for South Central Community Action."
+ },
+ "https://aawdc.org/wp-content/uploads/2025/11/Critical-Needs-2025-Final.pdf": {
+  "date": "2026-12-30",
+  "result": "ok",
+  "note": "Address for the Arundel House of Hope winter shelter was not clear on the page."
+ },
+ "https://dhss.delaware.gov/dph/chs/chsservicecenters/": {
+  "date": "2026-12-30",
+  "result": "changed",
+  "note": "Page shows a different Georgetown address for La Red."
+ },
+ "https://health.maryland.gov/pha/NALOXONE/Documents/SSP/Maryland-SSPs-Directory.pdf": {
+  "date": "2026-12-30",
+  "result": "not loaded",
+  "note": ""
+ },
+ "https://buddhistrecovery.org/recover/regions/maryland/baltimore-md": {
+  "date": "2026-12-30",
+  "result": "ok",
+  "note": ""
+ },
+ "https://dhss.delaware.gov/office-of-the-secretary/contact/": {
+  "date": "2026-12-30",
+  "result": "not loaded",
+  "note": "Server error."
+ },
+ "https://www.va.gov/elkton-vet-center/locations/": {
+  "date": "2026-12-30",
+  "result": "ok",
+  "note": "Phones are not on the page."
+ },
+ "https://vadoc.virginia.gov/media/ykpaw4xa/vadoc-resource-directory-22.pdf": {
+  "date": "2026-12-30",
+  "result": "not loaded",
+  "note": "A Sept 2025 copy of the same directory was opened instead, and all nine phones matched."
+ },
+ "https://search.211md.org/search/43cfca40-a2fe-559b-9c5c-2edae7249f28": {
+  "date": "2026-12-30",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.sheppardpratt.org/care-finder/psychiatric-urgent-care/": {
+  "date": "2026-12-30",
+  "result": "ok",
+  "note": ""
+ },
+ "https://search.211md.org/search/cfebd6af-4467-51fe-9302-beffd3f330fe": {
+  "date": "2026-12-30",
+  "result": "not loaded",
+  "note": ""
+ },
+ "https://search.211md.org/search/7646ac8c-6206-5d57-827a-944081eb7349": {
+  "date": "2026-12-30",
+  "result": "ok",
+  "note": "Page says hours vary, last checked by 211 in Nov 2025."
+ },
+ "https://www.charmcare.org/locations?utf8=%E2%9C%93&main_category=Food&keyword=": {
+  "date": "2026-12-30",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.baltimorecity.gov/homeless/shelter-resources-housing-assistance/homeless-outreach": {
+  "date": "2026-12-30",
+  "result": "ok",
+  "note": "Main office number is not on the page."
+ },
+ "https://www.va.gov/maryland-health-care/locations/baltimore-va-clinic/": {
+  "date": "2026-12-30",
+  "result": "ok",
+  "note": "Main phone was blank on the page."
+ },
+ "https://namibaltimore.org/what-we-do/support-groups/": {
+  "date": "2026-12-30",
+  "result": "ok",
+  "note": "HelpLine hours are not on the page."
+ },
+ "https://www.lifestylesofmd.org": {
+  "date": "2026-12-30",
+  "result": "not loaded",
+  "note": "Home page not opened. The site's street outreach page was, and the listing matches it."
+ },
+ "https://www.sheppardpratt.org/care-finder/crisis-residential-program": {
+  "date": "2026-12-30",
+  "result": "changed",
+  "note": "Listing confirmed."
+ },
+ "https://crlocator.com/results/76e51564-4821-4b74-a00c-521d6c03746b?s=Baltimore+MD": {
+  "date": "2026-12-30",
+  "result": "ok",
+  "note": ""
+ },
+ "https://crlocator.com/results/8850400e-a655-449c-882e-168d91ed1ec1": {
+  "date": "2026-12-30",
+  "result": "ok",
+  "note": ""
+ },
+ "https://crlocator.com/results/83da95ed-ff3a-48e0-a9b8-405f3aac265a": {
+  "date": "2026-12-30",
+  "result": "ok",
+  "note": ""
+ },
+ "https://crlocator.com/results/abaac34a-af52-4946-a4d0-ec62960bc35e": {
+  "date": "2026-12-30",
+  "result": "ok",
+  "note": ""
+ },
+ "https://mch.211md.org/search/f4246cc8-f209-591f-8dd5-23a906df7215": {
+  "date": "2026-12-30",
+  "result": "ok",
+  "note": "Same record opened at search.211md.org. Baltimore Beat lists daily hours, 9am to 4pm."
+ },
+ "https://afac.org/get-groceries/": {
+  "date": "2026-12-30",
+  "result": "changed",
+  "note": "Now the source for the Arlington listing."
+ },
+ "https://search.211md.org/search/103ac050-0f39-5d13-a202-d809f5381442": {
+  "date": "2026-12-30",
+  "result": "changed",
+  "note": "Now the source for the Calvert housing authority listing."
+ },
+ "https://thebaynet.com/southern-maryland-food-pantries/": {
+  "date": "2026-12-30",
+  "result": "not loaded",
+  "note": "The site blocks automatic reading."
  }
 }
