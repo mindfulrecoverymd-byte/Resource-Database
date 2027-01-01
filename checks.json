@@ -383,5 +383,195 @@
   "date": "2026-12-30",
   "result": "not loaded",
   "note": "The site blocks automatic reading."
+ },
+ "https://www.pa.gov/agencies/dhs/contact/cao-information": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": "This page backs the food stamps and heating help numbers only. Crisis, shelter and other county numbers come from elsewhere and were not checked."
+ },
+ "https://s3.amazonaws.com/baltimorecity.gov.if-us-east-1/s3fs-public/2026-10/Housing%20Navigation%20&%20Resource%20Guide%20v04a_0.pdf": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": "The guide prints YES at 1111 Park Ave, which still differs from YES's own site."
+ },
+ "https://211md.org/resources/housing-shelter/": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": "This page backs the shelter numbers only. 211's hours and the other county office numbers were not checked."
+ },
+ "https://files.lh.church/Community+Resource+Guide.pdf": {
+  "date": "2026-12-31",
+  "result": "changed",
+  "note": "Housing Commission of Anne Arundel County differs from HUD. Not found: after-hours shelter number (it is on 211md.org), day center hours for The Light House, hours for Catonsville Emergency Assistance."
+ },
+ "https://yorkcountypa.gov/DocumentCenter/View/6977/York-County-Human-Services-Resource-Guide-PDF?bidId=": {
+  "date": "2026-12-31",
+  "result": "changed",
+  "note": "York Benevolent Association not found. Not seen: the 24-hour crisis line 717-851-5320. The guide has no date."
+ },
+ "https://nj.gov/humanservices/dfd/counties": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": "Opened as www.nj.gov. This page backs the social services numbers only."
+ },
+ "https://helplinefaqs.nami.org/article/562-nami-state-organization-and-nami-affiliate-helpline-directory": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.datocms-assets.com/177826/1770052193-dsamh_publicly_funded_tx_editable_flyer_updated_1-30-26.pdf": {
+  "date": "2026-12-31",
+  "result": "not loaded",
+  "note": "The flyer link would not open. Listings were checked against the state's own treatment page instead. See that page's entry."
+ },
+ "https://dhss.delaware.gov/dsamh/division-of-substance-abuse-and-mental-health/publicly-funded-addiction-treatment-programs/": {
+  "date": "2026-12-31",
+  "result": "changed",
+  "note": "Not found: Psychotherapeutic Services women's residential (Dover), Coras Wilmington residential line."
+ },
+ "https://studentsupportnetwork.org/information-center/need-support/": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": "Not on the page: street address for Community Assistance Network. Not an official list, so listings still need a call to confirm."
+ },
+ "https://dhss.delaware.gov/wp-content/uploads/sites/9/2026/06/Guide-to-Services-English.pdf": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": "Read in two parts, about 80% of the guide. Not found: hours for NAMI Delaware and First State Community Action. New Castle County Housing is printed at both 77 and 87 Reads Way."
+ },
+ "https://www.novaregion.org/175/Suburban-Virginia-Homeless-Shelter-List": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": ""
+ },
+ "https://dhss.delaware.gov/dsaapd/division-of-services-for-aging-and-adults-with-physical-disabilities/home-delivered-meals/": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": ""
+ },
+ "https://ovc.ojp.gov/help-for-victims/toll-free-and-online-hotlines": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": "Opened at its new address, ovc.ojp.gov/help-for-victims/toll-free-text-and-online-hotlines. The page does not give hours."
+ },
+ "https://www.calvertcountymd.gov/3679/Calvert-County-Homeless-Service-Boards-R": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.catholiccharitiesdc.org/wp-content/uploads/2025/10/SM-Quick-Resource-Guide-2025.pdf": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": ""
+ },
+ "https://search.211md.org/search/5d27d81a-2302-5937-ace8-0b7379f94128": {
+  "date": "2026-12-31",
+  "result": "not loaded",
+  "note": "Tried to reach this 211 listing by search. The 211 page found would not open."
+ },
+ "https://waythroughproject.com/resources/guides/emergency-rent-help-baltimore": {
+  "date": "2026-12-31",
+  "result": "not loaded",
+  "note": "Not found by search. Address, phone and who qualifies match cc-md.org/programs/samaritan-center."
+ },
+ "https://www.canconnects.org/food-pantry": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": "Not on the page: street address, rent help rules and Jan 1 closing."
+ },
+ "https://www.baltimorecity.gov/homeless/shelter-resources-housing-assistance/helplines": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": "Phones match. Address, extension and toll-free number for Homeless Persons Representation Project are not on this page."
+ },
+ "https://www.familycrisiscenter.net/how-we-help/shelter-housing/": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.wmar2news.com/voiceforveterans/baltimore-station-women-veterans-transitional-housing": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": "The page does not give a phone number. 410-752-4454 matches the Oct 2026 city guide."
+ },
+ "https://sowhatelse.org/food-rescue-bank/baltimore-food-giveaways/": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": "Not seen on the page: the Spanish number, 240-471-5995."
+ },
+ "https://www.charliehealth.com/locations/maryland": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": "Program hours and length are on another Charlie Health page, which was not opened."
+ },
+ "https://marijuana-anonymous.org/find-a-meeting/": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": ""
+ },
+ "https://draonline.org/meetings/": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.usa.gov/emergency-food-assistance": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.tidalhealth.org/our-locations/tidalhealth-crisis-center": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": ""
+ },
+ "https://familyhch.org/contact-us/": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": ""
+ },
+ "https://pgccouncil.us/1162/Medical-Assistance-Immunization": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": "Not on the page: Mary's Center, 8709 Flower Ave, Silver Spring."
+ },
+ "https://dvs.virginia.gov/benefits-services/support-for-mental-health-substance-use-disorders": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": "Opened as www.dvs.virginia.gov."
+ },
+ "https://www.aacounty.org/aging-and-disabilities/senior-nutrition-program/home-delivered-meals": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.baltimorecity.gov/health/our-work/health-clinics-services/primary-care-clinics-uninsured": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.baltimorecity.gov/mima/welcome-to-baltimore-guide/legal-services": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.baltimorecity.gov/health/our-work/sexual-health-clinics": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": ""
+ },
+ "https://ihv.umaryland.edu/clinical-care/community-based-care/baltimore-practices/": {
+  "date": "2026-12-31",
+  "result": "not loaded",
+  "note": "Not found by search. The THRIVE page on the same site has no phone or hours."
+ },
+ "https://www.choptankhealth.org/contact": {
+  "date": "2026-12-31",
+  "result": "not loaded",
+  "note": ""
+ },
+ "https://www.va.gov/maryland-health-care/locations/": {
+  "date": "2026-12-31",
+  "result": "ok",
+  "note": "Addresses match. Phones were blank on the page."
  }
 }
