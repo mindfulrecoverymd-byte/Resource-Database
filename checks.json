@@ -370,9 +370,9 @@
   "note": "Same record opened at search.211md.org. Baltimore Beat lists daily hours, 9am to 4pm."
  },
  "https://afac.org/get-groceries/": {
-  "date": "2026-12-30",
-  "result": "changed",
-  "note": "Now the source for the Arlington listing."
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": ""
  },
  "https://search.211md.org/search/103ac050-0f39-5d13-a202-d809f5381442": {
   "date": "2026-12-30",
@@ -573,5 +573,300 @@
   "date": "2026-12-31",
   "result": "ok",
   "note": "Addresses match. Phones were blank on the page."
+ },
+ "https://njreentry.org/nj-support-resources-directory/": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.aa.org/find-aa/world?cc=US": {
+  "date": "2027-01-01",
+  "result": "changed",
+  "note": "Northern New Jersey phone corrected. The page lists 202-966-9783 for Washington, but aa-dc.org gives our number, 202-966-9115, as its 24-hour line. Lehigh Valley also has a helpline, 610-882-0558."
+ },
+ "https://www.catholiccharitiesdc.org/wp-content/uploads/2026/05/Charles-County-Quick-Resource-Guide-2026.pdf": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": "The page prints only a P.O. box for Neighbors Eager to Serve."
+ },
+ "https://988helpline.org/directory/": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": "Walter P. Carter same-day intake is listed as by phone only."
+ },
+ "https://www.nj.gov/corrections/pdf/OPSS/FRARA/2026/Attachment%201%20Federally%20Qualified%20Health%20Centers%20NJ%202026.pdf": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": "Phones match. The page has no street addresses or hours, so those were not checked."
+ },
+ "https://www.phila.gov/media/20250625140430/office-ceo-philly-resource-guide-20250503.pdf": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": "Not found: our Philabundance phone and address. The page gives 800-548-6479 for its food program."
+ },
+ "https://therescuemission.org/programs-and-hours/": {
+  "date": "2027-01-01",
+  "result": "changed",
+  "note": "Not on the page: Wells House in Hagerstown, street address for Advocates for Homeless Families."
+ },
+ "https://mrdc.net/wp-content/uploads/2024/05/Resource-Guide-Caroline.pdf": {
+  "date": "2027-01-01",
+  "result": "changed",
+  "note": "Guide is dated Feb 2024. Aaron's Place also lists the 3rd Thu, 11am."
+ },
+ "https://vadoc.virginia.gov/media/bsohdm4x/vadoc-resource-directory-13.pdf": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": "Dated March 2026."
+ },
+ "https://marscna.org/our-areas/": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": "All 13 phones match. Left as call to confirm."
+ },
+ "https://211md.org/resources-by-county/wicomico-county/": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": "Saved copy from Dec 27, 2026. No phone shown for Joseph House or Salisbury Urban Ministries."
+ },
+ "https://www.needhelppayingbills.com/html/maryland_free_community_clinic.html": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": "Page gives 410-884-7831 for Chase Brexton, Columbia. The 988 directory gives our number, 410-837-2050."
+ },
+ "https://columbiahousingcenter.org/hocoresources/": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": ""
+ },
+ "https://dbh.dc.gov/sites/default/files/dc/sites/dmh/publication/attachments/DMHCSANetworkProviders.pdf": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": "The PDF is from 2009, so it is weak support. Phones match. It gives 8am–6pm for Community Connections. Call to confirm."
+ },
+ "https://211md.org/resources-by-county/baltimore-city": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": "Same page opened with a slash at the end."
+ },
+ "https://www.mdlab.org/contact-us/": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": "Walk-in hours at the Frederick office are unclear: the page shows both Closed and Mon–Thu 9:30am–4pm. Not found: the 60+ line. Call to confirm."
+ },
+ "https://www.porh.psu.edu/as-winter-approaches-dont-hesitate-to-seek-help-for-loved-ones-yourself-through-pa-human-services-department/": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": "The page is from Nov 2021. Both numbers match."
+ },
+ "https://myalleganyhealth.org/behavioral-health-services/": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": ""
+ },
+ "https://search.211md.org/search/7b78eaf1-2682-553f-8859-1d6d91340216": {
+  "date": "2027-01-01",
+  "result": "changed",
+  "note": "The page does not say once per month."
+ },
+ "https://www.charmcare.org/locations/epiphany-lutheran-church-of-baltimore/loaves-and-fishes-food-pantry": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": ""
+ },
+ "https://dhs.maryland.gov/local-offices/baltimore-city/": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": "Saved copy from Dec 21, 2026."
+ },
+ "https://www.bhsbaltimore.org/find-help/treatment-and-other-services/": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": "Address, hours and who it serves match. Our phone, 443-438-3509, is not on the page."
+ },
+ "https://www.completew.com/free-walk-in-clinic": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.ccmc.health/": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.charmcare.org/locations/mountain-manor-treatment-centers/mountain-manor-treatment-center-west-baltimore": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": ""
+ },
+ "https://disabilityrightsmd.org/how-to-get-help-2/": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": "Page gives intake as Mon–Fri, 9am–1pm."
+ },
+ "https://www.sheppardpratt.org/care-finder/residential-rehabilitation-program/": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.hchmd.org/specialized-referrals": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.crbaltimore.com/about.html": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": ""
+ },
+ "https://hoarding.iocdf.org/supportgroups/": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": "The page now points to the IOCDF directory to find a group."
+ },
+ "https://mealsonwheelsarlington.com/": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": "Phone matches. Cost and who can get meals are on another page."
+ },
+ "https://www.phila.gov/services/property-lots-housing/buy-sell-or-rent-a-property/find-housing/find-emergency-housing/": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": "The page does not say who each daytime center serves."
+ },
+ "https://dvcc.delaware.gov/victim-service-resources/": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": "The page says its guide is being updated."
+ },
+ "https://www.peoples-law.org/referrals-help-expungements": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.baltimorecity.gov/publicworks/water-bill/water-bill-assistance/water4all": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": "Page also gives 410-396-9500 for questions. The mailing address for paper forms is not on it."
+ },
+ "https://www.prattlibrary.org/services/lawyer-in-the-library": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.lifebridgehealth.org/center-for-hope/crisis-response": {
+  "date": "2027-01-01",
+  "result": "changed",
+  "note": ""
+ },
+ "https://211md.org/resources-by-county/baltimore-city/": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": ""
+ },
+ "https://dhs.maryland.gov/local-offices/baltimore-city/what-is-kinship-care/kinship-navigators/": {
+  "date": "2027-01-01",
+  "result": "ok",
+  "note": ""
+ },
+ "https://www.catholiccharitiesdc.org/wp-content/uploads/2026/05/DC-Quick-Resources-Guide-2026.pdf": {
+  "date": "2027-01-01",
+  "result": "not loaded",
+  "note": "Not opened. Search did not return this guide."
+ },
+ "https://bridges2hs.org/community-resources/": {
+  "date": "2027-01-01",
+  "result": "not loaded",
+  "note": "The site's robots file could not be read."
+ },
+ "https://www.villagebhcenter.com/contact-us": {
+  "date": "2027-01-01",
+  "result": "not loaded",
+  "note": "Site error."
+ },
+ "https://search.211md.org/search/d4583720-e8c0-551e-8afb-d1f6c5febcc8": {
+  "date": "2027-01-01",
+  "result": "not loaded",
+  "note": "Not returned by search."
+ },
+ "https://search.211md.org/search/1433ebc1-a693-554a-8d7e-3b70465bce9f": {
+  "date": "2027-01-01",
+  "result": "not loaded",
+  "note": "Not returned by search."
+ },
+ "https://search.211md.org/search/05f3596f-c20e-5473-8d6a-dce7b3db7b2d": {
+  "date": "2027-01-01",
+  "result": "not loaded",
+  "note": "Not returned by search."
+ },
+ "https://search.211md.org/search/27aade8e-075b-5dde-9e4f-c1dc1a9b1742": {
+  "date": "2027-01-01",
+  "result": "not loaded",
+  "note": "Not returned by search."
+ },
+ "https://habc.org/hcvp": {
+  "date": "2027-01-01",
+  "result": "not loaded",
+  "note": "The voucher page at www.habc.org was opened instead, and the address, phone and hours match."
+ },
+ "https://dhs.maryland.gov/emergency-assistance/": {
+  "date": "2027-01-01",
+  "result": "not loaded",
+  "note": "A newer state emergency assistance page was opened instead and matches. The Baltimore City DSS page matches the office address and phone."
+ },
+ "https://dhs.maryland.gov/weathering-tough-times/temporary-disability-assistance": {
+  "date": "2027-01-01",
+  "result": "not loaded",
+  "note": "The state TDAP flyer was opened instead and matches."
+ },
+ "https://anad.org/get-support/eating-disorders-helpline/": {
+  "date": "2027-01-01",
+  "result": "not loaded",
+  "note": "Page came back blank."
+ },
+ "https://thewomenscenter.org/about": {
+  "date": "2027-01-01",
+  "result": "not loaded",
+  "note": "Not returned by search."
+ },
+ "https://search.marylandaccesspoint.211md.org/search/9079d4c3-65f7-5633-bf99-339cf4ed94ef": {
+  "date": "2027-01-01",
+  "result": "not loaded",
+  "note": "Not returned by search."
+ },
+ "https://search.marylandaccesspoint.211md.org/search/092de524-30e4-5ccf-955c-f2136e51275d?entry=search_card": {
+  "date": "2027-01-01",
+  "result": "not loaded",
+  "note": "Not returned by search."
+ },
+ "https://gamblersanonymous.org/mtgdirMD.html": {
+  "date": "2027-01-01",
+  "result": "not loaded",
+  "note": "Not returned by search. The new Gamblers Anonymous site has a page for each meeting."
+ },
+ "https://mdproblemgambling.com/?p=1757": {
+  "date": "2027-01-01",
+  "result": "not loaded",
+  "note": "Not returned by search."
+ },
+ "https://crlocator.com/results/a94f2542-03d2-4409-8fad-61b07c68cc8f": {
+  "date": "2027-01-01",
+  "result": "not loaded",
+  "note": "Not returned by search."
+ },
+ "https://www.barcs.org/hours-directions": {
+  "date": "2027-01-01",
+  "result": "not loaded",
+  "note": "Not returned by search."
+ },
+ "https://recoverydharma.org/meetings-and-events/": {
+  "date": "2027-01-01",
+  "result": "not loaded",
+  "note": "Not returned by search."
+ },
+ "https://peoples-law.org/node/41781": {
+  "date": "2027-01-01",
+  "result": "not loaded",
+  "note": "Not returned by search."
  }
 }
